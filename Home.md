@@ -1,3 +1,3 @@
 Welcome to the DarkLight@ARIEL wiki!
 
-minutes and indico links (for searching)
+[minutes and indico links (for searching)|minutes]
