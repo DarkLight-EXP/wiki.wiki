@@ -2,6 +2,16 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+July 1, 2021 - General Meeting: [https://indico.mit.edu/event/124/](https://indico.mit.edu/event/124/)
+It is Canada Day, so some folks were not in attendance on the Canadian side.
+
+- From last week, Mike Hasinoff has been nominated/put forward as the lead investigator on the Canadian side, with kate as the second-in-command.
+ We discussed the CFI (Canadian Foundation for Innovation) grant that we believe someone has put forward.  We're not sure who submitted, or what the context was, but DarkLight was referenced, per an email chain from Richard.  That grant doesn't impact the test experiment, but only the The path forward is the same for us:  We continue to plan for the test experiment, possibly this fall.
+- Bates folks worked to remove the detector equipment from HVRL.  Everything is back at Bates now, though not yet sorted.  Hopefully the field in the existing magnets can be measured in the next week, so we can make more quantitative plans for the test experiment.
+- Xiaqing Li worked on magnet simulations, now in a Win10 VM which she can run on her machine.  She has been working on installing ANSYS on the VM, and has the physical dongle (but this didn't help with the installation).  Probably an issue with the customer account.
+We reiterated wanting to involve TRIUMF in the magnet design.  Rituparna suggests that they at least have codes they can share for the optimization.
+- There was more discussion of the rotating target, the danger that might pose, and hence a question of how much current we can have without a rotating target.  Jim Kelsey suggests using a magnetic coupling to the rotating target, so there is no issue of a coupling.  a high-vacuum rated motor is also possible, though Jim points out these are generally low torque.
+- We can put temperature sensors on the foil in the test experiment, to quantify the heating as we go.  We might be able to defocus the beam., or raster/wobble in a known pattern that we can correlate to the bunches.
 June 10, 2021 - General Meeting: [https://indico.mit.edu/event/121/](https://indico.mit.edu/event/121/)
 - Jan discussed talks at a Heraeus conference: 8Be measurements being planned at INFN and elsewhere, and a recent Atomki carbon bump observation that might rule out axial vector coupling as a mechanism, though details are not yet available.
 - A discussion will take place on Monday, June 21, at 1pm to discuss responsibilities and next steps for the canadian side of funding.
