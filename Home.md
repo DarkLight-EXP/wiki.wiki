@@ -2,6 +2,8 @@ Welcome to the DarkLight@ARIEL wiki!
 
 
 
-[[minutes and indico links (for searching)|minutes]]
+[[Minutes and Indico Links (for searching)|minutes]]
 
-[[presentations links (for searching)|presentations]]
+[[Presentations|presentations]]
+
+[[Getting Started with DarkLight and Git|getting-started]]
