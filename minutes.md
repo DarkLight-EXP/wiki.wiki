@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-July 8, 2021 - General Meeting: 
+July 8, 2021 - General Meeting: [https://indico.mit.edu/event/143/](https://indico.mit.edu/event/143/)
 
 - Discussed stability and measurement of the magnetic field: Wwhat magnetic field stability do we need?  How can we measure that?
 Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up something about how to measure field directly, at least from time to time, and about what we need in precision for our physics measurement, and what we can do to achieve that.
@@ -12,7 +12,7 @@ Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up some
 - Ernie will give xiaqing some contacts to help with learning how to run the simulation -- there aren't good tutorials.  
 
 
-July 1, 2021 - General Meeting: [https://indico.mit.edu/event/124/](https://indico.mit.edu/event/124/)
+July 1, 2021 - General Meeting: [https://indico.mit.edu/event/142/](https://indico.mit.edu/event/142/)
 It is Canada Day, so some folks were not in attendance on the Canadian side.
 
 - From last week, Mike Hasinoff has been nominated/put forward as the lead investigator on the Canadian side, with kate as the second-in-command.
