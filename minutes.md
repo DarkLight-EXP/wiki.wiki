@@ -9,7 +9,7 @@ Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up some
 
 - Xiaqing has ansys maxwell installed and is simulating the field in the magnet now.  She showed the application and various slices of the field.  The magnet design shows us that the fieldlines route to left and right of the centerline in the steel, which is what we would expect.  Ernie says he has tricks he can apply to widen the uniform region of the field in the bore.  
 
--Ernie will give xiaqing some contacts to help with learning how to run the simulation -- there aren't good tutorials.  
+- Ernie will give xiaqing some contacts to help with learning how to run the simulation -- there aren't good tutorials.  
 
 
 July 1, 2021 - General Meeting: [https://indico.mit.edu/event/124/](https://indico.mit.edu/event/124/)
