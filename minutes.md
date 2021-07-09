@@ -2,6 +2,16 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+July 8, 2021 - General Meeting: 
+
+- Discussed stability and measurement of the magnetic field: Wwhat magnetic field stability do we need?  How can we measure that?
+Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up something about how to measure field directly, at least from time to time, and about what we need in precision for our physics measurement, and what we can do to achieve that.
+
+- Xiaqing has ansys maxwell installed and is simulating the field in the magnet now.  She showed the application and various slices of the field.  The magnet design shows us that the fieldlines route to left and right of the centerline in the steel, which is what we would expect.  Ernie says he has tricks he can apply to widen the uniform region of the field in the bore.  
+
+-Ernie will give xiaqing some contacts to help with learning how to run the simulation -- there aren't good tutorials.  
+
+
 July 1, 2021 - General Meeting: [https://indico.mit.edu/event/124/](https://indico.mit.edu/event/124/)
 It is Canada Day, so some folks were not in attendance on the Canadian side.
 
