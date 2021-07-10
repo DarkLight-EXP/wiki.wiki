@@ -11,6 +11,8 @@ Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up some
 
 - Ernie will give xiaqing some contacts to help with learning how to run the simulation -- there aren't good tutorials.  
 
+- Ross gave a brief tour of the wiki, which you are reading here.
+
 
 July 1, 2021 - General Meeting: [https://indico.mit.edu/event/142/](https://indico.mit.edu/event/142/)
 It is Canada Day, so some folks were not in attendance on the Canadian side.
