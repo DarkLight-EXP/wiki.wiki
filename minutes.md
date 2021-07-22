@@ -2,7 +2,26 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-July 8, 2021 - General Meeting: [https://indico.mit.edu/event/143/](https://indico.mit.edu/event/143/)
+**July 22, 2021** - General Meeting: [https://indico.mit.edu/event/145/](https://indico.mit.edu/event/145/)
+
+ACTION ITEMS:
+1. Bob Laxdal and Ernie Ihloff will discuss offline how to integrate the target:  Who will provide the initial drawings, and who will return drawings with the interface specified.  
+2. TRIUMF will call a meeting when ready, to discuss with Bates engineers what resources (people) are needed to install the chamber.
+3. Richard will send an email to Tomas (cc others) to lay out our intentions in order to get the plan for October moving (and reach the end-of-July deadline).
+
+- Harald Merkel would like to join the collaboration, and called in today.  There was some discussion of what magnetic field simulation codes A1 uses.
+
+- Looking at when we would have to run the test experiment, and what should be involved.  October, 2020 is the best time, since the next shutdown won't be until March.  Vacuum chamber including a target ladder (with the foils) and temperature sensors would be a baseline.  TRIUMF will need to see drawings of the chamber so they understand how to connect it, will need a description of what we intend to send.  (interface to vacuum).  TRIUMF uses MIDAS, though the 1B experiment ran with homemade software that was quite lightweight.  For the October test, we would not expect to send a spectrometer magnet, just the scattering chamber, electronics, and various detectors to monitor backgrounds.
+
+- Bob Laxdal described the shutdown procedures:  By the end of July (give or take a few days), TRIUMF needs the shutdown project sheet filled in. with drawings, scope of work, resources (people) required.  This ensures that when equipment shows up, TRIUMF has the people and resources to receive it.  He can put in a placeholder sheet into the shutdown project, but wants a better estimate of what is needed.  The advice was to be minimalist in the plan, so that the review board does not choose to punt the installation to the March shutdown.
+
+- Canada is open for Americans to travel starting 9 Aug (and Canadians can come south starting 21 Aug).  In a worst-case, we could ship the equipment and have Canadian collaborators manage the installation.  If travel is possible and return is not in question, MIT will send people to guide/perform the installation.  Jim notes that shipping has been particularly difficult lately, in terms of finding trucks and drivers etc.
+
+- We need to clearly define the test experiment (counting houses, electronics, DAQ, detectors...).  This needs to be fleshed out in the [TDR](https://www.overleaf.com/project/60cd017377bb161567e019fd)
+
+- Note that we need cables from detectors/controls to the 'counting house', in addition to having a counting house area defined.
+
+**July 8, 2021** - General Meeting: [https://indico.mit.edu/event/143/](https://indico.mit.edu/event/143/)
 
 - Discussed stability and measurement of the magnetic field: Wwhat magnetic field stability do we need?  How can we measure that?
 Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up something about how to measure field directly, at least from time to time, and about what we need in precision for our physics measurement, and what we can do to achieve that.
@@ -14,7 +33,7 @@ Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up some
 - Ross gave a brief tour of the wiki, which you are reading here.
 
 
-July 1, 2021 - General Meeting: [https://indico.mit.edu/event/142/](https://indico.mit.edu/event/142/)
+**July 1, 2021** - General Meeting: [https://indico.mit.edu/event/142/](https://indico.mit.edu/event/142/)
 It is Canada Day, so some folks were not in attendance on the Canadian side.
 
 - From last week, Mike Hasinoff has been nominated/put forward as the lead investigator on the Canadian side, with kate as the second-in-command.
