@@ -8,6 +8,7 @@ ACTION ITEMS:
 1. Bob Laxdal and Ernie Ihloff will discuss offline how to integrate the target:  Who will provide the initial drawings, and who will return drawings with the interface specified.  
 2. TRIUMF will call a meeting when ready, to discuss with Bates engineers what resources (people) are needed to install the chamber.
 3. Richard will send an email to Tomas (cc others) to lay out our intentions in order to get the plan for October moving (and reach the end-of-July deadline).
+4. Doug will deliver the foils (which arrived recently) to Bates.
 
 - Harald Merkel would like to join the collaboration, and called in today.  There was some discussion of what magnetic field simulation codes A1 uses.
 
