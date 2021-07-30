@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-**July 22, 2021** - General Meeting: [https://indico.mit.edu/event/146/](https://indico.mit.edu/event/146/)
+**July 29, 2021** - General Meeting: [https://indico.mit.edu/event/146/](https://indico.mit.edu/event/146/)
 
 ACTION ITEMS:
 1. Jim Kelsey will put together a pack-and-go and send it to Bob Laxdal cc some other useful folks, to show the scattering chamber and target ladder  
