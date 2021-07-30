@@ -5,6 +5,20 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 **July 22, 2021** - General Meeting: [https://indico.mit.edu/event/145/](https://indico.mit.edu/event/145/)
 
 ACTION ITEMS:
+1. Jim Kelsey will put together a pack-and-go and send it to Bob Laxdal cc some other useful folks, to show the scattering chamber and target ladder  
+2. Ernie will reach out to his contact to ask about the right window to use to get accurate temp measurements from outside the vacuum.
+3. Ernie will send Xiaqing a new coil design.  Xiaqing will calculate the field, and then pass to Jan to update the resolution plots
+4. NSF meeting coming up. Jan requests that we lay out exactly which groups are responsible for what.
+- We need to connect Bates eng. and TRIUMF eng still.  Jim is on vacation starting shortly, but Joe Dodge should be invited to the next meeting.  There is a separation at TRIUMF between accelerator and experiment physics, need some folks to help bridge that gap.
+- Bob Laxdal put together a preliminary shutdown sheet and submitted it.  It needs to be updated with more information.  Hopefully those details are not urgent.
+- Target ladder has a stepper motor that controls it, which can be done from the counting house.  To read out temperature monitors etc we will need feedthroughs.  Jim showed the chamber:  Inlet tube is 3" diam, outlet is 1" diam.  THere are a few mini-conflat (1.33"?) ports on the top of the chamber, alongside the ladder actuator.  What is the right temperature sensor for this?  The TDR contains the solution to the cylindrical heat problem.  We discussed an IR/contactless interface.  Need to make sure the IR light will pass through a window.  ("7056 glass"?)  Ernie knows this has been done at Bates -- but doesn't have a write-up handy -- of an infrared viewer that read out the temperature of a 600C crystal.
+- Foils are 1,5,10um thickness.  Jim hasn't opened the box yet (presumably verrrrry delicate).
+- Xiaqing gave an update on the differences between Opera and Maxwell.
+- Discussion of the readout devices.  Are we talking SiPMs or PMTs?  Jan suggests amplifiers can come from MUSE, and TDC can be done on an FPGA.  The particular readout/detector design should wait for the magnet design and dispersion to be closer to final.
+
+**July 22, 2021** - General Meeting: [https://indico.mit.edu/event/145/](https://indico.mit.edu/event/145/)
+
+ACTION ITEMS:
 1. Bob Laxdal and Ernie Ihloff will discuss offline how to integrate the target:  Who will provide the initial drawings, and who will return drawings with the interface specified.  
 2. TRIUMF will call a meeting when ready, to discuss with Bates engineers what resources (people) are needed to install the chamber.
 3. Richard will send an email to Tomas (cc others) to lay out our intentions in order to get the plan for October moving (and reach the end-of-July deadline).
