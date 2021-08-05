@@ -5,22 +5,23 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 **August 5, 2021** - General Meeting: [https://indico.mit.edu/event/147/](https://indico.mit.edu/event/147/)
 
 ACTION ITEMS:
-1. Jan is waiting for the field file from Xiaqing.  She will test the solidworks file from Ernie this evening.
-2. Ernie will ask where the 1B detector ended up (if it was still mounted when they went to Bates)
-3. Bobby is setting the 1B magnet to local control so that Ernie/Bates can run it (with a thermal camera) and see how much current it can accept.
+
+- [ ] Jan is waiting for the field file from Xiaqing.  She will test the solidworks file from Ernie this evening.
+- [ ] Ernie will ask where the 1B detector ended up (if it was still mounted when they went to Bates)
+- [ ] Bobby is setting the 1B magnet to local control so that Ernie/Bates can run it (with a thermal camera) and see how much current it can accept.
 
 - In terms of an experiment early next year, we could use the 1B scintillator patch -- ~5cm x ~10cm?, high amplification, SiPM readout.  Details would be in Charles Epstein's thesis.  More likely we would like a gem stack from michael (he says march is tractable).  Rita has expressed interest in general, but not in time for that test, probably.  Mike Hasinoff will look into what is available at TRIUMF, but probably nothing large enough to fully cover.
 - We discussed also Jan's draft slides for the NSF discussion this coming Monday.  One of the central questions from us for NSF is how to package a request for funding - as a single grant, or as individual institutions?
 - Postdoc sharing between an US and a Canadian institution is probably not practical. 
-- The NSF meeting takes place at 3pm Eastern Time on Monday, Aug 9.
+- The NSF meeting takes place at 3pm Eastern Time on Monday, Aug 9.  The applications we make will depend on the outcome of that meeting (normal NSF deadline is December.  These MRI grants are similar to a Canadian CFI )
 
 **July 29, 2021** - General Meeting: [https://indico.mit.edu/event/146/](https://indico.mit.edu/event/146/)
 
 ACTION ITEMS:
-1. Jim Kelsey will put together a pack-and-go and send it to Bob Laxdal cc some other useful folks, to show the scattering chamber and target ladder  
-2. Ernie will reach out to his contact to ask about the right window to use to get accurate temp measurements from outside the vacuum.
-3. Ernie will send Xiaqing a new coil design.  Xiaqing will calculate the field, and then pass to Jan to update the resolution plots
-4. NSF meeting coming up. Jan requests that we lay out exactly which groups are responsible for what.
+- [x] Jim Kelsey will put together a pack-and-go and send it to Bob Laxdal cc some other useful folks, to show the scattering chamber and target ladder  
+- [ ] Ernie will reach out to his contact to ask about the right window to use to get accurate temp measurements from outside the vacuum.
+- [x] Ernie will send Xiaqing a new coil design.  Xiaqing will calculate the field, and then pass to Jan to update the resolution plots
+- [x] NSF meeting coming up. Jan requests that we lay out exactly which groups are responsible for what.
 - We need to connect Bates eng. and TRIUMF eng still.  Jim is on vacation starting shortly, but Joe Dodge should be invited to the next meeting.  There is a separation at TRIUMF between accelerator and experiment physics, need some folks to help bridge that gap.
 - Bob Laxdal put together a preliminary shutdown sheet and submitted it.  It needs to be updated with more information.  Hopefully those details are not urgent.
 - Target ladder has a stepper motor that controls it, which can be done from the counting house.  To read out temperature monitors etc we will need feedthroughs.  Jim showed the chamber:  Inlet tube is 3" diam, outlet is 1" diam.  THere are a few mini-conflat (1.33"?) ports on the top of the chamber, alongside the ladder actuator.  What is the right temperature sensor for this?  The TDR contains the solution to the cylindrical heat problem.  We discussed an IR/contactless interface.  Need to make sure the IR light will pass through a window.  ("7056 glass"?)  Ernie knows this has been done at Bates -- but doesn't have a write-up handy -- of an infrared viewer that read out the temperature of a 600C crystal.
