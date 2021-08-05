@@ -2,6 +2,18 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**August 5, 2021** - General Meeting: [https://indico.mit.edu/event/147/](https://indico.mit.edu/event/147/)
+
+ACTION ITEMS:
+1. Jan is waiting for the field file from Xiaqing.  She will test the solidworks file from Ernie this evening.
+2. Ernie will ask where the 1B detector ended up (if it was still mounted when they went to Bates)
+3. Bobby is setting the 1B magnet to local control so that Ernie/Bates can run it (with a thermal camera) and see how much current it can accept.
+
+- In terms of an experiment early next year, we could use the 1B scintillator patch -- ~5cm x ~10cm?, high amplification, SiPM readout.  Details would be in Charles Epstein's thesis.  More likely we would like a gem stack from michael (he says march is tractable).  Rita has expressed interest in general, but not in time for that test, probably.  Mike Hasinoff will look into what is available at TRIUMF, but probably nothing large enough to fully cover.
+- We discussed also Jan's draft slides for the NSF discussion this coming Monday.  One of the central questions from us for NSF is how to package a request for funding - as a single grant, or as individual institutions?
+- Postdoc sharing between an US and a Canadian institution is probably not practical. 
+- The NSF meeting takes place at 3pm Eastern Time on Monday, Aug 9.
+
 **July 29, 2021** - General Meeting: [https://indico.mit.edu/event/146/](https://indico.mit.edu/event/146/)
 
 ACTION ITEMS:
