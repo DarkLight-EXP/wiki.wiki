@@ -6,7 +6,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ACTION ITEMS:
 
-- [ ] Jan is waiting for the field file from Xiaqing.  She will test the solidworks file from Ernie this evening.
+- [ ] Xiaqing will implement the solidworks model from Ernie this evening, then send the results to Jan so he can look at the impact the modified current has on the resolution.
 - [ ] Ernie will ask where the 1B detector ended up (if it was still mounted when they went to Bates)
 - [ ] Bobby is setting the 1B magnet to local control so that Ernie/Bates can run it (with a thermal camera) and see how much current it can accept.
 
