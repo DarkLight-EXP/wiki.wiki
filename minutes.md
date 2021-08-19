@@ -2,6 +2,27 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+
+**August 19, 2021** - General Meeting: [https://indico.mit.edu/event/148/](https://indico.mit.edu/event/148/)
+
+
+
+**August 12, 2021** - General Meeting: [https://indico.mit.edu/event/148/](https://indico.mit.edu/event/148/)
+
+
+- [ ] Ernie will talk with Chris to get the changes to the magnet to match expectations.
+- [ ] Jim, Ernie, Thomas, and Ben will discuss offline (and before the next meeting )the details of what the target chamber needs to mate with.
+- [ ] Thomas will connect us with the group that has been using fiber optic detector instruments in the hall.
+- [ ] Bob Laxdal will forward information on the temperature monitoring for ISAC
+- NSF meeting on monday, Elena and Bill, seemed to go well.  They cautioned against partial/split funding for postdocs for the possible complication of getting benefits etc.  MIT gives full benefits if a postdoc is at least 50% funded.  There was more follow-up discussion of how to most usefully split a post-doc across our institutions.
+- Xiaqing showed some changes to the coil design that were made (link).  The changes Chris made to the coil and yoke don't match what Ernie expected to be done.  Thomas points out that the asymmetry seen in the y direction is a natural consequence of a C vs H yoke.  Ernie agrees, and notes other ways to compensate this.  Some of these have been applied to this design, but not all.
+-thomas planche brought up the installation which we hope to do in the september shutdown.  Some notes:  Beam goes from big pipe to small pipe.  Size of the exit pipe is smaller than the beam aperture in the beamline.  Jim notes we can supply a different chamber if needed.  Just needs dimensions from Thomas:  His requirement is no less than 2" diameter pipes. Thomas wants to avoid any small apertures that aren't instrumented to detect beam loss.    The resulting chamber wants at least one observation port so we can point an IR gun at the target.
+They'll assume 18" plug in length and 4" up-stream and down-stream flanging.  They need also a bellows on one side, and a superstructure (what does the bottom look like?).  Bates will provide a structure at the right height -- just need to know the beam height.
+-how well can ARIEL currently measure and control the beam?  Radiation monitors, beam monitors, steering etc?  They have a variety of measurements, including a DCCT
+-The SRF requires high cleanliness, so we may need to install fast-acting valves, need to consider how to trigger them, in order to prevent contamination fromk damage to the target etc that would force a shutdown, stripdown, and reconditioning.  Beampipe is all taken to be UHV -- 10-8 scale or better.
+-regarding using a quartz window, Thomas mentioned they'd had a window shatter due to radiation damage.  Ernie points out that pyrex glass is not vulnerable to that same failure mode, and fiber optic is also possible.  
+-Stan presented on magnetic field monitoring.
+
 **August 5, 2021** - General Meeting: [https://indico.mit.edu/event/147/](https://indico.mit.edu/event/147/)
 
 ACTION ITEMS:
