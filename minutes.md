@@ -31,8 +31,8 @@ They'll assume 18" plug in length and 4" up-stream and down-stream flanging.  Th
 
 ACTION ITEMS:
 
-- [ ] Xiaqing will implement the solidworks model from Ernie this evening, then send the results to Jan so he can look at the impact the modified current has on the resolution.
-- [ ] Ernie will ask where the 1B detector ended up (if it was still mounted when they went to Bates)
+- [x] Xiaqing will implement the solidworks model from Ernie this evening, then send the results to Jan so he can look at the impact the modified current has on the resolution. _This was done, but the model was not what was expected, so they need to iterate._
+- [x] Ernie will ask where the 1B detector ended up (if it was still mounted when they went to Bates).  _It was found at Bates._
 - [ ] Bobby is setting the 1B magnet to local control so that Ernie/Bates can run it (with a thermal camera) and see how much current it can accept.
 
 - In terms of an experiment early next year, we could use the 1B scintillator patch -- ~5cm x ~10cm?, high amplification, SiPM readout.  Details would be in Charles Epstein's thesis.  More likely we would like a gem stack from michael (he says march is tractable).  Rita has expressed interest in general, but not in time for that test, probably.  Mike Hasinoff will look into what is available at TRIUMF, but probably nothing large enough to fully cover.
