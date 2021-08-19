@@ -3,7 +3,11 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 ***
 
 
-**August 19, 2021** - General Meeting: [https://indico.mit.edu/event/148/](https://indico.mit.edu/event/148/)
+**August 19, 2021** - General Meeting: [https://indico.mit.edu/event/149/](https://indico.mit.edu/event/149/)
+- [ ] Ross will email the organizing committee to begin a separate discussion.
+- Discussed the CFI grant strategy -- some discussion of how Darklight enables ARIEL upgrade and vice versa, funding-wise.
+- The SBU side of the Moore grant has been resolved save waiting for a final signature.  Original budget is expect to be accepted per the grant specifications.  Now we need to start convening the actual Organizing Committee.
+- Harald Merkel discussed the NINO readout board as it could be used to generate a high-resolution TDC.  Readout through SoC FPGA/hybrid board, ~150$ per board.
 
 
 
