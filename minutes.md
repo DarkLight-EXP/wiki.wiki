@@ -2,9 +2,14 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**September 30, 2021** - General Meeting: [https://indico.mit.edu/event/197/](https://indico.mit.edu/event/197/)
+- Discussed the cabling needed to put some basic radiation monitors near the test chamber.  18.6 m shv cables are the longest folks in Canada have found.  Doug believes we have a supply of 5m cables, but these are minimally helpful.  Conservatively, we'd like a 50m cable.
+- The chamber and associated parts are in Washington state, waiting to cross the border (red tape).
+- Mike et al. couldn't get access to the area yet last week (linac group still running), but now there's the 1 month shutdown, so should have access next week sometime -- will be able to look at the cable routing.  Richard asks for a video of the area.
+- Due to the Canadian holiday today, TRIUMF and SBU folks will push off their meeting on the administrative details of the workshop to next week, pending Jana's availability (vacation?)
 
 **August 19, 2021** - General Meeting: [https://indico.mit.edu/event/149/](https://indico.mit.edu/event/149/)
-- [ ] Ross will email the organizing committee to begin a separate discussion.
+- [x] Ross will email the organizing committee to begin a separate discussion.
 - Discussed the CFI grant strategy -- some discussion of how Darklight enables ARIEL upgrade and vice versa, funding-wise.
 - The SBU side of the Moore grant has been resolved save waiting for a final signature.  Original budget is expect to be accepted per the grant specifications.  Now we need to start convening the actual Organizing Committee.
 - Harald Merkel discussed the NINO readout board as it could be used to generate a high-resolution TDC.  Readout through SoC FPGA/hybrid board, ~150$ per board.
