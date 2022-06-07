@@ -2,6 +2,9 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+
+**June 2, 2022** - Resurrecting this...
+
 **September 30, 2021** - General Meeting: [https://indico.mit.edu/event/197/](https://indico.mit.edu/event/197/)
 - Discussed the cabling needed to put some basic radiation monitors near the test chamber.  18.6 m shv cables are the longest folks in Canada have found.  Doug believes we have a supply of 5m cables, but these are minimally helpful.  Conservatively, we'd like a 50m cable.
 - The chamber and associated parts are in Washington state, waiting to cross the border (red tape).
