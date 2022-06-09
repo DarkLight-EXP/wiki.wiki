@@ -6,8 +6,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 **June 9, 2022* - General Meeting: [https://indico.mit.edu/event/425/](https://indico.mit.edu/event/425/)
 - Discussed restarting the minutes.  We will rotate responsibilities monthly, per vote of the attending folks.  SBU will have the remainder of the month of June.  Then it will move to MIT (and they can nominate the next victim, for now.  We should move to something more formal afterward).
 - Yesterday, Richard led a discussion of the white paper we would like to add as a preface to the proceedings.  
-- [x] Ross will post Richard's [slides](https://indico.mit.edu/event/425/contributions/757/attachments/380/694/Screen%20Shot%202022-06-08%20at%205.17.06%20PM.png)
-) from the editors meeting yesterday.
+- [x] Ross will post Richard's [slides](https://indico.mit.edu/event/425/contributions/757/attachments/380/694/Screen%20Shot%202022-06-08%20at%205.17.06%20PM.png) from the editors meeting yesterday.
 - Jan has added the OLYMPUS generator to the suite of DarkLight repos -- it is not in our repo, but in the collaboration set.
 - Magnet:  Ernie took the model from Harald and opened it, but was not able to extract what he needed.  Once he has the pole and coil geometry, he can design the rest of the magnet, with the return yoke etc, that fits in the space allowed.
 - [ ] Ernie will iterate with Harald to get the magnet design moving
