@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-** June 16, 2022 * - General Meeting: [https://indico.mit.edu/event/446/](https://indico.mit.edu/event/446/)
+**June 16, 2022** - General Meeting: [https://indico.mit.edu/event/446/](https://indico.mit.edu/event/446/)
 1. Doug created an agenda for the meeting, but have a lack of attached presentations
 2. Ross is still working on payment mechanisms at SBU for the workshop. Has identified a single person to approve the process
     1. IOP has set up a link to submit conference proceedings
