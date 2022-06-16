@@ -66,7 +66,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
     1. Hosted on MIT wikis
 13. Jan and Ross will show how to upload images to GitHub
 
-**June 9, 2022* - General Meeting: [https://indico.mit.edu/event/425/](https://indico.mit.edu/event/425/)
+**June 9, 2022** - General Meeting: [https://indico.mit.edu/event/425/](https://indico.mit.edu/event/425/)
 - Discussed restarting the minutes.  We will rotate responsibilities monthly, per vote of the attending folks.  SBU will have the remainder of the month of June.  Then it will move to MIT (and they can nominate the next victim, for now.  We should move to something more formal afterward).
 - Yesterday, Richard led a discussion of the white paper we would like to add as a preface to the proceedings.  Ross reports they will extend the paper lengths to 10 pages.
 - [x] Ross will post Richard's [slides](https://indico.mit.edu/event/425/contributions/757/attachments/380/694/Screen%20Shot%202022-06-08%20at%205.17.06%20PM.png) from the editors meeting yesterday.
