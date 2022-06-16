@@ -2,6 +2,69 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+** June 16, 2022 * - General Meeting [https://indico.mit.edu/event/446/]{https://indico.mit.edu/event/446/}
+1. Doug created an agenda for the meeting, but have a lack of attached presentations
+2. Ross is still working on payment mechanisms at SBU for the workshop. Has identified a single person to approve the process
+    1. IOP has set up a link to submit conference proceedings
+    2. IOP require independent referee for proceedings, need someone outside of Darklight
+    3. Do we have a nominee for referee?
+    4. It is suggested we reach outside of SBU for a referee
+    5. Jan suggests a few names at MIT
+    6. Ross suggests someone at TRIUMF, maybe not on ARIEL
+    7. Maybe Rouven Essig? Knows Dark Matter from electron scattering
+    8. Ethan brought up the DarkLight proceedings and suggested adding everyone’s name to the proceeding as it is the first publication for this iteration of DarkLight. General agreement from the attendees.
+3. Kate brings up timing of simulation meeting.
+    1. We agree to move to weekly rather than biweekly for simulation meeting
+    2. For new folks we are at a point where we understand the tools
+    3. Working on creating a limit plot using existing simulation tools
+    4. Jan has an additional student named Austin Colon who will be joining over the summer
+    5. Request for Ethan to add Slack invite link to minutes
+        1. https://join.slack.com/t/darklight-hq/shared_invite/zt-1ay7gkc4z-owCq7QpadFyVWVW70u1lkQ
+4. Magnet discussion
+    1. Ernie is on vacation
+    2. Harald is not present but Jan will speak to him in person tomorrow
+    3. Aveen wants a map of the field lines with some measurements
+    4. Harald slides are almost sufficient but missing a little bit of detail
+    5. Ross wonders if anyone from TRIUMF has had a chance to look at the magnet designs
+        1. Aveen mentions Rick Bartman looked briefly and thought it looks reasonable. No obvious blocks for this design. Rick is head of beam physics department
+5. Aveen mentions cryomodules are cooled down and planning some tests.
+    1. DarkLight tests planned in July
+    2. Does TRIUMF need extra hands for tests?
+        1. Aveen does not think so
+    3. Need people more for the test experiment next spring
+6. Michael says SSP module has been unpacked and equipped with optical transceivers in LERF lab. Has online zero suppression to alleviate VME readout of GEMS
+    1. GEMs could produce GB/s of data given how large they are. Zero suppression could reduce by factor of 5 to 10
+    2. Have FPGA based real time assessment of clusters and fired strips
+    3. Same as SBS program at JLab
+    4. Just starting commissioning, leak tests, etc.
+7. Kate has been working on trigger detectors. Using Alpha-G system. 
+    1. Not getting optimal timing. Working on offline corrections.
+    2. Currently at 1 ns resolution
+    3. Want to replicate Alpha-G performance before continuing
+    4. They measure the time resolution using cosmic rays and time difference from double ended readout. 15 cm long paddles, path length variation could be a non-trivial effect on resolution
+    5. Not using MAGIX board yet
+    6. System does also record pulse height. Attempted to correct for walk effect
+    7. Built in amplification is too big for signals, things get clipped at the maximum
+8. Jan had a student who was interested in hardware, but is gone for the summer
+    1. Ross and Jan want to revisit the hardware at SBU when Jan returns
+9. SNOWMASS discussion with Richard
+    1. Whole process was paused by COVID, but is restarting
+    2. Richard is a co-convener for accelerator BSM and precision physics searches
+    3. Richard can ensure DarkLight is mentioned in the document
+    4. Can include two page Letter of Interest into SNOWMASS if people are interested
+    5. Good to do in conjunction with conference proceedings
+10. Doodle poll for next meeting
+    1. No time works for everyone
+    2. Monday 1-2 PM Eastern time is best, but missing Harald and Ernie
+    3. Thursday afternoon might be good, but miss some TRIUMF people
+        1. Some schedules restricted by teaching responsibilities which change soon
+    4. Maybe we schedule a magnet design meeting and have them report back to group meeting
+    5. Likely will need to schedule a second doodle poll when semester starts
+    6. Moving to Monday at 1-2 PM Eastern time, but we will skip June 20th given short time scale
+11. Doug will set up a magnet meeting
+12. Doug set up another wiki to upload images
+    1. Hosted on MIT wikis
+13. Jan and Ross will show how to upload images to GitHub
 
 **June 9, 2022* - General Meeting: [https://indico.mit.edu/event/425/](https://indico.mit.edu/event/425/)
 - Discussed restarting the minutes.  We will rotate responsibilities monthly, per vote of the attending folks.  SBU will have the remainder of the month of June.  Then it will move to MIT (and they can nominate the next victim, for now.  We should move to something more formal afterward).
