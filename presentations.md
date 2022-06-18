@@ -6,3 +6,5 @@
 [APS Meeting, April 9-12, 2022, New York](https://meetings.aps.org/Meeting/APR22/Session/Z11.2) - 20220412 - [Search for New Physics ... - Ross Corliss, SBU](https://wikis.mit.edu/confluence/download/attachments/203655573/DLatARIEL.APS.April.Meeting.2022.pdf?version=1&modificationDate=1655322507000&api=v2)
 
 [PP-EEC, March 24, 2022, TRIUMF, Vancouver](https://meetings.triumf.ca/event/283/timetable/#20220324) - 20220324 - [DarkLight ... - Jan Bernauer, SBU](https://meetings.triumf.ca/event/283/contributions/3489/attachments/2658/3168/DarkLight-PP-EEC-2022.pdf)
+
+[Slides on DarkLight@ARIEL Beam Optics](https://wikis.mit.edu/confluence/download/attachments/203655566/Dark_Light_Slides.pdf?version=1&modificationDate=1655323854000&api=v2) - 20220113 - Aveen Mahon
