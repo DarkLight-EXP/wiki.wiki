@@ -1,4 +1,4 @@
-# Welcome to the DarkLight@ARIEL wiki!
+# Introduction
 
 
 [[Documentation|Documentation]]
