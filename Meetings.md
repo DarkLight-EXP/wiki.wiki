@@ -6,4 +6,5 @@
 # Weekly Meetings with links to videos and transcripts
 * [20220616](https://indico.mit.edu/event/446/)
 * [20220609](https://indico.mit.edu/event/425/)
-* [20220602](https://indico.mit.edu/event/401/)
+* [20220519](https://indico.mit.edu/event/362/)
+* [20220512](https://indico.mit.edu/event/361/)
