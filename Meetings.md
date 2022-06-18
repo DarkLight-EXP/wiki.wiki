@@ -2,3 +2,4 @@
 * [20220527 - TRIUMF](https://indico.mit.edu/event/423/)
 
 # Weekly Meetings
+* [20220616](https://indico.mit.edu/event/446/)
