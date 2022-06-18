@@ -5,6 +5,8 @@ Welcome to the DarkLight@ARIEL wiki!
 
 [[Workshops|Workshops]]
 
+[[Meetings|Meetings]]
+
 [[Minutes and Indico Links (for searching)|minutes]]
 
 [[Presentations|presentations]]
