@@ -1,3 +1,3 @@
-[[DarkLight @ ARIEL Milestones|DarkLight @ ARIEL Milestones] - 20220601 - Richard Milner
+[[DarkLight @ ARIEL Milestones|DarkLight @ ARIEL Milestones]] - 20220601 - Richard Milner
 
 [DarkLight Review - 20220220 - Douglas Hasell](https://wikis.mit.edu/confluence/download/attachments/203655559/DarkLight_Review.pdf?version=1&modificationDate=1655323477000&api=v2)
