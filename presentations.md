@@ -1,1 +1,3 @@
 [IPP Symposium, May 28-29, 2022](https://indico.cern.ch/event/1077282/timetable/#20220528) - 20220529 - [DarkLight@ARIEL - Kate Pachal, TRIUMF](https://indico.cern.ch/event/1077282/contributions/4844982/attachments/2452218/4202366/DarkLight-IPP-2022.pdf)
+
+[APS Meeting, April 9-12, 2022](https://meetings.aps.org/Meeting/APR22/Session/Z11.2) - [DarkLight - Ross Corliss, SBU](https://wikis.mit.edu/confluence/download/attachments/203655573/DLatARIEL.APS.April.Meeting.2022.pdf?version=1&modificationDate=1655322507000&api=v2)
