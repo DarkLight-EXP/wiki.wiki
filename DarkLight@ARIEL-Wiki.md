@@ -7,8 +7,6 @@
 
 [[Meetings|Meetings]]
 
-[[Minutes and Indico Links (for searching)|minutes]]
-
 [[Presentations|presentations]]
 
 [[Drawings, Sketches, and CAD Files|Drawings, Sketches, and CAD Files]]
