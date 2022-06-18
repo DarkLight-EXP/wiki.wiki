@@ -1,6 +1,7 @@
 Welcome to the DarkLight@ARIEL wiki!
 
 
+[[Workshops|Workshops]]
 
 [[Minutes and Indico Links (for searching)|minutes]]
 
