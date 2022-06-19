@@ -1,7 +1,7 @@
 ## Collaboration Meetings
 * [20220527 - TRIUMF](https://indico.mit.edu/event/423/)
 
-## [Weekly Meeting Minutes with links to Indico page](https://github.com/DarkLight-EXP/wiki/wiki/minutes)
+## [Weekly Meeting Minutes with links to Indico page]()
 
 ## Weekly Meetings with links to videos and transcripts
 * [20220616](https://indico.mit.edu/event/446/)
