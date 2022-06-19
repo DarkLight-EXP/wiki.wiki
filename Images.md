@@ -6,4 +6,4 @@
 
 [Test Target on ARIEL beamline](https://wikis.mit.edu/confluence/display/DLatARIEL/Test+Target+on+Beamline) - 20220106 - Douglas Hasell
 
-[Photos of ARIEL Beamline](https://wikis.mit.edu/confluence/pages/editpage.action?pageId=204278586) - 20211220 - Kate Pachal and Stan Yen
+[Photos of ARIEL Beamline](https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Beamline) - 20211220 - Kate Pachal and Stan Yen
