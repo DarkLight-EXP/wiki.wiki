@@ -1,1 +1,1 @@
-Welcome to the wiki wiki
+Welcome to the wiki for the DarkLight experiment.  Useful links are to the right.
