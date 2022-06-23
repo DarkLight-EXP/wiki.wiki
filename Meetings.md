@@ -29,4 +29,4 @@
 * [20220120](https://indico.mit.edu/event/274/)
 * [20220120](https://indico.mit.edu/event/273/)
 
-## Simulation meeting minutes
+## [Simulation meeting minutes](https://github.com/DarkLight-EXP/wiki/wiki/Simulation-meeting-minutes)
