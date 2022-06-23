@@ -7,3 +7,14 @@ You can develop code from either a branch in the main repository or a fork (to f
 
 The following instructions cover individual tasks you might need. Let us know if something is missing.
 
+## Creating a branch for development from your own fork
+
+
+
+## Creating a branch for development in the main repository
+
+
+## Merging your branch into master of the main repository
+
+
+## Merging someone else's changes into your branch
