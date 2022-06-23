@@ -9,6 +9,13 @@ The following instructions cover individual tasks you might need. Let us know if
 
 ## Creating a branch for development from your own fork
 
+In your repository, run `git remote -v` and see if your only remote is your fork or if you have the main repository too. Here's what it looks like if you have only got your fork:
+
+```
+> git remote -v
+origin	https://github.com/kpachal/resolution.git (fetch)
+origin	https://github.com/kpachal/resolution.git (push)
+```
 
 
 ## Creating a branch for development in the main repository
