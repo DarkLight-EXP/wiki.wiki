@@ -1,5 +1,12 @@
 ## June 23, 2022
 
+* Discussed Dean’s work automating parameter selection 
+    * Central momentum looks good for symmetric angles
+    * Still thinking about scattered electron energy range
+* Talked about background estimation: how do we get random backgrounds? No one has tried yet
+* Coordinate system: theta is around horizontal plane, 0 is along beam line and it’s positive and negative out the two sides. Phi is around the z axis and goes from 0 to 2pi: when theta = ~ 1 degree, all values of phi are pointing down the beam line 
+* Ethan will try to organise wiki into folders
+* Ethan brought up abstracts for DNP: how many talks should we submit? We will discuss more in DL meeting on Monday
 
 ## June 16 2022
 
