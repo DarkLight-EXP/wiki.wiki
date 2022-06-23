@@ -63,5 +63,15 @@ If you don't have this extra stuff in the command you'll get the error "fatal: T
 
 ## Merging your branch into master of the main repository
 
+Create a pull request using the web interface and let it compare your changes and tell you if you have any merge conflicts. If these are simple I think they can also be resolved via the web interface. If they're more complicated, we may need to play with rebasing. Let's fill this in as specific problems emerge that we need to talk about!
+
+**Currently the resolution repository is set to automatically delete branches from the remote once they have been merged.** This makes it clean to create a new branch of the same name for your next changes. This will **not** delete the branch from your local version of the repository. If you want to get rid of local branches that have been merged/deleted upstream, see commands [here](https://digitaldrummerj.me/git-remove-local-merged-branches/).
 
 ## Merging someone else's changes into your branch
+
+If you want to merge changes from another branch into your working branch, then from your working branch do:
+
+`git pull origin` (or whatever remote their changes are on)
+`git merge their-dev-branch`
+
+If their working branch is on their own fork, add it as a remote first following the instructions in the [top section](#creating-a-branch-for-development-from-your-own-fork).
