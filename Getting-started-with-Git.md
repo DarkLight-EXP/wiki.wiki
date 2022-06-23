@@ -1,4 +1,4 @@
-The following instructions should work for any code repository in `DarkLight-Exp`.
+The following instructions should work for any code repository, but we will use `DarkLight-EXP/resolution` as an example.
 
 You can develop code from either a branch in the main repository or a fork (to fork a repository, click `Fork` in the top right hand corner of the main page.) Whether you use a fork or simply a branch, the main principles to follow are:
 
@@ -13,6 +13,17 @@ The following instructions cover individual tasks you might need. Let us know if
 
 ## Creating a branch for development in the main repository
 
+Make sure your local version of the code is up to date:
+`git fetch`
+
+Create a new branch matching the current state of `origin/master`, but not "tracking" it: that means you won't automatically push to master.
+`git checkout -b my-dev-branch --no-track origin/master`
+
+Make and commit your changes. To push your commits, the first time you push from this branch you'll need to set the upstream to be a matching branch in the remote:
+`git push -u origin my-dev-branch`
+If you don't have this extra stuff in the command you'll get the error "fatal: The current branch my-dev-branch has no upstream branch."
+
+After future commits you can just `git push` as usual.
 
 ## Merging your branch into master of the main repository
 
