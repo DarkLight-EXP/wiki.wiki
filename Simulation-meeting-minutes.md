@@ -1,3 +1,34 @@
+## June 30, 2022
+
+Angle of the A' before it decays in the lab system: should be forward peaked (and it is)
+Decay angle: essentially a measure of how asymmetric it is; if this was 90 degrees we would have symmetric placement spectrum.
+ 
+Re the new approximations from Dean, do people want this in master? Yes - but specify how to use hand tinkering versus the approximations. Put it in README
+ 
+Normalisation explained by Jan: background is normalised to a given luminosity (microbarns). Signal also comes out in microbarns but instead of assuming a fixed mass it's a range of mass. Pick the bin where the mass you want is in and say the cross section over that bin doesn't vary, so that's the right cross section, and then you multiply by a scale factor.
+Me: what scale factor?
+Jan: this paper https://arxiv.org/pdf/1303.2540.pdf Equation between 13 and 14 where delta M is bin width in your histogram. Multiply by single bin normalisation; bin width is delta M in here.
+Cross section sanity check: yes the QED production is smaller than the resonant A' production. 
+Actual signal distribution will be a Gaussian with width = 125 keV and normalisation = that
+ 
+Random background: is RadGen the correct thing to be using? Yes. Has anyone tried it yet? -> Maybe Wouter, he got it so it can compile
+Jan thinks we have to run "advanced_test" (?) which was hacked into the tests in order to get something out quickly. First argument is random seed, 2nd is beam energy (MeV). Clean up and document? Jan thinks everything is in MeV
+Calculation: positron rate * electron rate in other spectrometer/ beam bunch rate, doing it all in hz
+Electron rate: this actually also gives us a cross section. Gives us an average rate in the acceptance. We want to change that so it can read the config file of the other one. Might be in cm^2 or cm^-1 or something.
+Will need to do an additional run with MainzGen with electron acceptance turned off so we just determine acceptance from the positron acceptance alone. That gives positron rate. Note this will change the ranges again so we'll need to re-tune. But there's already a flag in the code for that.
+Careful with the radiative generator. One setting needs to make a TFoam (?) first and that takes forever. So don't do that. Cross section is peaked for ISR close to the electron direction but not quite, so you have to force generation in this other range.
+Tfoam samples the phase space and makes approximate cells with equal rate and then goes from there. Not what we want here but interesting!
+The mode that's in Jan's script should do what we want.
+ 
+Quads: right now the design is where we can't get the magnet on. Need to know where to put the screws. Mainz had some interest in building these. Need everyone to agree on the design. 
+TODO: can we schedule a meeting to converge on the quads in the next few weeks? Then we could begin manufacture.
+ 
+Spectrometer sim: have updated field with the new design from Harald. Still need to figure out what's going on in the overlap region: the field is in a box around the spectrometer (i.e. field outside the spectrometer is included too) - what do we do where the two fields overlap? Add them? Cut them? Chenxi has already solved this.
+So then next step is to go ahead and get resolutions.
+Two things not perfect in there: some thickness for the GEMs which is not the true thickness, and no layer for the vacuum volume - needs to be a window at the end of the spectrometer. Are we doing proper spread along the target thickness for the outgoing tracks? Like, should go from a random vertex inside the target not (0, 0, 0)? Chenxi - yes. And it's a 1 micron target? (Unsure). So what's not included is random scattering of incoming beam in the target before we radiate the new particle. Probably a minor effect.
+TODO for Chenxi: document how the reconstruction works, in words/equations/diagrams as well as in code comments. Appendix for TDR?
+
+
 ## June 23, 2022
 
 * Discussed Dean’s work automating parameter selection 
