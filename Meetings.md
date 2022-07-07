@@ -35,12 +35,12 @@
 <details>
 <summary>Quadrupole meeting, July 6 2022</summary>
 
-Status of beamline simulation? What matters?
-Thomas: what is important is the work that isn't just machining. Electrical connections with the right standard, supported on a stand, cables, power supplies, controls, … Before we bring and install something we need a design review with the beamlines, power supply people, etc. This could happen before or after machining.
-Ernie: is there a basic set of specs? Bore, integrated field length, etc?
-Thomas: Aveen has produced that. No requirements document but Aveen has a design with those items. We can put together specs. Just needs to be 5 lines long.
-Jan: Harald made a possible design with numbers from TRIUMF (https://indico.mit.edu/event/425/contributions/759/attachments/379/693/DLQuad.pdf)
-Aveen: this is all in Harald's slides from a few weeks back.
+Status of beamline simulation? What matters?  
+Thomas: what is important is the work that isn't just machining. Electrical connections with the right standard, supported on a stand, cables, power supplies, controls, … Before we bring and install something we need a design review with the beamlines, power supply people, etc. This could happen before or after machining.  
+Ernie: is there a basic set of specs? Bore, integrated field length, etc?  
+Thomas: Aveen has produced that. No requirements document but Aveen has a design with those items. We can put together specs. Just needs to be 5 lines long.  
+Jan: Harald made a possible design with numbers from TRIUMF (https://indico.mit.edu/event/425/contributions/759/attachments/379/693/DLQuad.pdf). 
+Aveen: this is all in Harald's slides from a few weeks back.  
 Thomas: dunno how much we have to stick with procedure at triumf. Usually we have to produce a requirements document and then do design review (just a quick meeting), get one or two recommendations, and after that we start cutting steel and buying stuff. Could be done that in a week.
 
 TODO Aveen and Kate: write a requirements doc for the quads.
@@ -89,14 +89,14 @@ Ernie: still talk to the guys at Aster though to see how easy this is.
 Thomas: yeah but that sounds good
 
 TODO summary in order:
-	- Aveen and Kate write a requirements doc
-	- Thomas will email everyone with the specs for the power supplies and the exact one we're currently using.
-	- Ernie/Aveen/Kate sends the requirements doc and a sketch from Aveen to the folks at the permanent magnet making company for a quote
-	- Harald puts together a nice little doc of a page or two with the proposed electromagnet design
-	- In parallel, Kate and Aveen work out a radiation estimate for the permanent magnets to see if they'd survive
-	- Team agrees on one of the two designs
-	- Kate schedules a design review meeting with TRIUMF experts
-	- We get design approved and start manufacturing
+* Aveen and Kate write a requirements doc
+* Thomas will email everyone with the specs for the power supplies and the exact one we're currently using.
+* Ernie/Aveen/Kate sends the requirements doc and a sketch from Aveen to the folks at the permanent magnet making company for a quote
+* Harald puts together a nice little doc of a page or two with the proposed electromagnet design
+* In parallel, Kate and Aveen work out a radiation estimate for the permanent magnets to see if they'd survive
+* Team agrees on one of the two designs
+* Kate schedules a design review meeting with TRIUMF experts
+* We get design approved and start manufacturing
 
 Timeline: magnets wanted around March 2023. So we really need to converge this summer.
 Decided to hold another meeting same time next week, brief, to check in.
