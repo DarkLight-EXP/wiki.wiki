@@ -43,50 +43,50 @@ Jan: Harald made a possible design with numbers from TRIUMF (https://indico.mit.
 Aveen: this is all in Harald's slides from a few weeks back.  
 Thomas: dunno how much we have to stick with procedure at triumf. Usually we have to produce a requirements document and then do design review (just a quick meeting), get one or two recommendations, and after that we start cutting steel and buying stuff. Could be done that in a week.
 
-TODO Aveen and Kate: write a requirements doc for the quads.
+TODO Aveen and Kate: write a requirements doc for the quads.  
 TODO for Kate: schedule a design review meeting with whoever Thomas says are the experts we need.
 
-Thomas: should we re consider permanent magnets? Lots simpler.
-Jan: downside is no way to adjust (practically).
-Thomas: we could have sections we can add or remove.
-Ernie: Halbach array? Aveen: yes. 
-Thomas: we have almost no experience with permanent magnets
-Ernie: has a better idea of what's up, but thinks this is super expensive to make.
-Thomas: yeah but the shape doesn't have to be perfect
-Ritu: shouldn't we double check that we don't have anything lying around we can use?
-Thomas: yeah and you have a good design
-Jan: only need new horseshoes with that design, can keep the coil we already have
-Jan: can we follow both plans (permament magnet & new electromagnet) and decide later?
-Aveen: could we present both designs at the meeting?
-Thomas: better if we know what we want first
-Jan: the permanent magnet has a higher risk because we are less familiar with it, and the radiation is a danger
+Thomas: should we re consider permanent magnets? Lots simpler.  
+Jan: downside is no way to adjust (practically).  
+Thomas: we could have sections we can add or remove.  
+Ernie: Halbach array? Aveen: yes.   
+Thomas: we have almost no experience with permanent magnets. 
+Ernie: has a better idea of what's up, but thinks this is super expensive to make.  
+Thomas: yeah but the shape doesn't have to be perfect.  
+Ritu: shouldn't we double check that we don't have anything lying around we can use?  
+Thomas: yeah and you have a good design.  
+Jan: only need new horseshoes with that design, can keep the coil we already have. 
+Jan: can we follow both plans (permament magnet & new electromagnet) and decide later?  
+Aveen: could we present both designs at the meeting?  
+Thomas: better if we know what we want first.  
+Jan: the permanent magnet has a higher risk because we are less familiar with it, and the radiation is a danger.  
 
-TODO Aveen and Kate: check radiation
+TODO Aveen and Kate: check radiation.  
 
-Ernie: these guys make permanent magnets http://www.sabrllc.net/
-Thomas: email them with a sketch from Aveen, the requirements doc, whatever, and that is the design
-TODO us: contact them
-Jan: if it's cheap great, if it's prohibitively expensive then it's out anyway. Contact them? 
-Ernie: it'll depend on material
-Aveen: we need radiation hardness, that will 
+Ernie: these guys make permanent magnets http://www.sabrllc.net/  
+Thomas: email them with a sketch from Aveen, the requirements doc, whatever, and that is the design.  
+TODO us: contact them  
+Jan: if it's cheap great, if it's prohibitively expensive then it's out anyway. Contact them?  
+Ernie: it'll depend on material  
+Aveen: we need radiation hardness  
 
-Harald: Mainz doesn't have time to produce an electromagnet right now. Needs to be somewhere else.
-Ernie: could potentially make it but needs to talk to Jim before they could commit anything.
-Jan: can it be water cut? Answer: maybe
+Harald: Mainz doesn't have time to produce an electromagnet right now. Needs to be somewhere else.  
+Ernie: could potentially make it but needs to talk to Jim before they could commit anything.  
+Jan: can it be water cut? Answer: maybe. 
 
-Jan: recycle parts from existing quad? 
-Thomas: no spare power supplies, but that would solve other problems
-Jan: can we send an email with the specs of the power supplies? Then we can see if anyone has one
-Thomas: sure but the best is to buy exactly the same power supply we already have, so we can swap around for repairs etc.
-Jan: OK so send what we have.
-Thomas: can do. The cost is around (cheap)
+Jan: recycle parts from existing quad?  
+Thomas: no spare power supplies, but that would solve other problems.  
+Jan: can we send an email with the specs of the power supplies? Then we can see if anyone has one  
+Thomas: sure but the best is to buy exactly the same power supply we already have, so we can swap around for repairs etc.  
+Jan: OK so send what we have.  
+Thomas: can do. The cost is around 1k but installation/person-power is the trickier bit  
 
-Harald points out that standard off the shelf permanent magnets with extra stuff added by us may be cheaper. He can try to make a calculation if this is possible.
-Thomas: yes we could really use your expertise here - how does it work?
-Ernie: yeah buy off the shelf and then modify
-Thomas: so you still machine the same shape of the steel but the magnet itself is off the shelf
-Ernie: still talk to the guys at Aster though to see how easy this is.
-Thomas: yeah but that sounds good
+Harald points out that standard off the shelf permanent magnets with extra stuff added by us may be cheaper. He can try to make a calculation if this is possible.  
+Thomas: yes we could really use your expertise here - how does it work?  
+Ernie: yeah buy off the shelf and then modify  
+Thomas: so you still machine the same shape of the steel but the magnet itself is off the shelf  
+Ernie: still talk to the guys at Aster though to see how easy this is.  
+Thomas: yeah but that sounds good  
 
 TODO summary in order:
 * Aveen and Kate write a requirements doc
