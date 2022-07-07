@@ -36,12 +36,12 @@
 <summary>Quadrupole meeting, July 6 2022</summary>
 
 Status of beamline simulation? What matters?  
-Thomas: what is important is the work that isn't just machining. Electrical connections with the right standard, supported on a stand, cables, power supplies, controls, … Before we bring and install something we need a design review with the beamlines, power supply people, etc. This could happen before or after machining.  
+Thomas: lots of important work that isn't just machining. Electrical connections with the right standard, supported on a stand, cables, power supplies, controls, … we need a design review with the beamlines, power supply people, etc. This could happen before or after machining.  
 Ernie: is there a basic set of specs? Bore, integrated field length, etc?  
-Thomas: Aveen has produced that. No requirements document but Aveen has a design with those items. We can put together specs. Just needs to be 5 lines long.  
+Thomas: Aveen has produced that. We can put together specs in a short requirements document.  
 Jan: Harald made a possible design with numbers from TRIUMF (https://indico.mit.edu/event/425/contributions/759/attachments/379/693/DLQuad.pdf). 
-Aveen: this is all in Harald's slides from a few weeks back.  
-Thomas: dunno how much we have to stick with procedure at triumf. Usually we have to produce a requirements document and then do design review (just a quick meeting), get one or two recommendations, and after that we start cutting steel and buying stuff. Could be done that in a week.
+Aveen: specs are in Harald's slides.  
+Thomas: dunno how much we have to stick with procedure at triumf. Usually we have to produce a requirements document and then do design review (just a quick meeting), get one or two recommendations, and after that we start cutting steel and buying stuff. Could do it in a week.
 
 TODO Aveen and Kate: write a requirements doc for the quads.  
 TODO for Kate: schedule a design review meeting with whoever Thomas says are the experts we need.
@@ -54,7 +54,7 @@ Thomas: we have almost no experience with permanent magnets.
 Ernie: has a better idea of what's up, but thinks this is super expensive to make.  
 Thomas: yeah but the shape doesn't have to be perfect.  
 Ritu: shouldn't we double check that we don't have anything lying around we can use?  
-Thomas: yeah and you have a good design.  
+Thomas: yeah and you have a good design for an electromagnet already  
 Jan: only need new horseshoes with that design, can keep the coil we already have. 
 Jan: can we follow both plans (permament magnet & new electromagnet) and decide later?  
 Aveen: could we present both designs at the meeting?  
@@ -79,7 +79,7 @@ Thomas: no spare power supplies, but that would solve other problems.
 Jan: can we send an email with the specs of the power supplies? Then we can see if anyone has one  
 Thomas: sure but the best is to buy exactly the same power supply we already have, so we can swap around for repairs etc.  
 Jan: OK so send what we have.  
-Thomas: can do. The cost is around 1k but installation/person-power is the trickier bit  
+Thomas: can do. The cost is cheap (around 1k) but installation/person-power is the trickier bit  
 
 Harald points out that standard off the shelf permanent magnets with extra stuff added by us may be cheaper. He can try to make a calculation if this is possible.  
 Thomas: yes we could really use your expertise here - how does it work?  
