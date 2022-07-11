@@ -2,6 +2,48 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**7/11/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/509/)
+1. Doug presented the outline for the TDR available of OverLeaf link to outline on Indico page
+    1. Basically a copy of the old TDR broken into separate files
+    2. Added a section on Simulation
+    3. Added an appendix for detail not needed in main body
+    4. Assign names for responsible people
+    5. Timeline is mid August so ~1 month
+    6. Simulation should include event rates, background rates, resolution, and comparison with limits
+    7. NA64 new result
+2. Workshop
+    1. Little new information but Richard said there was one meeting on White Paper
+
+3. Simulation had a meeting last week (minutes on Wiki)
+   1. Mike said they would use a different platform to generate more data
+   2. Software is now reasonably well understood
+
+4. Magnet
+    1. Jan, Harald, and I meet last Thursday discussed spectrometers and quadrupoles
+    2. Waiting on Ernie to finish the magnet design
+    3. Xiaqing will calculate field map from Beijing
+    4. Discussed fixed magnet option for quadrupole but preferred electromagnet
+    5. Thomas said the fixed magnet should still be considered in combination with electromagnet
+    6. Thomas is contacting a company about the fixed magnets
+    7. Need to have a magnet meeting where everyone is present not spectrometers Thursdays and quadrupoles Wednesday 
+
+5. ARIEL
+    1. Thomas said e-linac is running now with many tests until the end of month
+    2. Running at 30.8 MeV will go to higher power
+    3. Target test is currently envisaged for 3-5 August
+    4. Oliver said we need to have a written outline of the test plan and request beam time
+    5. Mike reported that Stan and Kate will also have an optical telescope and scintillator for background rate
+    6. Doug will send the updated test report and Thomas will make a beam request
+
+6. Detectors
+    1. Michael said not much new for GEMs, able to use the LERF lab, using dry nitrogen, will also have a leak test
+    2. Mike reported on several advances on the trigger scintillator using cosmic rays and a source with a separate trigger detector
+    3. Tested 17 and 20 mm light guides got 600 ps end to end
+    4. Using direct coupling got 30-40% better pulse height
+    5. Likely will use the TRIUMF SiPM which maybe better than Hamamatsu
+    6. Looking at time over threshold rather than an amplitude measurement
+
+
 **6/27/22** - General Meeting: [https://indico.mit.edu/event/507/](https://indico.mit.edu/event/507/)
 1. Beginning the meeting with discussion about the wiki location.
     1. Doug does not like the UX of the Github wiki, but the MIT wiki requires an MIT account to access
