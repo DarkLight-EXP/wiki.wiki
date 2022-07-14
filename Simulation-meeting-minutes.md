@@ -1,3 +1,22 @@
+## July 14, 2022
+
+How are we doing? Round table.  
+
+TRIUMF: sidetracked by trigger work this week; getting back on track now. Next up is Dean being able to launch batch jobs on cedar - some technical issues but should resolve them today.  
+TODO TRIUMF: commit latest changes and merge into master, with README instructions  
+
+Austin: got the code running on his computer. Next step from his group is not clear. Maybe try the angle acceptance. 
+
+Aveen: still awaiting a fix from me on GEANT. TODO Kate: fix it!  
+
+Bishoy: idea is to help in some developmental role. Wanted to catch Jan and Wouter. Will send them an email and we can work something out. In the meantime at least trying to compile some of the generators.  Will start by seeing if he can get resolution code working on his system. Bishoy is interested in data reconstruction software framework.  
+
+Chenxi: update on todo item was writing documentation on the reconstruction code. Did some test in Geant4 to see how well the particles converge on the focal plane. They don’t converge exactly, it’s a bit curved. Showed us a plot - looks not terrible, but indeed visible effect. 
+
+General questions?  
+- Bishoy: Cedar has geant4 etc right? Yes. Can he get an account? Yes - I’ll send him info. TODO. One of the things Bishoy had an issue with before is file ownership. Can we make a shared repo for e.g. other geant installations? Probably - to be determined.  
+
+
 ## June 30, 2022
 
 Angle of the A' before it decays in the lab system: should be forward peaked (and it is)
