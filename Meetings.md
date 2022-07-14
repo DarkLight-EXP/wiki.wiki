@@ -102,3 +102,8 @@ Timeline: magnets wanted around March 2023. So we really need to converge this s
 Decided to hold another meeting same time next week, brief, to check in.
 
 </details>
+
+<details>
+<summary>Quadrupole meeting, July 13 2022</summary>
+
+</details>
