@@ -106,4 +106,20 @@ Decided to hold another meeting same time next week, brief, to check in.
 <details>
 <summary>Quadrupole meeting, July 13 2022</summary>
 
+Permanent magnet option: outstanding concerns are cost, radiation robustness. Investigating both is in progress.  
+
+Electromagnet option: what are open points? Are people happy with existing design from harald?   
+People are generally happy.  
+Notes: field quality is less important than compactness and simplicity  
+Another requirement: don’t want magnetic field to leak like crazy from it. 
+
+On the electromagnet, details we would need to resolve: how do we make sure it’s safety compliant and such. Needs to match TRIUMF/Canadian standards. And to make our life simpler, would be good if the pole shape was exactly the same as the magnets we already have so we could just use the same. Can we do that? Harald: no problem, just send the exact shape to him. Thomas: has the as-built drawings and a CAD model, but drawings are easier to send. Safety standards, who’s our magnet guy? Matt Ishida, cc him into discussions with Harald and make sure everything is good. Let Marco know that we want a SMALL amount of Matt’s time.  
+Aveen: consideration for the EM quad is that we would probably need 2 of them. Double the power supply, cost, etc. Can you have one defocusing and one defocusing in the same position? Thomas and Harald: yes.  
+TODOs for Aveen: make model that would work for 40 MeV, 50 MeV etc without changing strength just by changing downstream quads. Does that work?  
+Other TODO: test with two electromagnet quads with the same current - other things get easier.  
+
+Harald showed possibility to make a magnet with off-the-shelf little square magnets on an iron support. Strength comes out good.
+More higher multipoles than for a fancier magnet but not bad. Strength adjustable. Thomas: would maybe prefer if pole shapes were round but is OK with square if it’s better. Harald: the good thing is these are super duper cheap so we can just replace them if we trash them. Possible issue is that they are not going to be made to a super consistent quality. Thomas: will they repel too hard? Harald: will have to have a smart, careful mechanical design. And assembly would be also tricky.   
+Doug: will this fit with spectrometers at 20 degrees? Harald: yes, for sure. Thomas: not too concerned about the higher order effects.  
+
 </details>
