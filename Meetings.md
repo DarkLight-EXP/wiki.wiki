@@ -123,7 +123,7 @@ Harald showed possibility to make a magnet with off-the-shelf little square magn
 More higher multipoles than for a fancier magnet but not bad. Strength adjustable. Thomas: would maybe prefer if pole shapes were round but is OK with square if it’s better. Harald: the good thing is these are super duper cheap so we can just replace them if we trash them. Possible issue is that they are not going to be made to a super consistent quality. Thomas: will they repel too hard? Harald: will have to have a smart, careful mechanical design. And assembly would be also tricky.   
 Doug: will this fit with spectrometers at 20 degrees? Harald: yes, for sure. Thomas: not too concerned about the higher order effects.  
 
-<img width="100" alt="Screenshot 2022-07-13 at 12 51 14 PM" src="https://user-images.githubusercontent.com/19651581/179080675-5b28874b-da2d-4f05-b8f5-4ea227ce1c99.png">
+<img width="600" alt="Screenshot 2022-07-13 at 12 51 14 PM" src="https://user-images.githubusercontent.com/19651581/179080675-5b28874b-da2d-4f05-b8f5-4ea227ce1c99.png">
 
 Consider this 3 potential solutions at this point? Seems like yes. Somewhat different set of pros and cons.  
 
