@@ -1,3 +1,16 @@
+## July 21, 2022
+
+Very brief meeting.
+
+Dean: has RadGen running but we don’t know what it does. TODO: determine units, find documentation on processes, etc
+
+Chenxi: has made first pass of documentation on reconstruction, see here:
+https://www.overleaf.com/8843413494thgpbtcjvdbq 
+
+Aveen: is getting Opera running on a desktop to check on radiation conditions
+
+TODO: arrange magnet meeting for week of August 1 to converge on response to permanent magnet guys. 
+
 ## July 14, 2022
 
 How are we doing? Round table.  
