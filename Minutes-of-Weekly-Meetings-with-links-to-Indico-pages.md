@@ -2,6 +2,29 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**7/18/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/510/)
+1. Richard made some changes to the TDR.  So far Richard and Doug are the only ones adding things.  Others need to step up.
+2. Doug will go to Vancouver Aug 1-16 but still needs to take the safety training
+3. Simulation - Kate said the meeting was short.  Trying to setup angles for studies, etc.  Need to understand the background generator better.
+    1. Richard said the JLab simulations used Fluka.  Kate said they are just using GEANT.
+    2. We will have detectors to measure background with scintillators and neutron detectors
+4. Magnet meeting with Ernie, moving slowly
+    1. Quadrupole design based on permanent magnets but also electromagnet
+    2. They are in contact with a company for the permanent magnets
+5. Trigger Detector timing
+    1. Mike showed slides (posted to Indico) resolution 330 to 500 ps
+    2. Richard commented we probably only need 1 ns and Mike replied that we will time off the beam which is 1.5 ns so timing should be around 200 ps
+6. Funding
+    1. Mike reported that UBC submitted to CSI on Friday
+    2. Need to apply for provincial funding next but it is just 3 pages so simpler
+    3. Richard said there is no news from DOE
+    4. Jan's request to NSF returned with recommendation to submit it again
+7. Accelerator
+    1. Thomas at science week and Aveen was sick
+    2. currently running at 30 MeV
+8. Richard has added DarkLight@ARIEL into the Snowmass report
+
+
 **7/11/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/509/)
 1. Doug presented the outline for the TDR available of OverLeaf link to outline on Indico page
     1. Basically a copy of the old TDR broken into separate files
