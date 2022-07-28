@@ -1,3 +1,36 @@
+## July 28, 2022
+
+Vancouver: all code running, output units known (if processes still in progress of being understood). Beginning to put together scripts that can combine everything into signal and background invariant mass histograms.  
+Next steps?  
+
+Austin: what is the histogram called “x”?  
+Dean: E/beam energy.  
+
+Cooker: input is measured data file. Convert from Midas to ROOT and analyse.  
+GEMs give you 1D strip patterns.  
+
+Simulation: produce 2D hit information in the detectors.
+Generator -> Geant4 -> hits. For signal and background.  
+Conversion from G4 hits into data which looks like detector.  
+All of simulation was a cooker plugin in Olympus.   
+Jan thinks we should have code for the digitisation in sim inside of Cooker.  
+
+Fork Muse code and rip out everything which is Muse, to start.  
+That keeps just the framework and the GEM code.  
+Bishoy has used Cooker for JPark already (TREK) but no GEMs.   
+What does he want as input? Better to check with Jan to get what’s needed for GEMs.  
+Jan: just hit coordinates in local coordinate system of the GEMs.  
+Then we create signal and background.  
+One object called RunInfo with certain fields like run number as metadata. 
+
+Jan convinced Kate to make a single giant repository with all packages within it rather than keeping simulation separate from reconstruction.  
+We will have both generators, the Geant4, and Cooker all as submodules which can then see each other, e.g. so that the Geant4 processing can output the data format wanted by Cooker.  
+No macros.  
+Here are Jan’s tutorial videos on Cooker: https://www.dropbox.com/sh/w0kyi0s23d29oxo/AAD7uNZDr7gA7w_ujzu5ZZyGa?dl=0   
+Jan’s TODO: make stripped-back Cooker with GEMs digitisation (copying Muse version) and put it in the repo. 
+
+Next meetings: Jan will send a Zoom.
+
 ## July 21, 2022
 
 Very brief meeting.
