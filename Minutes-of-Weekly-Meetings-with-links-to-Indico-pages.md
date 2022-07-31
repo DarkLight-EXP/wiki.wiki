@@ -2,6 +2,51 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**7/25/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/511/)
+1. Workshop - Ross
+    - money appears to be all sorted, if there are outstanding expenses let Ross know
+    - remind people to submit for publication, extend deadline to August 7
+    - Richard is guiding the work on the white paper for the front of the publication
+2. Simulation - Kate
+    - short meeting last week with progress on reconstruction documentation
+    - still unclear on reconstruction, need to work with Jan
+    - need to do list for future tasks
+3. Quadrupole magnets - Kate and Ernie
+    - in contact with permanent magnet company 4 mm square but length wasn't clear
+    - for 16 pole need to magnetize at 45 degrees
+    - simpler option would be 8 pole
+    - 16 has smaller higher multipole meetings
+    - company is reasonable so ask them
+    - try to meet Tuesday
+4. Spectrometer magnets - Doug and Ernie
+    - Ernie is happy with design and making modification of frames
+    - was able to make mesh of the poles
+    - need to converge on the physical dimensions and interaction to reach smallest angle
+    - Aveen added that permanent magnets don't require cables or power supplies
+5. ARIEL - Aveen
+    - Thomas is on holiday, back August 2
+    - currently running at 30 MeV and trying high power
+    - trying optics of pairs of skinny magnets with same power supply didn't look so god
+6. Detectors for test - Mike
+    - hopefully have everything lined up
+    - discrepancy between oscilloscope 20-30 ns and TDC 80-100 ns
+    - change design to have 32 rather than 40 channels to better match readout
+7. Doug's visit to TRIUMF
+    - having trouble with MFA
+    - requested a service ticket to sort out the problem
+8. Funding - Mike
+    - request to Ottawa went July 15
+    - August 15 deadline for provincial funding
+    - don't expect response before June 2023
+    - Richard writing report for DOE and maybe that will trigger a response for more funding
+    - we have approval to spend the carry-over
+9. TDR - Doug
+    - Richard and I were editing different reports
+    - will merge changes and add a date to clarify the TDR to use
+10. Minutes - Switching to TRIUMF - Aveen and Kate
+11. Next meeting is August 1 which is a Canadian holiday so we will cancel that meeting
+
+
 **7/18/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/510/)
 1. Richard made some changes to the TDR.  So far Richard and Doug are the only ones adding things.  Others need to step up.
 2. Doug will go to Vancouver Aug 1-16 but still needs to take the safety training
