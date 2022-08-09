@@ -2,6 +2,57 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**8/08/22 - Generate Meeting: [https://indico.mit.edu/event/513/](https://indico.mit.edu/event/513/)
+
+1. TRIUMF beam tests: Examination of the beam spot - Stan
+
+- Presentation of images of beam on scintillator screen for different duty cycles and beam on vs off
+- Discussion about accuracy of this diagnostic vs standard e-linac ones
+- Can we lower beam current more? Not lower than 100uA according to Thomas
+- Mount the same type of screen as other e-linac viewscreens on future target ladder for full experiment so they don’t saturate
+- Might also be able to image the beam with transition radiation since target is conducting
+
+2. TRIUMF beam tests:  Scintillator results - Doug
+- Presentation of test setup and scintillator results 
+- Coincidence rate increases as function of SRF cavity gradient
+- Variations of beam on/off, different target sizes, duty factors, layers of shielding etc.
+- Future test of scintillators closer to beam dump where actual experiment will take place to possibly reduce x-rays
+- Can’t move the target until next year as that would break e-Linac vacuum which is done as little as possible.
+- Could use viewscreens or other existing elements as pseudo targets for any tests near beam dump we do before then
+- Ultimately looks like will need to significantly shield whatever detectors are put in there
+- Issue with target ladder - somehow drove itself into the beamline despite controller being disconnected over the weekend - bit of a mystery because its an ACME thread
+- Put off any other tests that might have been conducted this morning
+- Need to get Bobby to look at electronics why it could have moved on its own
+- Need interlock switches for real experiment -> These are reasons for design review in September/October
+
+3. Conference proceedings - Ethan
+- Ethan - discussion of authors for conference proceedings 
+
+4. Simulation meeting - Jan
+- Not many people at meeting
+- Using Cooker again
+
+5. TRIUMF beam tests: dosimetry - Thomas
+- Put pieces of dosimetric film downstream of target chamber to get an idea of dose rate for potential permanent magnet and other electronics
+- Completely saturated in one day - likely more than 40 Gy
+- Mostly from x-ray from cavity we assume
+- Jim Kelsey - if you use the right epoxy can still get an electro magnet that will last for our purposes
+- Doug - dosimeters sensitive to neutrons were used, can look at those measurements too
+
+6. Magnets - Doug
+- Doug - get Ernie to finish the magnet design
+- Agreed w Haralds poles and fields, but redesigning the return yolks with window so ptcls can come out the back - no final drawings yet
+- Once we do we can run simulations, see if we get the right resolutions and get moving on actually ordering things for installation next year
+- Stan - if you add a port out the back can you design it to hold a NMR probe? Concern is these things change over time 
+- Magnet should be perfectly predictable and not change over time - no need for NMR probe
+- Doug wants to do field mapping b4 installation - at Bates or at TRIUMF without vacuum vessel in place
+- TRIUMF has a magnet mapping table with hall probe that is functional
+
+7. TDR - Doug
+
+- Doug - reminder that the TDR is on overleaf - please read and make comments and edit
+- Would like to have finished by mid-august to send around as an initial report at TRIUMF
+
 **7/25/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/511/)
 1. Workshop - Ross
     - money appears to be all sorted, if there are outstanding expenses let Ross know
