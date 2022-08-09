@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-**8/08/22 - Generate Meeting: [https://indico.mit.edu/event/513/](https://indico.mit.edu/event/513/)
+**8/08/22** - Generate Meeting: [https://indico.mit.edu/event/513/](https://indico.mit.edu/event/513/)
 
 1. TRIUMF beam tests: Examination of the beam spot - Stan
 
