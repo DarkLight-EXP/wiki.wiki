@@ -2,7 +2,42 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-**8/08/22** - Generate Meeting: [https://indico.mit.edu/event/513/](https://indico.mit.edu/event/513/)
+**15/08/22** - General Meeting:
+
+1. Beam tests. 
+   * Bottom line: very high radiation. Getting 300 kHz where the scintillators were behind the lead blocks + cement 2 m from target.
+   * Supposition is it’s all field emission from the cavities that gets accelerated down the beam line. Still high with cavities on and beam off. Also still high with scintillators looking only at target area.
+   * Proportionality of random coincidence to true trajectories not studied  
+   * Discussion of how much rate should be seen at angle behind the target - not entirely sure. 90% of beam loss before dump, but that happens all along beam line, not just at target.
+   * Link to Overleaf with test results: https://www.overleaf.com/read/nqzzdsbrtyqb View only (since this is publicly posted) - ask Kate for edit permissions if you want them. 
+   * TODO: Move scintillators to the beam dump and do measurements again. Field emission electrons won’t go around the corner. Requires lengthening cables, repositioning scintillators, finding more lead and increasing shielding if possible. Mike notes difficulty in finding spare lead at TRIUMF.
+   * TODO if possible: rough energy measurement. 
+      * Could possibly do with different thicknesses of lead in front of scintillators. 
+      * Bringing more sophisticated detector (e.g. sodium iodide) to TRIUMF possible but probably too difficult on reasonable timescale
+   * Richard: raising context from JLab. Recorded here: https://www.sciencedirect.com/science/article/pii/S016890021300867X
+      * Also saw tons of field emission, using higher energy and higher intensity beam. 
+      * Suggests shielded setup like they had before. Ideally want shielded from every direction except interaction point. 
+   * TODO: Kate and Mike come up with explicit task list and coordinate with Thomas for day to do it. As long as task is order half a day, could happen any week
+
+2. Proceedings
+   * Deadline is based on Moore Foundation money requirements - all receipts due end of August. IOP will provide invoice by then. No refund if we over-pay compared to papers delivered. 
+   * General expressions of displeasure at the rush
+   * Ross expresses strong preference for paying in advance for maximum expected paper number. Agreed to do it this way.
+
+3. Response to permanent magnet people
+   * Ernie and Harald should be back from holiday by next week 
+   * 8 pole solution seems adequate to Doug and people online. Email thread to converge?
+   * Support frame would be our job. Note also that magnets would be thin and require careful handling.
+   * TODO: coordinate response by email, then pass it along requesting quote. We can also update them on dose rate given results from tests.
+
+3. TDR 
+   * TODO: Kate needs to write section with simulation and rates. 
+   * Submission timeline: give to TRIUMF at end of September, so anticipate circulating first full draft to collaboration in mid September.
+   * KP will request more personnel support at quarterly review this week. 
+   * Michael: grad student has done leak checking on existing GEMs. All tested and good.
+
+
+**8/08/22** - General Meeting: [https://indico.mit.edu/event/513/](https://indico.mit.edu/event/513/)
 
 1. TRIUMF beam tests: Examination of the beam spot - Stan
 
