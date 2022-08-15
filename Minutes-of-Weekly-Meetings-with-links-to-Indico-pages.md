@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-**15/08/22** - General Meeting:
+**15/08/22** - General Meeting: [https://indico.mit.edu/event/514/](https://indico.mit.edu/event/514/)
 
 1. Beam tests. 
    * Bottom line: very high radiation. Getting 300 kHz where the scintillators were behind the lead blocks + cement 2 m from target.
