@@ -1,3 +1,16 @@
+## August 18, 2022
+
+Dean showed optimisation versus angle plot and an exclusion limit plot. Good other than worries about normalisation.
+RadGen: Dean reports that we are still missing that factor 10^5 and can’t figure out where it is.
+Jeff asks: is this coherent scattering only? We don’t know.
+Cite Jan’s thesis as the best reference we have: https://www.osti.gov/etdeweb/biblio/21403504 
+TODO: follow up on thread with Jan to say we are still missing our factor.
+Can we get a RadGen focused meeting with Jan in it? He may take time off after PSI so we may need to schedule farther down the road.
+
+TODO: set a discussion with Bishoy and Jan to lay out plan for framework development.
+
+Do we need to reschedule meetings? Current time remains fine for people connected. Check again in a week or two.
+
 ## July 28, 2022
 
 Vancouver: all code running, output units known (if processes still in progress of being understood). Beginning to put together scripts that can combine everything into signal and background invariant mass histograms.  
