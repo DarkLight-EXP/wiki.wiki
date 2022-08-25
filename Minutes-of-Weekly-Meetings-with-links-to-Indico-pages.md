@@ -2,6 +2,31 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**22/08/22** - General Meeting: [https://indico.mit.edu/event/515/](https://indico.mit.edu/event/515/)
+
+- Workshop
+   - Paying $2000 for 25 papers now.
+   - Editors will help referee
+   - Nov 1 is deadline for us, so Oct 15 deadline for submissions
+- Target tests
+   - Dosimeter doses not yet available yet
+- Magnets
+   - Ernie on vacation still but hopefully back by Thursday
+   - Sabr recommends 16 piece over 8 for permanent magnet.
+   - Unclear if quote will be for 8 or 16 but they say it’s the same price. KP responding to obtain quote
+- Simulation
+   - KP showed Dean’s sensitivity plots (z axis is s/sqrt(b) equivalent)
+   - Mike: should we try farther in angles? TODO: try smaller angles
+   - Richard: are we sure these plots have the same properties as the new spectrometer design? KP: didn’t change anything. Doug: but doesn’t the new magnet also have the same momentum and angular acceptance ranges? Yes. TODO: need to verify and follow up whether the physical size matters in this code or if only the angular and momentum acceptances matter. Do we need to adjust anything?
+   - KP showed slight discrepancy in limits. Will follow up with Jan
+- TDR
+   - Should get collaboration to review soon
+   - Make list of TODOs? Doug will do.
+- Accelerator
+   - When can we redo tests near the beam dump? No schedule yet
+   - Field emission reduction? Big deal, not in the near future
+   - Richard: shielding the experiment should be key part of plan. Figure out what that looks like.
+
 **15/08/22** - General Meeting: [https://indico.mit.edu/event/514/](https://indico.mit.edu/event/514/)
 
 1. Beam tests. 
