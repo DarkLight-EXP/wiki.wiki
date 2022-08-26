@@ -1,3 +1,22 @@
+## August 25, 2022
+
+Form factor for Ta nucleus in the code? Not that we saw - looks like written for protons  
+Simplistic way to do that (not as point like as proton) or complex way to do it  
+Get adding and subtracting of coherences to give this wave-like effect when you use the simple form factors  
+Ethan: probably uses just a multiplicative factor, keeping it simple  
+Often uses his own spline form factors  
+But this is all in the realm of nucleon, not nuclear, form factors. Just electron-proton scattering.  
+Calculations for radiative processes cares a lot more about Z^2 than about anything else.  
+
+Jeff: Do we measure all the way up to the elastic peak with the spectrometers? Can we get there?  
+Doug: will be heavily forward peaked, do we get far enough to see much?  
+Jeff: will be tail coming down from elastics and that’s our dominant singles rate …  
+Doug: if we look at the elastic we’re reproducing Hofstadter’s work and measuring nuclear radius.  
+Jeff: has it been done on Ta? Has been done on lead but not clear here.  
+Maybe interesting.  
+Scanning around in magnet current to get an idea of the singles rate makes some sense, even if we don’t have much use for the elastic peak.  
+Ethan: thinks it’s a nice calibration point, we could just do it.
+
 ## August 18, 2022
 
 Dean showed optimisation versus angle plot and an exclusion limit plot. Good other than worries about normalisation.  
