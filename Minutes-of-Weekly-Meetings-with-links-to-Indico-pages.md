@@ -2,6 +2,58 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**29/08/22** - General Meeting: [https://indico.mit.edu/event/516/](https://indico.mit.edu/event/516/)
+
+Video recordings: people who want to view recordings need guest accounts. Send info to Doug. 
+
+Magnets: 
+   - Doug illustrates why the gap is as large as it is - to allow us to meet angular acceptances
+   - Challenges of 20 degrees:
+      - Doug showed image with 20 and 25 degree spectrometers, 2 PMQ’s, 2 quadrupoles.
+      - 20 degrees with -2 in acceptance is right where the beam pipe connects to the chamber wall
+      - Quad best location is right up against target wall
+   - Need to converge on 3 simulations in parallel:
+      - Beam optics solutions
+      - MC for angle combinations of physics
+      - Mechanical design that doesn’t have things bumping into each other.
+   - Can Chris at MIT do the details of the geometry/mechanical design?
+   - Add window at the bottom of the quad?
+
+Quadrupole:  
+   - Do we want to update quote to 2?
+      - Need to ask how close we can put them to each other safely. How close can we put them to a dipole?
+   - Do we want to ask them to make it split in half able?
+      - Ernie says: no, too hard to control. Slide them onto a bare beam pipe.
+   - Established quote is for 16 piece, not 8.
+   - Dimensions: 93 mm long and 70 mm diameter on a 50 mm pipe. Mike: can it be smaller? Ernie: probably only by a little bit, and not clear it is the limiting factor anymore.
+   - Need to have a way to fix orientation and z. Ernie: quote says to just tell them what we want. Get Chris to handle this too.
+   - Next step in communications
+      - Wait til we get a result from Aveen about where we are putting them - e.g. do we need a third one. Beam solution first.
+      - Ask them to anodyse (?) it, make it look pretty, black or gold
+      - Ernie: would be easier to do three - no power supplies, no controls, fixed optics. Only knob is moving them up or downstream. Aveen: fine-tune with the third quad.
+      - Mike still wants to request it be shrunk as much as possible - get Jim or Chris to make some comment on it from our end
+   - Still have question about whether we will demagnetize these. Ernie thinks not. Surround with steel or mu-metal to make it better?
+   - Nice and cheap :)
+   - When is delivery? End of 2022. And probably both come together.
+
+Simulation
+   - Following up on MainzGen and Dean’s plots: acceptance is defined by angle and momentum spread, which are the same as for the old magnet (though the size is bigger). So it will look the same in terms of this simulation. Larger magnet is to permit the acceptance to hit those specs, as Doug showed.
+   - Jan may or may not make the Thursday meeting
+   - TODO follow up with Harald about acceptances of final design. Looks like +/-2 deg in-plane, +/- 5 out of plane, momentum = ? 
+   - Can we run at high enough current to pick up elastic scattering for calibration point? Jan: yes with 30, not with 50
+
+AOB
+   - Phase 0 and/or test experiment:
+      - Schedule from TDR is the current plan according to Richard. Two phase.
+      - MIT has the money to begin going ahead with the spectrometer construction
+      - Ernie wants to go with New Zealand company for the spectrometer, but can switch around depending on what we need.
+      - Aveen thinks: using march shutdown to put in the test experiment is OK. We don’t have a firm answer on collimator or no-collimator
+      - TODO: send CAD drawing from TRIUMF to Chris. Want a setup such that when we break the vacuum it’s local. 
+      - Oliver: migration of particulates from every warm section into the accelerator. Want a clean tent around for the installation in future. Does not see any problems with the schedule, we just need to know well in advance to prepare. No feedback yet re shutdown schedule. Should present all of this during the technical design review. April and November.
+      - Doug: we should have another collaboration meeting early in the fall to agree on progress and steps.
+   - Aveen and Thomas in favour of a half-micron Ta target. Jan: shouldn’t be a problem. Mounting could be a challenge though! Aveen: plan around 1 micron and then it’ll just be easier if we get 0.5.
+   - Mentioned a fabrication account out of which to e.g. hire Chris. Is there an automatically stored clear paper trail? We will use all of this.
+
 **22/08/22** - General Meeting: [https://indico.mit.edu/event/515/](https://indico.mit.edu/event/515/)
 
 - Workshop
