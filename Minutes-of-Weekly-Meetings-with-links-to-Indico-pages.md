@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-**12/09/22** - General Meeting: [https://indico.mit.edu/event/516/](https://indico.mit.edu/event/516/)
+**12/09/22** - General Meeting: [https://indico.mit.edu/event/518/](https://indico.mit.edu/event/518/)
 1. Welcome Julia from UBC and Story from MIT!
 2. Should we change the date and time of this meeting?
     1. Doodle poll has been circulated - 11 responses so far
