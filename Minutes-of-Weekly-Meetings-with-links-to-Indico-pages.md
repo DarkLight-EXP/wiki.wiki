@@ -2,6 +2,44 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**12/09/22** - General Meeting: [https://indico.mit.edu/event/516/](https://indico.mit.edu/event/516/)
+1. Welcome Julia from UBC and Story from MIT!
+2. Should we change the date and time of this meeting?
+    1. Doodle poll has been circulated - 11 responses so far
+3. Chris Vidal is now working part time with DarkLight
+    1. Working on designing the dipoles and positioning them
+    2. Positioning dependent on beam optics calculations from TRIUMF group
+4. TRANSPORT code is available if someone can find time to use it
+    1. Open source code on GitLab
+    2. Should be simple enough to access and run, just need to find time to run it
+    3. Calculation should be ready before document is due
+    4. Aveen can give a report on status
+5. What angles should the spectrometers be placed for the 30 MeV beam?
+    1. Convenient to look for 13 MeV/c^s mass at similar angles to 17 MeV/c^2 at 50 MeV beam
+    2. Maybe we look for 14 MeV/c^2? 
+    3. We need to optimize, but not a huge difference between the smaller masses when it comes to reach
+    4. 20 degrees or less becomes very difficult to measure, magnets may be in the way, and beamline weld 
+        1. Maybe dipole field kick in the beam at that angle
+        2. Need to redesign the target-beam line interface for optimal running
+    5. Shifting to 30 degrees makes things much easier technically
+    6. Can we place the spectrometers farther from the target? Might make it easier to measure small angles
+        1. Likely won’t help too much, as biggest issue is where scattered particles leave target chamber near the beam line
+        2. Redesign of target chamber would be necessary to fix interface
+    7. Need to have more input from beam optics and simulation to determine optimal configuration
+6. Brief simulation update
+    1. Previously ran some code with a 30 MeV beam and some at 31 MeV, in the process of unifying plots and results
+    2. Will take a look at 14 MeV/c^2 mass as well
+7. GEM update
+    1. Michael has sent some preliminary estimates of GEM thickness, numbers need to be updated
+8. Need to schedule conceptual design review at TRIUMF
+    1. Trying to balance being too soon without final optics, but don’t want to push back to November
+    2. Initial review is only for 30 MeV beam energy
+    3. Do we have a drawing of existing available area?
+    4. And when will we have a full CAD drawing of the entire experiment
+    5. Can show preliminary schedule for experiment at review
+    6. Should likely also show commitments from universities and individuals and present to committee
+        1. DarkLight should also internally discuss this
+
 **29/08/22** - General Meeting: [https://indico.mit.edu/event/516/](https://indico.mit.edu/event/516/)
 
 Video recordings: people who want to view recordings need guest accounts. Send info to Doug. 
