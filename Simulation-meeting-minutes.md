@@ -1,3 +1,34 @@
+## Sept 15, 2022
+
+Status and todos:
+   - Chenxi working on magnets implementation in Giant
+      - Some discussion of how best to test. Step 1 can be just sending a particle gun of ~30 MeV electrons directly into each chamber. As a step 2 we can export tracks from radgen and send those in.
+   - Established that Jan was using DL13_31. Story will try it out and we will compare rates etc to see if we can validate results against noted this configuration
+   - Julia is getting things running on the batch and can test to lower and higher angles (down to e.g. 15, up to e.g. 50). Let’s see if we obtain something matching
+   - Bishoy has got a Compute Canada account now; will try it out and report back
+   - Aveen: making progress, confident in end of the month ETA
+   - Kate will be gone next week; Jan will run meeting
+
+
+## Sept 8, 2022
+
+Julia and Story: will test out that they can run sensitivity code and reproduce Dean's plots, before going on to do new studies with updated parameters, smaller angular acceptance, etc.
+   * install radgen and mainzgen
+   * See if running scripts works
+   * Story: do you have access to a batch system? No - get cc account
+   * Otherwise just extract and play with run commands: can do a lot with them as-is.
+ 
+Chenxi: begin implementing spectrometer itself into Geant. As discussed by email, need to start checking scattering of background electrons. If time, add trigger scintillators.
+Importing magnets to G4: Jan will send code to Chenxi explaining how this works. Basically go to STL files and import from there.
+Make it modular so we can just port in new STL files etc.
+GEMs still to be updated to real thickness
+Add triggers to this? Chris V can add in CAD and we can import from STL the same way.
+ 
+Aveen: with Thomas, complete beamline layout
+ 
+Soon: should schedule a dedicated meeting to discuss code framework and how everything will fit together
+
+
 ## August 25, 2022
 
 Form factor for Ta nucleus in the code? Not that we saw - looks like written for protons  
