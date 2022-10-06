@@ -1,3 +1,40 @@
+## Oct 6, 2022
+
+Chenxi
+- 300 events, 11 events hitting focal planes in e- and 7 in e+
+- Can’t go over 500 because of memory leaks
+- Q: energy of particles you are shooting in? 30 MeV.
+- Next step: adjusting acceptance out-of-plane and finding & squishing segfaults
+
+Julia
+- Has been doing trigger work this week
+
+Story
+- Has written up his own scripts to do rates without the whole batch paraphernalia
+- Has been able to corroborate first row in the TDR pretty closely. 
+    - MainzGen has bin width at 0.025 but we have experimental resolution 0.12. To replicate noe rate (single positron rate) had to integrate MainzGen output explicitly within two bin widths of signal value. 
+    - Doing this gives exactly the TDR background rates —> validated???
+    - Will push the script and we can take a look
+    - Should look at signal normalisation next - can we validate that? Compare to exclusion plot or get rate from Jan if he has it
+
+
+Bishoy: Cooker progress
+- Got some help from technical people this week and is able to install it. Will write a README and then Julia and Story will test it
+- Bishoy wants to look at geometry implementation next. Ethan familiar with this - help maybe?
+    - What geometry? We have a MC geometry xml. Want to use both pseudo data and actual data to get hits in Geant4. Holdover design from Olympus and Muse. Simulation is source of truth for geometry. Implement all your alignment etc in Geant4 and it gives you a html or xml like file with geometry structure. Then your track reconstruction etc is done by accessing that to know where your detector elements are when you’re trying to put that together.
+- Can Chenxi give gdml file to Bishoy? Still some work to do on the detector implementation etc in Geant4 but it’s a starting place
+- How up to date is the magnet file? Unsure how much that matters at this stage. 
+- To Ethan: how can we visualise the existing geometry using vsco? 
+
+Cameron
+- Last week had issues compiling resolution code. Worked it out and now it’s looking good
+- Working with Chenxi on getting the resolution code to work in multithreaded mode
+
+Next week, talk to Aveen about Fluka
+
+TODO for Kate: estimate number of scattered electrons of any energy headed into the spectrometer in a given event
+
+
 ## Sept 15, 2022
 
 Status and todos:
