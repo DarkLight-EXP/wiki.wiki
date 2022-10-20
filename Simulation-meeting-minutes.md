@@ -1,3 +1,47 @@
+## Oct 20, 2022
+
+TRIUMF: busy with triggers at present
+
+Story: hoping to ask Jan about his values in the TDR.
+- Has been able to get the correct rates in the TDR, matching Jan
+- One exception is the positron-only rate. Any differences?
+    - Need to change the cuts - done
+    - Also need to change the ranges - they need to be bigger
+    - Example is the files in git that have noe in the names. Angles need to be made larger
+
+Chenxi: 
+- Showed plots of x and y locations of hits from signal versus scattered electrons, as well as dx and dy between two gem layers
+    - Differences were quite large - order of 10 cm or so for scattered background
+    - dy is most useful item, as peaks negative for signal (going outward) and positive for background (scattering backwards)
+- Add vacuum chamber to model? Need to get updated model from Chris
+    - TODO: ask Chris for the updated model and get it imported in to Chenxi’s code. This should include the vacuum chamber inside the magnets as well as adding the window at the back and top. Check on whether top window exists in model yet or needs to be added.
+    - TODO: move GEMs closer together (3 cm gap)
+
+Cameron
+- Working on getting Chenxi’s code to run in multithreaded mode. Got it working but get some weird results where the program freezes at the end. On 10 or 100 events it runs fine and finishes but on 1000 events it sometimes just fails to finish
+    - TODO: Chenxi to push to Git
+- How fast is the speedup? Quite a bit
+
+Bishoy
+- Last time, asked us to try installing DarkLight Cooker on Cedar. We all failed to do the homework!
+- TODO Story: test that it can be installed on Cedar
+- Bishoy has instructions in the Readme
+- In principle should run right out of the box
+- Other stuff: has strategy questions now. Everything is ready to compile and so on, got all the graphical tools up and running 
+    - Here we include the various kinds of G4 reconstruction code etc, so that we have various geometry files taken into account
+    - Need gdml files: this is an encoding of the G4 geometry
+    - Can we work on integrating resolution code? Yes. But all he really needs is gdml file
+- So then summary:
+    - Resolution code included in some format in software framework (e.g. submodule) [side note: rename eventually]
+    - When updating any of the geometry in g4, just run something to generate new gdml locally
+    - Ethan has experience with smart time-stamping etc for this and how to integrate nicely
+    - End result: gdml is updated whenever geometry is updated, and is never committed (love your .gitignore)
+- TODO: Bishoy to talk to Ethan about how to make this happen and build similar system
+
+G4VPhysicalVolume* W = G4TransportationManager::GetTransportationManager()->GetNavigatorForTracking()->GetWorldVolume();
+G4GDMLParser parser;
+parser.Write(“darklight.gdml", W, true);
+
 ## Oct 6, 2022
 
 Chenxi
