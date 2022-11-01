@@ -1,3 +1,25 @@
+## Oct 27, 2022
+
+Chenxi update
+- Changed the detector gap to 3 cm and the resolution got a bit worse because particles that otherwise were getting lost before they hit the 2nd screen at all are now hitting it and contributing
+    - Electron spectrometer
+    - dy peak for signal tracks: peak at 1 cm, std deviation 2 cm
+    - Scattered background: peak at 3 cm, std deviation 1.6 cm
+    - Positron spectrometer very similar
+- Hasn’t imported the new magnetic design yet, just got it from Chris two days ago
+    - Check if rate of background ending up in spectrometers goes down
+    - TODO for Chenxi: Study actual acceptance:
+        - Generate a scan of particle gun electrons covering full expected angle acceptance, plus a bit, and central momentum to +/- 25%
+            - Map which particles make it to the focal plane
+            - Make a statement of acceptance as a function of both angles and momentum
+
+Story update
+    - Working on the positron phase space thing. Playing around with how to automate it.
+    - Also going to use the central momentum estimator to give us a plot of best momentum versus angle
+- Doug: get code working on MIT clusters
+
+Cameron: met with Ethan on multithreading code - each thread is reading the Mainzgen file on its own, and that’s causing all threads to run the same events from the start of the file
+
 ## Oct 20, 2022
 
 TRIUMF: busy with triggers at present
