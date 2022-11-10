@@ -14,13 +14,13 @@ After confirming with Ethan, send email to both Ethan and Chenxi with list of po
 20 minutes - roughly 10 slides, 10 minutes of discussion, on these points for the collaboration meeting.  
 
 Second category: the Julia and Story category  
-	- Final validation that we can reproduce Jan's rates slash projected limits/reach from DL. Story - basically done. Outstanding issue is positron rates: Jan's values are not problematically larger but noticeably larger. Problem gets exaggerated at higher energies. Difference not solely attributable to phase space? Worst is factor of 2 away from what Jan has. Coincidence rate is consistently dominating. 
-		○ Environment - fix - send advice?
-		○ 1 look at the plots and see if something is cut off
-		○ 2 the big range that Dean had? -> 
-		○ 3 way to probe the phase space? -> Not one simple peak in the acceptance. Worried about that fact. Does seem to be angle dependent so will do angle at a time
-	- Updated sensitivity plots at 30 and 31, and with 1 degree variation 
-	- Exclusion plot at 30, 31, 32 - and matching Jan's
+   - Final validation that we can reproduce Jan's rates slash projected limits/reach from DL. Story - basically done. Outstanding issue is positron rates: Jan's values are not problematically larger but noticeably larger. Problem gets exaggerated at higher energies. Difference not solely attributable to phase space? Worst is factor of 2 away from what Jan has. Coincidence rate is consistently dominating. 
+      - Environment - fix - send advice?
+      - 1 look at the plots and see if something is cut off
+      - 2 the big range that Dean had? -> 
+      - 3 way to probe the phase space? -> Not one simple peak in the acceptance. Worried about that fact. Does seem to be angle dependent so will do angle at a time
+   - Updated sensitivity plots at 30 and 31, and with 1 degree variation 
+   - Exclusion plot at 30, 31, 32 - and matching Jan's
 
 Third category: Jan, Bishoy, Ethan, me?  
 Bishoy - take the lead on organising this for the collaboration meeting?  
