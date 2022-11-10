@@ -6,14 +6,14 @@ Three weeks from today: have results ready
 Chenxi will be there
 Story and Julia will not - but might connect on zoom
 
-Get Ethan to work with Chenxi -> TODO Kate is email Ethan and see if we get 50% time
-For meeting: list from above.
-Additional: nothing, is a good list
-Possible? Yes, if we get Ethan. 
-After confirming with Ethan, send email to both Ethan and Chenxi with list of points for meeting
-20 minutes - roughly 10 slides, 10 minutes of discussion, on these points for the collaboration meeting
+Get Ethan to work with Chenxi -> TODO Kate is email Ethan and see if we get 50% time.  
+For meeting: list from above.  
+Additional: nothing, is a good list.  
+Possible? Yes, if we get Ethan.  
+After confirming with Ethan, send email to both Ethan and Chenxi with list of points for meeting.  
+20 minutes - roughly 10 slides, 10 minutes of discussion, on these points for the collaboration meeting.  
 
-Second category: the Julia and Story category
+Second category: the Julia and Story category  
 	- Final validation that we can reproduce Jan's rates slash projected limits/reach from DL. Story - basically done. Outstanding issue is positron rates: Jan's values are not problematically larger but noticeably larger. Problem gets exaggerated at higher energies. Difference not solely attributable to phase space? Worst is factor of 2 away from what Jan has. Coincidence rate is consistently dominating. 
 		○ Environment - fix - send advice?
 		○ 1 look at the plots and see if something is cut off
