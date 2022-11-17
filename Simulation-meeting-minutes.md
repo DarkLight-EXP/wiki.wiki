@@ -1,3 +1,17 @@
+## Nov 17, 2022
+
+Chenxi updates: showed nice slides
+   - Has field file from Doug and updated magnet geometry from Chris
+   - Needs tips on how to open field file
+      - TODO Doug: send a program to Chenxi with how to interpret it
+Sensitivity updates
+   - Discussed why we don’t have any electrons at negative angle
+   - TODO Julia: push fancy histogram code
+   - Story will think about the negative angle electron question and if he knows how we can fix 
+   - Mystery continues
+   - TODO Kate: ask Jan to meet next week about this issue
+
+
 ## Nov 10, 2022
 
 Focus of meeting was planning towards collaboration meeting.
