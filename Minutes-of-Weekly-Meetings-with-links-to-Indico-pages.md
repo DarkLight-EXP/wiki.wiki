@@ -2,7 +2,17 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-**12/09/22** - General Meeting: [https://indico.mit.edu/event/518/](https://indico.mit.edu/event/518/)
+**January 03, 2023** - General Meeting: [https://indico.mit.edu/event/671/](https://indico.mit.edu/event/671/)
+1. Chris circulated an email today, unfortunately without a pdf, about the addition of a positioning system (of all detectors), instrumentation (gauges, gas analyzer, etc).  Modified target ladder, chamber modified to allow bellow and BPM upstream, as requested by TRIUMF.  Doug still wants to see the changes to the target ladder -- intended to have the ability to rotate in addition to going up and down?  Doug will talk with Bob Abruzzio so that the target can be controlled by EPICS.
+2. Ernie and Jim have solved the problem of the pole tip design.  Ernie has found a company who will machine the tips and wrap the coils.  We do not have the finished design from Ernie about the coils yet.  Once we have a hole to bring out the leads in the design, we can pass that to Xiaqing and onward.  
+3. Story reports no update on the angles:  Simulations team has encountered 'oddities' with the generator, counter-intuitive results with the rate as a function of angle.  Wanted e+ at ~20 degrees, and e- at close to 40 degrees.  Dean, Story, and Julia all seem to have those angles work, but there was an issue with which particle was which in the code.  Ross forwarded his annotated copy of the mainz generator.  The next meeting is likely to be thursday, Jan 12.  Ross will be sure to attend!
+Doug suggests Ross could reach out to Jesse and try to reproduce the angles from the current MainzGen.
+Notably, we *can* proceed, though we need the angles fixed before we finish building the chamber.
+4. Richard reports on the LRP status, and asks about 'significant capital equipment items' which might be of use for the program, which the US could conceivably provide in the next ~few years.  Mike H. points out that they are less interested in the recirculator at the moment, but that the timeline that best fits the TRIUMF schedule would need to be 1-2 years or so, not so long range.  He proposed the RF deflector that would allow to split the beam, but notably there needs to be a US involvement in the science.
+5. Mike points out a ~2-3 year postdoc (or research associate) position at TRIUMF, and encourages applicants.
+6. Next Collaboration Meeting?  May24-26, May31-June2?  (notes May 22 and May 29 are Victoria Day (CA) and Memorial Day (US), respectively)
+
+**12/Sept/22** - General Meeting: [https://indico.mit.edu/event/518/](https://indico.mit.edu/event/518/)
 1. Welcome Julia from UBC and Story from MIT!
 2. Should we change the date and time of this meeting?
     1. Doodle poll has been circulated - 11 responses so far
