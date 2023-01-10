@@ -2,6 +2,12 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+**January 10, 2023** - General Meeting: [https://indico.mit.edu/event/672/](https://indico.mit.edu/event/672/)
+1. Chris updates about the additional hardware on the target chamber (see sample [image](https://indico.mit.edu/event/672/attachments/697/1172/darklight%20model%20update.png)
+) uploaded to indico).  Doug Preddy asks how hard it is to access the neg pump for service.  Chris clarifies that there's no moving parts or likely reason to access it for service, save to bake it out.  Can be removed without affecting the alignment.  Thermal cycling won't affect alignment either.
+   1. Ross asks what the desired alignment precision is.  Not clear what our requirements are.
+   2. Doug Preddy points out they ran the survey to align the external arm to the internal arm, and ran the stepper motor in air to see how stepper positions corresponded to target positions.  Kate notes that the ladded in Chris's drawing has four positions, while our as-built version now has only three, in order to keep the ladder out of the way of the inlet flange when at maximum extraction.  Doug wants at least out of the acceptance of the inlet port.  Anything beyond that is a problem in the beampipe, not the chamber.
+
 **January 03, 2023** - General Meeting: [https://indico.mit.edu/event/671/](https://indico.mit.edu/event/671/)
 1. Chris (in absentia) noted addition of a positioning system (of all detectors), instrumentation (gauges, gas analyzer, etc).  Modified target ladder, chamber modified to allow bellow and BPM upstream, as requested by TRIUMF. 
    1. Doug still wants to see the changes to the target ladder -- intended to have the ability to rotate in addition to going up and down?  Doug will talk with Bob Abruzzio so that the target can be controlled by EPICS.
