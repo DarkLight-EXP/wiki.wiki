@@ -7,6 +7,12 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 ) uploaded to indico).  Doug Preddy asks how hard it is to access the neg pump for service.  Chris clarifies that there's no moving parts or likely reason to access it for service, save to bake it out.  Can be removed without affecting the alignment.  Thermal cycling won't affect alignment either.
    1. Ross asks what the desired alignment precision is.  Not clear what our requirements are.
    2. Doug Preddy points out they ran the survey to align the external arm to the internal arm, and ran the stepper motor in air to see how stepper positions corresponded to target positions.  Kate notes that the ladded in Chris's drawing has four positions, while our as-built version now has only three, in order to keep the ladder out of the way of the inlet flange when at maximum extraction.  Doug wants at least out of the acceptance of the inlet port.  Anything beyond that is a problem in the beampipe, not the chamber.
+2.  Kate sent a document around with a series of follow-up points (dated Jan 9, 2023) from the collaboration meeting.  Doug H. is mostly worried about how to handle the import/export constraints, and how this interacts with in-kind contributions that will trigger matching contributions.
+3.  Talked about valves for worker safety.  Jim says we expect to have shields as necessary, then remove when we are ready.
+4.  Jan brings up Long Range Plan.  The larger our operating funds we can get from the US, the smaller we need from other sources.  $7e6 is the total operating funding (see transcript for more details...)
+5.  Discussed May collab meeting at TRIUMF.  Have to schedule to avoid a student seminar (eg by going to the hall during that time slot)
+6.  Kate reminds that the simulation meeting will happen on Thursday.  There are two different angular distributions, both heavily documented, and now we need to decide which version to believe in.
+7.  More design discussion.  Among other things, target ladder control box will be designed to interface with TRIUMF EPICS system.
 
 **January 03, 2023** - General Meeting: [https://indico.mit.edu/event/671/](https://indico.mit.edu/event/671/)
 1. Chris (in absentia) noted addition of a positioning system (of all detectors), instrumentation (gauges, gas analyzer, etc).  Modified target ladder, chamber modified to allow bellow and BPM upstream, as requested by TRIUMF. 
