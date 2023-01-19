@@ -1,3 +1,38 @@
+## Jan 19, 2023
+
+Accelerator side
+   - Aveen has field maps from Xiaqing and is checking impact of spectrometer fields on beam line. Big or small? Work in progress. This configuration is the most extreme so if it’s good then we are good
+   - Ethan is continuing to work on Fluka; preliminary plots exist but getting statistics up in reasonable time frame is ongoing. 
+
+Framework
+   - Bishoy is working on plan. Cooker directory layout is in Git.
+   - Moving generators into overall framework - some issues with radgen compilation
+   - Jan says that Olympus framework contains radgen already in it - should start from there
+   - Everything included so far is still a submodule and at some point we just have to push the button to move the source code in
+   - Resolution code (g4) is already in there.
+
+Detector orientation/MainzGen swap
+   - Going through Story’s cross checked table
+   - Jan suggests we keep pre-swap angles for two reasons:
+      - Sensitivity and overall rates are basically the same post swap as pre swap. It’s just that some other location appears as better.
+      - Singles e- rates are lower and we need this for GEMs.
+   - If we build to pre-swap angles then it will work, will operate safely, and will give us reasonable sensitivity pre or post swap
+   - Can we afford silicon pixels? No.
+
+What current will we run at?
+   - 300ish is stable for the machine. Below that, while the beam position stays stable, the current floats around basically uncontrolled.
+   - Poses more of a challenge for the experiment when we go to higher current because we have higher rates and are already struggling with those
+   - Whole accelerator designed around ~300 microA+ currents. Can’t realistically go lower.
+   - Different material than Ta? Titanium? 
+      - How do you identify what’s good? Compare multiple scattering for equivalent thicknesses (for cross section)? Cross section is * Z^2
+   - Narrower foil? Can we do 0.5 μA? Very hard to work with, though they are sold.
+
+Tests TODO:
+   - Take each angle combination, or whatever. At the current that gives us 5 MHz of e- singles rates, what is the sensitivity? What is the best configuration that has stable current and controllable e- singles, pre- and post-swap? [Story]
+   - Check other possible foil materials [Jan]
+   - Send radgen setup to Bishoy [Kate]
+
+
 ## Nov 17, 2022
 
 Chenxi updates: showed nice slides
