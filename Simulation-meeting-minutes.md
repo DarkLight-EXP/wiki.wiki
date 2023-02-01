@@ -1,3 +1,38 @@
+## Feb 1, 2023
+
+Ethan
+   - FLUKA updates
+      - Got the beam directed into the dump!
+      - All quadrupoles after the last bender (5 and 6) are not being used.
+   - Want to take DL geometry from G4, or try to build it in here? 
+      - Could use shielding wall as a test case
+   - Could we do two things in parallel?
+      - Run with beam parameters from name (75 MeV, 1.3 mA) with more stats and see if it does indeed look like report
+      - Yes — verify what’s been done
+   - TODO: 
+      - TRIUMF: send Ethan [something]. FLUKA can do simple magnetic fields but not clear how to do something complicated. Can we do dispersion right after dipole or something?
+      - How to translate beam shape downstream of target into model?
+      - Doug: send exact locations of target etc to Ethan. 
+   - Summary is three things to test
+      - (0.) Get this running on Cedar
+      - 1. Existing model - does it match SAR from 2013 when we run with higher statistics?
+      - 2. Existing dump - can we reproduce what is there in real life (this one we could compare to measurement) 
+      - 3. Adding target & worrying about beam transportation. Do DarkLight geometry. 
+   - Note: 2 and 3 above (the realistic geometries) should be at 30 MeV and 333 μA to max us out at that 10 kW level
+
+Cameron:
+   - Collect rest of Chenxi’s commits and fix merge conflicts
+      - At same time, figure out what he was trying to produce and maybe add some flags or handles to make switching easier
+   - Then move on to implementing more geometry
+   - Goal is to have target chamber, beam pipes, etc added
+
+Story:
+   - Angles update given - very helpful
+   - Do we want a new foil material? Thicker aluminum? And/or try the half micron?
+
+Kate
+   - Not got cross sections yet, but got some time to work on it and will aim for next week
+
 ## Jan 19, 2023
 
 Accelerator side
