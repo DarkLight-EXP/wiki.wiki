@@ -1,3 +1,51 @@
+## March 1, 2023
+
+Design review for spectrometer scheduling: which week?   
+Preference for simulation time slot from Thomas?   
+8 am Wednesdays.  
+Ask Thomas what they should show. My guess:   
+   - Drawings
+   - Fields strengths, particularly interacting with beam line
+   - Power consumption? Safety stuff? Supports/weight
+   - Vacuum chambers: off-gassing? Window material (100 micron aluminum, 1011). Window dimensions.
+Doug, Ernie, Jim, Chris.  
+
+Ongoing tasks:   
+   
+Kate - working on cross section calculations vs angles with alternative generator/computation. Validation is taking a while; still need to do phase space cuts.  
+Aveen - field parameterisation. Divided up steps with Thomas. Need to take measurement info from our own quads and from the PMQs. We finally got some emails through, so she has what she needs now.   
+Stephi - helping with field parameterisation; she and I should email Ethan with next steps for beam line shortly. Will include collimator design and directions on getting power estimate.   
+Ethan - waiting on inputs from us and on the new geometry; helping Cameron. New inputs promised to him shortly. Geometry for DL largely the most annoying factor he has to worry about.   
+Cameron - G4. Mostly has things running. Can we find the code that does scattered particles, and where they end up?   
+Story: currently working on code restructuring. Now that we know he is staying, should we reorient towards G4? Conclusion: yes.   
+   - Jan says learn “proper C++”. Story did this at Stanford before so he’s more or less set.   
+   - Get in touch with Cameron to learn G4
+   - Not version 11
+Doug and Cameron - work on making simplified STEP file that we can import into G4 or FLUKA.  
+   - Anyone: check wither STEP file is included in most recent directory. If not, make Chris make it
+   - Doug will edit the files to make simplified shapes
+   - Cameron will check import as STL file 
+   - Ethan can work with STEP file as input
+   - Cameron and Ethan both need materials list and they will do the assignment.
+Bishoy: writing LDRD for DarkLight. If approved, it brings his time and possibly a little money. Try to get funding for GEM electronics?   
+
+GEMs:   
+Jan says: don’t worry from a physical perspective. Question is timing resolution.   
+30 ns? 50 ns? What is the rate?   
+Still open questions.   
+
+Collimator for the spectrometers: design?   
+On Doug’s TODO list.   
+Flange on the vacuum chamber of the spectrometers. Inside that flange is a collimator. 2 cm of tungsten with a rectangular opening with 1.5 and 5 degrees acceptance. Small enough that we don’t hit the sides? Depends on particle energy.   
+Can get distance from Chris.  
+TODO Cameron/Story/us: get this into the G4. Can we get a good description?   
+Not good to do full model, would need a simplified model without screws and so on.  
+Ethan has warned Chris that we’ll reach out to him on this.  
+Doug can edit step files   
+
+Documentation?    
+Kate promises, but not on MIT wiki.  
+
 ## Feb 1, 2023
 
 Ethan
