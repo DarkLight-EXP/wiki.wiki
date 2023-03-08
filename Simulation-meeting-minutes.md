@@ -1,3 +1,47 @@
+## March 8, 2023
+
+Simple model for FLUKA - Chris and Ethan   
+   - Ethan: this code doesn’t look like it has a good solution. Best thing to do, or simplest thing to do (or fastest) is probably to get a few drawings of the target from various projections, with simple dimensions, and he can just write it up in FLUKA. This other program (DAG MC?) is set up to import CAD files to FLUKA but you have to only have a CAD file as your input. Not practical in our case. So that’s a bummer. Also looked back at the first package and it looked like it wasn’t going to help because it turns everything into tessellated solids
+   - Chris: can give 2D drawing of whatever he wants. Sizes, diameters, material composition. 
+   - Ethan: don’t necessarily need all the ports. We basically just need the target chamber and spectrometers. Don’t care about coils, most of the ports, etc. Don’t need to worry about the table. 
+   - Can we get all units in cm? -> yes
+   - Start with target chamber. 2D top down and from one side. 
+   - For later: proposed shielding? Ethan: yes but it’s currently way over designed. Ethan basically has that already.
+
+Documentation
+   - Agreed on using Overleaf for now and moving to git repo if we hit a plot limit
+   - Invite link: https://www.overleaf.com/7575322312chhcncnddtds
+
+Magnet parameterisation - Aveen
+   - Finding some fun FORTRAN bugs
+   - Looks like it’s converging. Should have something to send along in the next day or two
+
+Rates at 50 - what are we doing?
+   - Make Michael make documentation
+
+Cameron - how goes it?
+   - Can we get scattered rates?
+   - Sent 100k particles into the existing angles
+   - 9k made it into the electron detector
+   - 2k made it to the positron detector
+   - On the positron side, a particle would bounce off the bottom without losing any energy
+   - Basically all the scattering was turned off. Turn them back on -> got a lot fewer.
+   - Printing out additional hits when more than one happens in an event
+   - TODOs:
+      - Can we check hit multiplicity with signal electrons that don’t hit any walls etc in the meantime?
+      - Can we move to storing x and y of all hits (not dx and dy), and store particle number, track number, and particle PID code?
+      - Can we rearrange code to separate by event? This makes a hit multiplicity plot possible in code
+   - Looking at interesting events in GEANT
+      - Store track information for interesting events, then just look at it in ROOT later
+      - Alternatively, save seed information and just exactly reproduce that event in GEANT later -> yes, do this one
+   - What are the inputs?
+      - +/- 5 OOP, +/- 2 IP flat.
+
+Story
+   - Working on getting GEANT running. It’s a pain. Ran out of disk space on computer? But also seeing some Xcode developer tools errors.
+
+Do we want to skip the meeting next week? -> Yes, not enough people will be here.   
+
 ## March 1, 2023
 
 Design review for spectrometer scheduling: which week?   
