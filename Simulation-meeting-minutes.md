@@ -1,3 +1,32 @@
+## March 22, 2023
+
+GEANT updates
+   - Added storing of track ID for each hit and are now tracking which hits belong to what
+   - Re-ran the background test with all scattering turned on. Now fewer particles making it: 2460 out of 100k (electron side) and 28 (positron side).  
+2.4% of elastic scattered electrons going in right angle end up in the tracking detectors. How does this translate into a rate? What rate of electrons end up there from elastic scattering?   
+  
+Still working on implementing the new geometry and on storing the individual events so we can look at them.  
+Add absorbers inside the vacuum chamber? A piece of sawtoothed carbon for example. Then the electrons don’t bounce off of it.   
+Would this mess up the vacuum?   
+Jan thinks that the issue is scattering off of the iron.   
+Start by adding the vacuum chamber and the collimator to the simulation.   
+Vacuum chamber could already solve this: could stop softer particles that bounce back.  
+Otherwise, we could add stuff between the iron and the steel of the vacuum chamber.   
+Key need to understand this: add the vacuum chamber and the collimator to the G4.
+Required: shape of vacuum chamber to implement. Depends on: Doug, Chris, Ernie.  
+Cameron can read STL files directly in, so just need him to receive the files.   
+Can we use Chris’s simplified version? -> maybe too simple: good for FLUKA but not good for Geant. We really need coils-level detail etc.   
+TODO Doug:
+   - Mediate with Chris and Ernie about up to date version of magnets, coils, vacuum chamber. As soon as the version we should use is ready, communicate to Cameron, Ethan and Kate about what the updated file versions are.  
+   - Can we get separate files for separate materials? Request that Chris save individual STL files for individual components (magnets, coils, vacuum chambers, etc)
+TODO Cameron:
+   - Once we get the updated STL files, import all three important components and check how the scattering changes.
+TODO Story:
+   - Calculate elastic scattering rate into these angles. Validate with G4. 
+TODO Kate:
+   - Help Story to get G4 working
+   - Set up issue tracking in Git for resolution code
+
 ## March 8, 2023
 
 Simple model for FLUKA - Chris and Ethan   
