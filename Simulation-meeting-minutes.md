@@ -19,10 +19,13 @@ Can we use Chris’s simplified version? -> maybe too simple: good for FLUKA but
 TODO Doug:   
    - Mediate with Chris and Ernie about up to date version of magnets, coils, vacuum chamber. As soon as the version we should use is ready, communicate to Cameron, Ethan and Kate about what the updated file versions are.  
    - Can we get separate files for separate materials? Request that Chris save individual STL files for individual components (magnets, coils, vacuum chambers, etc)
+
 TODO Cameron:   
    - Once we get the updated STL files, import all three important components and check how the scattering changes.
+
 TODO Story:   
    - Calculate elastic scattering rate into these angles. Validate with G4. 
+
 TODO Kate:   
    - Help Story to get G4 working
    - Set up issue tracking in Git for resolution code
