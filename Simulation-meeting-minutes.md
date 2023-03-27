@@ -16,14 +16,14 @@ Key need to understand this: add the vacuum chamber and the collimator to the G4
 Required: shape of vacuum chamber to implement. Depends on: Doug, Chris, Ernie.  
 Cameron can read STL files directly in, so just need him to receive the files.   
 Can we use Chris’s simplified version? -> maybe too simple: good for FLUKA but not good for Geant. We really need coils-level detail etc.   
-TODO Doug:
+TODO Doug:   
    - Mediate with Chris and Ernie about up to date version of magnets, coils, vacuum chamber. As soon as the version we should use is ready, communicate to Cameron, Ethan and Kate about what the updated file versions are.  
    - Can we get separate files for separate materials? Request that Chris save individual STL files for individual components (magnets, coils, vacuum chambers, etc)
-TODO Cameron:
+TODO Cameron:   
    - Once we get the updated STL files, import all three important components and check how the scattering changes.
-TODO Story:
+TODO Story:   
    - Calculate elastic scattering rate into these angles. Validate with G4. 
-TODO Kate:
+TODO Kate:   
    - Help Story to get G4 working
    - Set up issue tracking in Git for resolution code
 
