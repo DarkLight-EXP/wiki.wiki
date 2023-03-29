@@ -1,3 +1,42 @@
+## March 29, 2023
+
+G4 status:   
+   - Cameron went through code for detector construction. Currently, making the entire world of the simulation as a vacuum.
+   - Don’t worry about vacuum location to first order - just get the walls in place
+   - Second order TODO: use shape of vacuum chamber to define where vacuum is, and outside of that should be full of air
+   - TODO Doug: send updated magnetic field map to Cameron
+
+FLUKA status:   
+   - Aveen sent the field parameterisation and Ethan found some nightmarish error handling in FLUKA. Took some real digging to find some weird silent failure modes
+   - Have run simulation with field in, and has an output but hasn’t looked in detail at it yet
+   - But it’s very hard to validate that it’s really being used.
+      - At first order, without validation, looks better than it did before but not as good as it should
+      - Looks like field is being applied but not in the way we would have expected. Significant scattering in downstream beam line elements. 
+      - Mike suggests that turning up the field by a factor of 10 or 100 should give a very visibly different output
+      - Meantime, wants to compare in real scenario.
+      - Send along first pass plots to Thomas and Aveen for debugging help? -> doesn’t want to alarm Thomas, but yes
+   - Jan mentioned PP-EEC meeting: what’s that talk?
+      - Show the things we’ve done: triggers, magnets, GEMs, slide on FLUKA saying where we are, etc
+      - They’ll let us know soon
+
+Story   
+   - still on vacation
+
+Aveen   
+   - Redid calculations with new field maps for the spectrometer effects on beam line and it seems fine. Small changes.  
+
+Bishoy   
+   - Submitted proposal for LDRD but won’t find out the result for a while.  
+   - Able to spend some time on Cooker stuff in the last couple weeks. Still trying to merge MainzGen into larger Cooker code.   
+      - Notice that if he uses the loading script from me, Cooker doesn’t compile.  
+      - Seems to be Root, though Cooker is supposed to be Root independent (? Ethan says maybe not).  
+      - Needs root 6.26 to work with G4.  
+      - Bishoy will play with environment to get to the bottom of what’s going on here.   
+
+Doug
+   - Sending some info to Aveen
+
+
 ## March 22, 2023
 
 GEANT updates
