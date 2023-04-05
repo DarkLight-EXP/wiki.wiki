@@ -1,3 +1,26 @@
+## April 5, 2023
+
+Cooker update
+   - Bishoy fixed compilation problems
+   - Will merge separate repositories into cooker by the end of the month so summer students can start with fresh version
+
+Cameron
+   - Able to start putting in the new geometry - set up code to pick up STL files in a directory by material
+   - Not clear: angles of detector, old vs new
+   - Separate rotatable volume for each spectrometer - good, can adjust angles
+   - Bishoy: Can you have the GEMs in separate mother volumes too? Would be helpful for diagnostics because you can just turn one off separately, for example, to let you look at each arm independently. Also lets you check for overlaps (?) Cameron will investigate
+   - Third thing is the magnetic field: where is it going? Does it move when you move the spectrometers
+   - Question from Cameron: what material to use for “Dipole steel”?  Jan: let’s make it iron. And follow up with Ernie later
+   - Added ability to record event seeds and replicate events: weirdly not a lot of documentation online, had to read run manager source code file (alas!) 
+
+
+FLUKA
+   - Thermal neutrons being ignored? Is there an energy cutoff?
+   - Command for FLUKA that activates low energy neutron transport. Look it up and turn it on. 10 or 20 MeV? Everything we have is below that.
+   - Look at defaults - which one are we running?
+   - Find out what’s happening with thermal neutrons in here.
+
+
 ## March 29, 2023
 
 G4 status:   
