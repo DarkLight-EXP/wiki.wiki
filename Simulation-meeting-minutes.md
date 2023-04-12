@@ -1,3 +1,34 @@
+## April 12, 2023
+
+Ethan, FLUKA
+   - Collimator is in place
+   - Looks like it’s picking up very little energy
+   - Quite a spread of energy inside the dump anyway
+   - TODOs Ethan:
+      - What happens if we make the foil thicker or thinner
+      - What happens in current real life situation: 6 mm 2RMS beam, no optics, no foil
+      - Run a high statistics run: challenge that clusters don’t really support GUI running
+
+PP-EEC
+   - Yearly progress report
+   - Anticipate answers for:
+      - Is it worth running this experiment at all, given PADME etc? -> yes, we should do it anyway
+      - What happens if we don’t get CFI funding? -> deflect softly; too early to speculate
+   - TODO Mike and Kate: send trigger pictures to Ethan
+   - TODO Kate: Get current number for e- angle to Ethan (Jim? Check with everyone.)
+   - TODO Kate: send Ethan a photo of target chamber not in beam line
+   - TODO Kate: update plot with new g-2 for Ethan
+
+Cameron
+   - Finished putting in geometries but they aren’t aligned
+   - Bishoy: STL files have their own geometric offsets that don’t necessarily align with G4’s world volume.
+      - Put each element in a mother volume and then you can move the mother volumes around
+      - Jan: but these are all intersecting each other so the mother volumes don’t really work
+      - Jan: is there any commentary in the headers in the STL files? Let’s take a look
+   - TODO Cameron: check headers in stl files to see if there is any extra info we can use. If not, contact Chris and ask if he can export things in a way that matches. What about height and angle info?
+      - If not, let’s think about what to do
+
+
 ## April 5, 2023
 
 Cooker update
