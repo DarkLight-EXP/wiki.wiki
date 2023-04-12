@@ -11,7 +11,7 @@ https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Bea
 
 ## Trigger detectors
 
-
+[[https://github.com/DarkLight-EXP/wiki/tree/main/images/gems/GEM_HV.png|alt=gem]]
 
 
 
