@@ -17,6 +17,8 @@ https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Bea
 
 ![gems](https://github.com/DarkLight-EXP/wiki/tree/main/images/gems/GEM_HV.png)
 
+![Ducks](https://github.com/DarkLight-EXP/wiki/blob/main/images/gems/how-to-keep-ducks-call-ducks-1615457181.jpg)
+
 ## GEMs
 
 
