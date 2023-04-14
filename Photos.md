@@ -1,4 +1,4 @@
-All available photos have been uploaded to the `images/` folder of this repository. Clicking images below links to subdirectories by photo subject matter. Th
+All available photos have been uploaded to the `images/` folder of this repository. Clicking images below links to subdirectories by photo subject matter.
 
 ## ARIEL beam line
 
