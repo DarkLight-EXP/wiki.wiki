@@ -6,7 +6,7 @@ https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Bea
 
 [https://github.com/DarkLight-EXP/wiki/blob/main/images/test-target-chamber/1D2E158D-9571-4C97-9A71-73C89DBB2477_1_105_c.jpeg](https://github.com/DarkLight-EXP/wiki/tree/main/images/test-target-chamber)
 
-<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/test-target-chamber/1D2E158D-9571-4C97-9A71-73C89DBB2477_1_105_c.jpeg" width="100">
+[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/test-target-chamber/1D2E158D-9571-4C97-9A71-73C89DBB2477_1_105_c.jpeg" width="100">](https://github.com/DarkLight-EXP/wiki/tree/main/images/test-target-chamber)
 
 
 ## Trigger detectors
