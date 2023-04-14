@@ -16,10 +16,12 @@ https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Bea
 
 ## Trigger detectors
 
-[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/trigger-development/EF516854-C4B1-40A8-B997-C6B0D1D775A8.jpeg"](https://github.com/DarkLight-EXP/wiki/tree/main/images/trigger-development)
+[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/trigger-development/EF516854-C4B1-40A8-B997-C6B0D1D775A8.jpeg">](https://github.com/DarkLight-EXP/wiki/tree/main/images/trigger-development)
 
 ## GEMs
 
 [<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/gems/GEM_stack.png">](https://github.com/DarkLight-EXP/wiki/tree/main/images/gems/)
 
-## 
+## Full experiment schematics
+
+[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/solidworks-drawings/darklight-entirehall.png">](https://github.com/DarkLight-EXP/wiki/tree/main/images/solidworks-drawings)
