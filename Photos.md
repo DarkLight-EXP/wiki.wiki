@@ -11,12 +11,12 @@ https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Bea
 
 ## First test target chamber (2022)
 
-[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/test-target-chamber/69ED2735-72B6-40FD-8B07-46A687C96D32_1_105_c.jpeg" width="400">](https://github.com/DarkLight-EXP/wiki/tree/main/images/test-target-chamber)
+[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/test-target-chamber/69ED2735-72B6-40FD-8B07-46A687C96D32_1_105_c.jpeg" width="600">](https://github.com/DarkLight-EXP/wiki/tree/main/images/test-target-chamber)
 
 
 ## Trigger detectors
 
-[gems](https://github.com/DarkLight-EXP/wiki/tree/main/images/gems/GEM_HV_small.jpg)
+[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/trigger-development/EF516854-C4B1-40A8-B997-C6B0D1D775A8.jpeg"](https://github.com/DarkLight-EXP/wiki/tree/main/images/trigger-development)
 
 ## GEMs
 
