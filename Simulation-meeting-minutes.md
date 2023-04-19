@@ -1,3 +1,43 @@
+## April 19, 2023
+
+FLUKA:
+   - Have the results that were used for informing the collimator design
+   - Still wondering about the identical result with the target in. 
+      - With factor 10 thicker, it changes the distribution. 
+      - If you turn off the magnetic field and leave the target in, we spray the whole hall - ok
+   - Hypothesis: effect of thin foil is so small that it is basically unaffected and ends up in the same place. 
+      - Checks to do: go to tinier binning and see if we can see something.
+   - Outstanding issue with random number generator: same seed every time. Button for setting the random seed but it does nothing
+      - Probably based on FLAIR interface.
+      - Can check the seed that was used in the output
+
+G4:
+   - Cameron will chat with Chris on Friday. He made the stainless steel part and Harald made the chamber part and they used their own different starting planes in Solidworks which is why they’re misaligned. But he can just readjust them and that will fix that.
+   - Next task is getting the magnetic field into the same spot as the magnets
+   - Starting to run the G4 code - how’s that going?
+      - Working on making sure everything is running correctly. Checking that the G4 install is good.
+      - Next step is get it working
+
+Bishoy
+   - Going ahead and doing the big package merge: ready to go?
+      - Yep! He will do that today. 
+      - Will let Kate know when there’s an updated README and she will test
+
+
+Jim will be ready by the 25th or the 2nd for the review of the vacuum components + target system.  
+   - Couple of issues.
+      - Exit from the vacuum chambers where the windows are on the spectrometers is an irregular shape, so no conflat vacuum seal. Would like to use an O-ring. They have a specific type which is radiation tolerant and are hoping it’s OK.
+      - Currently looking whether we do a quartz window or a sapphire window there. Looking at which has the best transmission for infrared.
+      - Material for the exit window is going to be 250 micron aluminum. We will build a test setup and test to failure. Aluminum is interesting: it bends/yields, and as it deforms it gets harder. So it won’t deform more. But they’ll test it til it fails. But can confirm they are not worried about it, as they have used these on BLAST and OLYMPUS before.
+      - During non-experimental running there will be a cover over the windows to keep them safe.
+   - TODO Kate: set up the review
+   - Who will present? Who from DarkLight needs to be present?
+      - Jim will present this.
+      - Also needed: Chris, Doug H., 
+   - Scheduling: propose noon on Tuesday, works backwards as need be
+   - Angles: we are doing 20 and 36.
+
+
 ## April 12, 2023
 
 Ethan, FLUKA
