@@ -1,3 +1,34 @@
+## April 26, 2023
+
+Cameron
+   - Everything lined up. Main issue was that Solidworks is very proprietary with file formats and they don’t want to translate between things. But Chris found a little checkbox in exporting STL files that makes them line up now.
+   - Now next step is getting new magnetic field in.
+   - Doug said everything should be translated by a factor 0.9? What/why?
+      - Ernie is changing the current to match the materials that the New Zealand guys have on hand. But gives roughly a 0.38 T field across the pole tips, which is higher than we want. We actually want 0.35. So multiply by 0.35 over 0.38 to get something suitable for 31 MeV (then an additional factor of 30 over 31 ish to get it down to that).
+   - TODO Doug: adjust the values to put the nominal beam energy into the centre of the magnet
+   - How does the code work to get the field down to e.g. 10 MeV? Just a linear scaling. 
+   - So we want field strength = (MeVs you want to select for) * 0.35 / (31 MeV * 0.38)
+   - TODO make merge request to upstream. Ping Kate when commits are there, even broken, so we can do a comparison.
+
+Story
+   - Does G4 run? Trouble with the executable, though everything seems to work. Problem diagnosed as missing field file.
+   - Field file management: update this one?
+   - Should we add new one to the server? Not yet, Ernie is still messing around. So instead, Doug should just send everyone this current version and we can go from there.
+   - TODO Doug: circulate the current map to us, Story will use that instead
+
+
+Bishoy
+   - Waiting on knowing what’s happening with the resolution code before doing a merge
+   - What to do with Radgen?
+      - Can’t make the necessary library, lots of errors
+   - What’s the format?
+   - New plan: use old radgen from Olympus cooker and copy new files on top. Two TODO items there:
+      - TODO: Understand what CMakeLists changes were actually made in standalone radgen and add in any that were useful and still work
+      - TODO: Validate that copy-overwritten radgen inside cooker framework produces same results as standalone radgen so we know nothing got broken
+
+
+Ethan and Doug are having “fun” at JLab
+
 ## April 19, 2023
 
 FLUKA:
