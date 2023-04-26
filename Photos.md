@@ -22,6 +22,10 @@ https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Bea
 
 [<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/gems/GEM_stack.png">](https://github.com/DarkLight-EXP/wiki/tree/main/images/gems/)
 
+## Magnets
+
+[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/magnets/PMQ_1.jpeg">](https://github.com/DarkLight-EXP/wiki/tree/main/images/magnets)
+
 ## Full experiment schematics
 
 [<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/solidworks-drawings/darklight-entirehall.png">](https://github.com/DarkLight-EXP/wiki/tree/main/images/solidworks-drawings)
