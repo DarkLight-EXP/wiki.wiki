@@ -1,3 +1,58 @@
+## May 3, 2023
+
+GEMs status
+   - Four working GEMs, but only read-out for two
+      - At least one of the other four needs to go back to CERN for repairs
+   - Doug will bring back two GEMs with read-out for one to MIT
+   - Michael is trying to get more APV boards
+   - Doug will ship two boards plus electronics to TRIUMF
+   - 13 APVs per GEM: 8 on one side broken into two backplanes and five on the other side on a single backplane
+   - If we don’t get any new APVs, and provided Michael sends the APVs that he has, we can instrument two GEM detectors.
+   - Where is Michael trying to get new APVs? -> not clear but he loaned 100 to SPS. They need them. Some negotiation going on to get more made. Doug has 100 or 200 APV chips at MIT which he is perfectly willing to donate to someone who can make the boards. Need to be wire bonded, put onto a board with electronics, etc. Company in Genoa that does this
+   - Timeline for SPS: next experiment is in January and next in March. Each have different requirements
+   - Not unreasonable to just make more by September?
+      - Doug is reluctant because the board and electronics etc is fairly expensive
+   - No reason to leave the electronics at Hampton to have nothing happen with them when we could be using them at MIT/TRIUMF instead
+   - All APVs that do exist at Hampton have been tested and work fine
+      - All supposed to receive a modification to make them less sensitive to noise
+   - Richard and Mike’s opinion: things shouldn’t sit idle. Richard willing to pay for Michael’s students to travel to MIT. Jan says: this is not so easy, travel is a problem for Hampton
+   - Ship to TRIUMF right away. [TODO Kate: resolve agreement]
+   - Jan asks: what’s he missing really? Is it just the APVs? Doug: yeah. He has three boards that could be populated with APVs, and could assemble a fourth board.
+   - Outstanding question on insurance: [TODO Doug will talk to Karen at MIT] Doug thinks we self-insure. The question is liability. But they will establish that. 
+   - Trip planning? Should we plan to be there for that?
+      - Seems like not much point in going back to Hampton. Could instead go to MIT and gain experience with system there.
+   - Jan: did you manage to set up the MIDAS system?
+      - Doug: yes. Well, ask Ethan. But in principle yes.
+   - All 15 APVs got their modifications done and they can pick them up today.
+   - Michael might let them take a new 19 APVs! That is three entire GEMs worth of APVs. That is very good news
+
+Simulation code:
+   - Cameron got confused about some angles but has worked it out and understands it now. Was basically coming from overlapping volumes, and is sorted out now.
+   - Now outstanding issue is just placing everything in the right place.
+   - Asking Doug: how is the field map being generated? Where is origin for him, Chris, Doug, everyone?
+      - Doug: origin is the centre of the target. More specifically, intersection of the target and the e-linac beamline. The front face of the iron yoke of the magnet is 500 mm away from the target centre at 20 and at 36 degrees. 
+      - Aligning GEMs on top of detectors? -> in code, did a focal plane fitting to figure out where they should go. But Jan suggests that we should put them where they are in the CAD. TODO Cameron: email Chris to ask for the locations and dimensions that he’s using.
+      - Aligning STL file stuff with each other? -> done.
+
+Bishoy and the radgen compilation issues:
+   - Working on debugging. Putting it into the same format as it was in Olympus. Having some fun with CMake.
+   - Intends to get it updated by this evening and will then update the README and pass it to us for testing
+   - Simulation will also become part of cooker.
+
+Story:
+   - Able to get updated master running
+
+FLUKA/shielding
+   - Safety report: with or without DarkLight shielding? Stephi: with.
+   - Little paper on background measurements? Show what we did and what we expect? Sounds nice.
+   - TODO all TRIUMF: Take new stable background measurements with nothing else going on. Take a temperature measurement too.
+   - TODO Kate and Stephi: understand the difference between original background studies and data
+   - TODO Kate, Mike, Stephi: go draw a picture of layout and what we want to do
+   - TODO Ethan: start implementing what we draw and see what the rates are where the electronics will be located
+   - TODO Mike, Stephi, Kate: investigate concrete block making/getting.
+   - What we really need is the neutron rates.
+
+
 ## April 26, 2023
 
 Cameron
