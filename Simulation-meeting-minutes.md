@@ -1,3 +1,48 @@
+## May 10, 2023
+
+TRIUMF non-software.
+   - TODO Kate: talk to Peter and Nicolas. Peter is downstairs across from the scintillator shop. Question is tests of current boards and whether he’s given it to KO and Nicolas. 
+   - TODO Make arrangements with KO to talk to Nicolas and get things set up next week.
+
+G4 code:
+   - Cameron got spectrometers in the correct places and correct distance from the target
+      - Positron arm at 20 degrees on right hand side, electron at 36 on left hand side
+   - Put GEMs in but has location question
+      - Should put 15 mm between the GEMs, with bottom one at the focal plane
+   - As code is currently set up, sensitive detectors are being made out of FR4
+      - In real life, sensitive area is gas. But we need a model of the real deal.
+   - TODO Doug: send Cameron a list of materials and locations to use in the GEM modelling (based on averaging kapton foils and holes, for example)
+   - TODO Cameron: make a detailed model of the GEMS, based on the details in the TDR
+   - Ethan: has GEMs in G4 in MUSE. 
+   - TODO Ethan: send this to Cameron and Doug, and they’ll all take a look at it. Has 1.7 g/cm^3 
+   - Between the cathode and the first GEM is the sensitive volume. So put the sensitive detector that gives us hit x and y in between the drift cathode and the GEM foils (first big gas gap on the way in for the electron)
+   - Keep it at 25 x 40 cms
+   - TODO Cameron: make a pull request with version with everything in the right spots
+
+Task for Julia: implement the trigger scintillators 
+   - Need to determine height, add tracking
+
+Story and the G4 stuff:
+   - TODO Kate: get G4 code working with either Geant installation. Figure out what is up with environment variable so we have a consistent way to get this working.
+   - TODO Story: test making output and looking at it and then get back in touch
+
+Bishoy and the Great Merge:
+   - Tests to see if it was possible to compile new cooker with RadGen. Ethan was able to compile it -> confirmed. Just RadGen in there now, not MainzGen
+   - TODO Kate: test compilation on Cedar and see how it works. 
+   - Can make some time tomorrow evening and Friday to add MainzGen, and put radgen back together so it makes outputs the way it should. Will do this and then let us know
+   - Julia can try out combined version, Sarah will keep using the standalone versions.
+   - G4 is already a submodule so we know it compiles fine -can use the merged version and that’s fine
+   - TODO Bishoy: go ahead and merge in resolution code to cooker - but call it something else, e.g. simulation
+
+Doug:
+   - Richard and Doug were discussing measuring radiative tail of Moller and Bhabha scattering. Could be published but depends on going down in beam energy and measuring elastic scattering or Bethe-Heitler process for positron
+   - How low does the beam energy need to go? Doug says: they did 3 MeV there before. 
+   - Aveen says you’d have to adjust the tune if you turned off the second cryomodule, but it would probably be doable. And 10 MeV is probably low enough to be useful. 
+   - Get a student to calculate Moller cross section at those energies and fixed angles, so we have something to compare to. Basically get a prediction at 20 and 36 degrees. Calculate radiative corrections. Maybe a good project for Laura?
+   - How much run time would we need? Unclear, depends on energies. Cross section drops off pretty fast at higher energies, and depends on what it is. But probably not much beam time
+
+TODO Kate: go ask Aoife about visitors for the workshop
+
 ## May 3, 2023
 
 GEMs status
