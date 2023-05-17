@@ -1,3 +1,42 @@
+## May 17, 2023
+
+FLUKA:
+   - Cross checks?
+      - One of these is the beam envelope, see question below
+      - In progress: Ethan is working on fixing random number seed bug
+   - Collimator power?
+      - For collaboration meeting? Yes!
+      - Extract the value for the 2 and the 5 or 10 micron foil as well, for some safety margins
+   - List of plots needed for SAR
+      - Stephi is putting this together
+   - Proposed shielding layout - draw little picture
+      - Test 1 foot, 2 foot, 3 feet (?) concrete walls
+      - 7 feet tall
+      - TODO Kate: send something clearer than this lol
+   - Beam envelope?
+      - No way to generate a curve, but could have some output detector or plot on the beamline region showing the trajectory of every particle
+      - Ethan will do it, ideally this week, and then Aveen can show that in her talk
+
+
+Collaboration meeting:
+   - What should the students show?
+   - Cameron: update on scattering studies with current geometry and fixed material interactions? Hit distributions? What plots are available?
+      - Just a report on the status of the simulation. Show some screenshots of the detector and the setup.
+   - Story: nothing new, but clearer summary of previous work leading to angle fixing?
+      - Yeah, show why angles are where they are. Discuss in context of GEM rates. Can also then verbally say what he’s been working on for GEANT.
+   - Shorten Story’s talk and add talk on software for GEM reconstruction?
+      - Yes, add talk from Bishoy on Cooker integration
+   - Add Moller talk at end of day
+      - Mention the possibility of looking at Moller scattering at a range of energies - describe proposal here?
+          - Look for peaks in e- energy/momentum distribution 
+          - Focal plane set up for looking at elastic Ta peak would be around 31 mev.
+          - Should also be a peak from elastic Moller scattering (two actually, there are cross terms) in addition to peak for scattering off of tantalum nuclei. 
+          - There will be plenty of Moller scattering because there are lots of electrons in Ta.
+      - Measure size of peak 
+      - There are analytical calculations of Moller scattering to compare to, but there are also radiative corrections with not ignoring mass of e-
+      - Follow up on measurements in the literature now. What is actually new? How much beam time do we need to get something
+      - Doug will give this talk! Thanks Doug.
+
 ## May 10, 2023
 
 TRIUMF non-software.
