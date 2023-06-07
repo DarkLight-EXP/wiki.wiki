@@ -1,3 +1,27 @@
+## June 7, 2023
+Bishoy
+   - How many people tried using resolution code inside Cooker? Has anyone tried it?
+      - Me: not sure how to run so I did not. 
+   - Bishoy will give tutorial with share screen
+      - All executables, plus the symlinks to the sty/field/mac files, end up in build
+   - K added current field file in Dropbox and Cameron will test if it is scrape-able
+
+Ethan
+   - Thickness of concrete blocks, and the thickness of the pipe: Stephanie says that they vary actually, and that Doug will be able to confirm. He’s on vacation til next week, we ask him then. TODO K&S: contact Doug P next week
+   - Concrete hut location: depends on GEMs cabling tests. From Stephi’s side it doesn’t matter, since it’s not about the shielding, so we just solve it for ourselves
+   - TODO Kate: tell Doug to measure cable attenuation of signals and tell us how long we can go.
+   - TODO Stephanie: find out about the actual requirements in beam hall roof.
+      - Stephi says we could stack some more concrete on top of the roof but we’d have to unstack it every time we have to use the hatch.
+
+Scattering
+   - Cameron TODO: Make a virtual detector on the yoke and on the vacuum chamber wall 
+   - TODO Kate: Send slides to Doug and Jan
+   - Jan wondered if we should reconsider second order effects like kicking protons out of things
+   - Ethan reminds us that we could consider titanium or aluminum
+   - TODO K&S next week: go find existing collimator and understand what it can do. Email Thomas?
+   - TODO all of us: examine impacts of changing current and/or changing foil material on everything
+
+
 ## May 17, 2023
 
 FLUKA:
