@@ -1,3 +1,39 @@
+## June 21, 2023
+
+Doug simulation updates on scattering
+   - Showed something at main meeting yesterday
+   - Got a simulation of the back side of the vacuum chamber and simulated GEM detector and made it active.
+   - Jan said it didn’t look as bad as what Cameron had shown but that needs to be studied further
+   - No field and electrons at fixed angle
+   - Looked at 50 or 60 events and saw zero - but that’s not that different
+   - Talked to Jim. He understands the problem. Came up with a solution: weld a tab at the convenient point to be inside the vacuum chamber so we can add say 5 mm of graphite
+   - Jan: we should use stl to make simple insert that isn’t perfectly aligned with wall and drop it in. Just need to make this in CAD program and put it in. Jan has Autodesk Fusion  and Fusion is easy to use. Probably have room for 5 mm thick thing.
+
+Ethan discussion: remind me, factor 10 reduction from half micron foil puts us at what background levels relative to goal?
+Linear dependence on current?
+   - Muse issues are muse issues
+
+Cameron - screenshare and show us what you’re doing?  They look really good
+   - Retry with +/- 1.5 degrees to mimic collimator?
+   - Try to make new part with Fusion that can go inside and be absorber
+   - Down to 2524 hits in gems (versus 3000 before) for 100000 particles
+      - Discarded 332 hits due to having more than one particle
+      - Believe this is the bulk of the 2524 hits
+   - 4/100000 on the positron side
+   - This only takes a minute on Cameron’s side
+   - Let’s do higher statistics 
+
+Welcome Sid
+   - Simulation now
+   - Eventually, statistical analysis?
+   - Sid is not physics department, he is applied math
+
+Sarah/Story/Julia: bye Sarah, and thank you!
+
+TODO Kate: send letters of invitation to Doug and Ethan and set up visitor status/training
+
+Doug sent APV chips to Michael (yay!)
+
 ## June 7, 2023
 Bishoy
    - How many people tried using resolution code inside Cooker? Has anyone tried it?
