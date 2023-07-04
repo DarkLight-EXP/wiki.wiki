@@ -1,3 +1,19 @@
+## June 27, 2023
+
+Talking about SAR:
+   - Want to go up to 40 with this license?
+      - Then need to have our current version (30 MeV, 330 μA) and the “maximum energy” (40 MeV, 250 μA) -> both = 10 kW
+      - How much shielding do we have to add? What would just a wedge of lead around this do, and how thick would it have to be to keep both of those at the safe line?
+
+FLUKA
+   - Ethan can take a look at the above
+   - Will look at shielding
+
+Discussed hits results
+
+Ethan will submit abstract to DNP on Moller scattering - will circulate it soon
+
+
 ## June 21, 2023
 
 Doug simulation updates on scattering
