@@ -1,3 +1,24 @@
+## July 5, 2023
+
+Background measurements
+   - Get Ethan’s FLUKA results and redo comparison
+   - Get measurement of locations for the dosimeters now
+
+Julia on random background shapes
+   - Jan says that at 17 @ 45 he didn’t see this
+   - So we will check there and see how it looks. Next step.
+
+Jan’s poster from the poster session.
+   - Right now, making A’ as initial state radiation from electron
+   - Could also do it from neutron excited state decaying to ground state via radiating A’
+   - Do it with photon beam instead of electron beam
+   - Tag neutron by detecting bystander proton. Kinematically constrain, reducing 
+   - If we could kill combinatoric background we could get 17 at 30
+   - Explore this? If we don’t tag neutron but just use gamma beam, what would we see?
+      - They have deuteron target, tagging neutron with proton. 
+   - Mike: before doing any work on this we’d have to see if it’s possible to run this in our hall. Sounds very complicated.
+
+
 ## June 27, 2023
 
 Talking about SAR:
