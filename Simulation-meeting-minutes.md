@@ -1,3 +1,41 @@
+## July 12, 2023
+
+Doug's scattering studies
+   - Did you get hold of Richard? Can we have a strategy meeting with him and OK?
+      - Richard was going to talk to Oliver this morning. Doug hasn’t heard from him since. We’ll see what happens.
+      - TODO Kate & Mike: have a TRIUMF/UBC chat with Oliver, leaving Richard out of it, and then come back to you guys
+   - Update on scattering
+      - Doug’s toy studies give very different results from Cameron’s. On the electron arm I think that the difference can be accounted for by dropping the input particle range to +/- 1.5. TODO Kate: test this. On the positron arm there is no clear reason for the discrepancy.
+      - Doug found that 9/16ths of carbon cut rates by around 4. He found a window is by far the best (but obviously the most technically challenging). Factor 4, if correct, is not that significant for us. Doug will talk to Jim about the window.
+      - Jan requested that we see the impact of multiple events to see what is going on in the positron side of Doug’s simulation
+      - TODO Kate: figure out visualisation of interesting events in Cameron’s code
+      - TODO Doug: send code and slides to Jan and Kate
+
+
+FLUKA stuff
+   - Discuss power on collimator in nominal tune
+      - Plot shows energy deposited in GeV per cubic cm per primary: each bin entry is energy density.
+      - Integrate, multiply by beam current, and you get power.
+      - Sanity check: integral is 0.0299, so there is 30 MeV of energy deposited in the geometry per electron. 
+      - Found change of several orders of magnitude going from 30 MeV to 50 MeV
+   - Tune dependent and probably foil dependent.
+   - Variations we should test:
+      - Thicker foil (2 microns)
+      - Beam displaced by 1 (2) mm in x
+      - Beam displaced by 1 (2) mm in y
+   - Show full image of dump and collimator with dose: majority is inside the dump, so small numbers are plausible
+   - TODO Kate and Stefi: list of SAR plots for discussion once the collimator is wrapped up.
+
+Background measurements
+   - Show plots, talk about conclusions
+   - Ethan: FLUKA resamples events that end up in outlying places, but this could still be a statistics issue. 
+      - Running larger amounts is a pain for storage though. 
+      - Do we care?
+      - SAR didn’t care. Put in 1B primaries and essentially they see nothing comes out, so they’re happy.
+      - Jan wants one run with big statistics to confirm. After that, if we see this is the case, go back to just using dosimeters as the final word and take that.
+      - 250 Gb freed up by removing some old stuff
+      - TODO Ethan: make binning coarser to save space - for what we are doing we won’t need this level of granularity - and do a higher stats run.
+
 ## July 5, 2023
 
 Background measurements
