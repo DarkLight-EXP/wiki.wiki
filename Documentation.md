@@ -2,6 +2,8 @@
 
 [ARIEL facility safety report](https://github.com/DarkLight-EXP/wiki/tree/main/reference_documents/ARIEL_facility_safety_report.pdf)
 
+[100 kW dump design note](https://github.com/DarkLight-EXP/wiki/tree/main/reference_documents/100_kW_dump_design_note.pdf)
+
 ## Reviews
 
 [[DarkLight @ ARIEL Milestones|DarkLight @ ARIEL Milestones]] - 20220601 - Richard Milner
