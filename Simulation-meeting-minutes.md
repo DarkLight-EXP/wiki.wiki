@@ -1,3 +1,34 @@
+## August 2, 2023
+
+Story
+   - Take on Bethe-Heitler cross sections calculations
+
+Julia
+   - Is working on trigger stuff
+   - Will look at Doug’s models of the chamber modification around Science Week
+
+Geant4 code side
+   - Going on vacation for two weeks
+   - Hand this over to Laura when she starts
+
+Generators side:
+   - With Sid: understanding exclusion plots for generator studies
+   - TODO: Still need to understand e+ vs e-
+   - TODO: Look up Madgraph version for PRad - MG5?
+   - Sarah will do rest of her studies as honours project
+
+FLUKA side:
+   - TODO Send documents to Ethan
+
+Ethan:
+   - Moller calculation
+
+TODO Thomas: needs to come up with list of magnet specs.
+   - Magnets that have a BR = 50 MeV/c momentum (30?)
+   - Stephi to ask Berlin ERL?
+   - Ask Cornell
+
+
 ## July 12, 2023
 
 Doug's scattering studies
