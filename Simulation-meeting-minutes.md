@@ -1,3 +1,35 @@
+## August 23, 2023
+
+Summary from last week’s meeting
+   - Lots of background in the hall; noting size of the beam is too large.
+
+FLUKA/beamline status
+   - Aveen has an improved solution that looks really nice.
+   - Previously had 3.7 sigma line at edge of beam pipe. 
+   - Current best version has 6 sigma line inside beam pipe. 
+   - Would require two new permanent quads, roughly 3 times the strength
+   - Changes to be done:
+      - Space for clamps in between magnets? Let’s assume 1.5 cm per clamp
+      - Validate distance to first edge of first permanent quad from target
+      - Let pairs of quads be 3 cm apart at narrowest; does it work?
+   - Cross checks that need to be done before finalising any design:
+      - [DONE, YES] Location of proposed permanent quads relative to original proposal: do these fit around our spectrometers?
+      - [Thomas and Stephi] Enough space for steerers and diagnostics?
+      - [Ethan] FLUKA confirms this actually gives us satisfactory radiation?
+      - [Aveen] Check if model works without the target in
+   - Questions for company
+      - Is it safe/practical to put these within a few cm of each other? Will they try to twist/attract/repel each other very strongly if they are 3 cm apart?
+      - Can we get a full field map for these?
+      - Quote for three new ones with different strengths? Can they be made with the same outer diameter as the earlier ones?
+
+Other FLUKA studies:
+   - Neutrons inside shielded zone? Ethan is checking. Weird results. Digging is required.
+
+Geant4 status - need detailed studies of PEEK design, still. Have usable inputs from Julia. Anyone have time this week? Pretty easy!
+   - Kate can try to do this if she gets time.
+
+
+
 ## August 2, 2023
 
 Story
