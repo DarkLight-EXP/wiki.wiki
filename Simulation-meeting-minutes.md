@@ -1,3 +1,39 @@
+## August 30, 2023
+
+GEMs stability:
+   - Current ranged by around 0.3 microamps. Normal?
+   - Doug not worried.
+   - How quickly are we bubbling it? 1/s.
+      - Would last four to six weeks at this rate.
+      - What do you usually do? Doug says reduce flow rate, if you can do it reliably. Trouble with Vancouver is changes in air pressure. 
+      - Advice: turn it off and seal them up. But then it’s 24 hours before we use them again.
+      - But then we wouldn’t have to flush with N, just go straight to ArCO2
+
+FLUKA
+   - Slides from Ethan (see [here](https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/FLUKA_Update.pdf))
+      - Questions: can we see the plot? Can we see visually that gammas are coming from chamber?
+         - Overall plot is here: ![](https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/whole_room_6sigma.png)
+      - Can we build a chevron brick wall around the chamber? Maybe but not much space
+   - Comparison between FLUKA and TransOptr: looks strange!
+
+<img src="https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/fluka_3.7sigmasolution.png" width="50%" height="50%">
+
+<img src="https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/fluka_6sigmasolution_issues.png"  width="50%" height="50%">
+
+      - Summation of fields may not be handled perfectly by TransOptr?
+      - Aveen talked with Rick about it. He thinks it wouldn’t be too complicated to check integration in TransOptr to validate FLUKA input …. A few other ideas before being sure, but it does look in current focusing like we have majority of e- hitting the edge right at the target chamber rather than downstream from PMQ 1 
+      - Side note that this poses potential issues for our detectors as the shielding around them really can’t be that thick
+   - What’s the z axis compared to before?
+      - Ethan and Aveen will check z axis to get a comparison between old and new optics model and see how we’re doing
+
+TODOs:
+- Aveen will cross check model to try to understand field summing
+- Kate will get Ethan those safety docs, let’s see if they let us scale concrete to 30 MeV
+- Ethan is going to talk to Ricardo, K + E + S are going to talk to Brad
+- Ethan will make some plots with z axes for cross checking
+- Stephi finds out what’s in the concrete from Doug/other
+- [IN PROGRESS] Kate and Stephi and Doug track down whether we can put concrete on top of the e-hall. Some removable blocks?
+
 ## August 23, 2023
 
 Summary from last week’s meeting
