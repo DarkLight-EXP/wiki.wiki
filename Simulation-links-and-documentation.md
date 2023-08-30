@@ -7,4 +7,3 @@ Editing is open to everyone: please add anything you like to your relevant secti
 For now, we should be able to use it to store plots. But Overleaf does have a limit to the number of plots it can hold, so you may want to use other storage options for plots as well.
 Known plot storage locations:
    * Generator and sensitivity plots: [Dropbox](https://www.dropbox.com/sh/n196rp5qigbvokc/AABiTLg1xcl-m42EBPyaKSC8a?dl=0)
-
