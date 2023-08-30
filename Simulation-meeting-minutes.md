@@ -12,13 +12,16 @@ GEMs stability:
 FLUKA
    - Slides from Ethan (see [here](https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/FLUKA_Update.pdf))
       - Questions: can we see the plot? Can we see visually that gammas are coming from chamber?
-         - Overall plot is here: ![](https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/whole_room_6sigma.png)
+         - Overall plot is here: 
+
+![](https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/whole_room_6sigma.png)
+
       - Can we build a chevron brick wall around the chamber? Maybe but not much space
    - Comparison between FLUKA and TransOptr: looks strange!
 
-<img src="https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/fluka_3.7sigmasolution.png" width="50%" height="50%">
+<img src="https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/fluka_3.7sigmasolution.png" width="45%">
 
-<img src="https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/fluka_6sigmasolution_issues.png"  width="50%" height="50%">
+<img src="https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/fluka_6sigmasolution_issues.png"  width="45%">
 
       - Summation of fields may not be handled perfectly by TransOptr?
       - Aveen talked with Rick about it. He thinks it wouldn’t be too complicated to check integration in TransOptr to validate FLUKA input …. A few other ideas before being sure, but it does look in current focusing like we have majority of e- hitting the edge right at the target chamber rather than downstream from PMQ 1 
