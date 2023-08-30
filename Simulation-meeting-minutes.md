@@ -23,6 +23,7 @@ FLUKA
 
 <img src="https://github.com/DarkLight-EXP/wiki/blob/main/presentations/Simulation%20meetings/fluka_6sigmasolution_issues.png"  width="45%">
 
+
       - Summation of fields may not be handled perfectly by TransOptr?
       - Aveen talked with Rick about it. He thinks it wouldn’t be too complicated to check integration in TransOptr to validate FLUKA input …. A few other ideas before being sure, but it does look in current focusing like we have majority of e- hitting the edge right at the target chamber rather than downstream from PMQ 1 
       - Side note that this poses potential issues for our detectors as the shielding around them really can’t be that thick
