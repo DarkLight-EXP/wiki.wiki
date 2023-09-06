@@ -1,3 +1,78 @@
+## September 6, 2023
+
+New schedule
+   - Make sure Story has filled it in before making a decision
+   - Mike is filling it in now
+   - Looks as though 1 pm Eastern on Monday works for everyone
+
+Ethan
+   - FLUKA finalisation. Now using biasing.
+   - When this is done we will do 
+
+Cameron tasks:
+   - Available time for DarkLight. 5 or 6 hours a week? 
+   - Test scattering rates in full sim with PEEK?
+   - Add triggers to GEANT? Cameron says yes
+
+Laura tasks:
+   - Learn GEANT via writing something for Ethan and Aveen’s paper
+   - Later, come back and clean up this package so it makes sense.
+
+Ben tasks:
+   - Learn software for trigger DAQ
+   - Simulation studies?
+
+Sid and Sarah
+   - Debug limit setting code and clean it up
+
+Ryan
+   - Spoke with Michael about tasks. Will be primarily working with the GEMs
+   - Manju? 
+
+GEMs simulation:
+   - Doug: two levels of simulation. One: pass particle through GEM, then smear with what we believe to be the resolution. Good starting point, but not realistic.
+   - Two, simulating the actual GEM operation. Ionisation, propagation of ions, etc. 
+   - What is done now? Jan: don’t simulate gas transport, rather approximate gas transport. But then simulate hits on strips. 
+   - Mike: we should do that as much as possible.
+   - Can we follow the same software? Should do.
+   - Doug: when particle passes through at an angle, the shower is elongated. We should handle this in the reconstruction. Different level of effect for us versus MUSE so we will have to build in treatment. Jan thinks this will be not too hard to simulate.
+
+Trigger simulation:
+   - MUSE has scintillators similar to triggers. Ethan will send code to Cameron and I
+
+FLUKA
+   - Lowered transport cutoffs for e- and e+, gammas. Lowered to 10 keV and 5 keV respectively
+   - Ricardo said better to simulate dose passing through ceiling than to use the attenuation rates
+   - Added biasing for ceiling and wall.
+   - Long story short is that the ceiling looks thick enough, but maybe for a safety margin we could still add some concrete. Probably doesn’t need to be as much as we had previously discussed. Detailed simulation indicates the majority of the dose doesn’t translate through the concrete. To err on the side of safety just put more on top.
+   - Luca and Ricardo both think this is the same order of magnitude as they would expect from previous studies. Looks cross checked. 
+   - Should run significantly more events - won’t change the story but will say we should put some concrete on top
+   - These are medium strength quads with water cooling so they should survive
+   - Trying to debug why shifting field made focusing look different
+   - TODO: Aveen and Ethan debug this
+   - Do a half cylinder approximation of scattering chamber so we have a reasonably good estimate of how thick the shielding box is
+
+Strategy discussion for SAR:
+   - What needs to be in the model? Primary beamline components; spectrometer yokes?
+      - Ethan: thinks yokes create radiation that are dangerous for detector, but not for people.
+   - Add plots with the extra 20 or 30 cm of concrete to show nothing comes through
+   - Do high stats for this one (but no point until agreement in focusing is debugged)
+   - Let’s get a draft to Brad and see what he thinks
+   - What needs to be in here:
+      - Decent model of spectrometer magnets
+      - Some extra concrete on roof
+      - Understood optics model
+      - Need plot versions with target in and target out.
+   - Get it into a draft and get it to Brad. Let’s aim for the end of the month.
+
+Note after the meeting from Stephi: consider (?) doing this for 40 MeV not 30. She and Thomas are discussing. Gives us flexibility to do what we want in practice. Optics would not change, though: we design for 30 MeV. So then revised order and version of what we would want to do is:
+   - Decent (not perfect) model of spectrometer magnets
+   - Understand optics model and get agreement
+   - Add extra concrete on roof - let’s do 1 m if we think we can get away with the engineering. No need to skimp. This would mean that:
+   - Test radiation at 30, 40 (35?) MeV beam energy. Do humans survive in all cases?
+   - Make target in and target out plots at selected beam energy.
+   - Request license capping out at that energy!
+
 ## August 30, 2023
 
 GEMs stability:
