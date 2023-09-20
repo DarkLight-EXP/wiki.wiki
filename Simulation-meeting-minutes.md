@@ -1,3 +1,38 @@
+## September 18, 2023
+
+Jared: will eventually join DarkLight, not sure in which capacity. For now, taking a gap year and doing research. Will be doing EM Cal for TPEX/EIC. Doing some analysis on test beam data.
+
+FLUKA
+   - Met last week for several hours. Still really unclear why there is disagreement between TransOptr and FLUKA. Seems like some of the magnetic fields are not quite set right. 
+   - Stephanie working with Rick on this
+   - How do we know when it’s actually right? Question for Aveen. But we are agreed that it looked really good with three and now it doesn’t.
+   - Aveen did comment on “we now have the fields overlapping” - possibly TransOptr not simulating that right.
+   - Laura will provide third point of input with Geant4
+   - Ethan: we know things were working with 3-quad setup. Is it worth just running simulations with that for the license?
+      - Stephanie: license should lay down what we install and we go from there. But the ultimate call is from RPG and the tiger team. 
+      - Already talking with RPG tomorrow about how we might want to actually phrase the license. But can double check with them. 
+   - Can you debug by adjusting individual magnet strengths down to zero? Maybe
+   - TODO: confirm with company that they could build new quads at the same sizes.
+
+Simulation: Cameron
+   - Working? Yes. Great!
+   - TODO: send STL files to Cameron
+
+Cooker
+   - Things looking OK so far
+
+Story status
+   - Coursework is a priority, as are exams.
+   - But if he feels he has time, he could work on the cross sections for Moller and Bethe-Heitler, with some assistance from Ethan
+     - Ethan has old code from Charles. Was going to work on Moller
+     - So maybe work on Bethe-Heitler, which is in existing code (radgen). Just bremsstrahlung so it’s basically our dominant background.
+     - Angles fixed, but can vary magnetic fields to see what peak you get? 
+     - Classic Bethe-Heitler is ISR photon from the e-. Normally only makes sense if you measure the proton as well so you know the recoil system. So what can you do if you can’t do that? 
+     - Bethe-Heitler should have an analytic equation for the cross section (Jan: it’s implemented in code). Go find it and see from looking at it whether there’s a good way to measure it. Plot distribution of e- and photon as function of momentum, see what we’re losing in recoil system.
+   - Agreed? 
+   - Jan: does X17 come out of the target before decaying? Would improve our resolution a bit while having an acceptance effect.
+   - TODO someone: calculate lifetime and travel distance for X17. What fraction of the time does it come out of target?
+
 ## September 6, 2023
 
 New schedule
