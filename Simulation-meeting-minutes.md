@@ -1,3 +1,22 @@
+September 25, 2023
+
+Cameron/GEMs:
+   - Things mostly worked out in the end. Slight issue where the origin point was not in the same spot. Needed to measure the diagrams to move the point. 
+   - 500 mm back from target but now in the bottom left corner. 
+   - Validation run to check that it was still in the middle: x is all good. Y is offset. TODO validation checks:
+      - What is y coordinate system defined as for GEMS?  Can we define it to have 0 at the centre? Michael also suggests swapping y for x
+      - +/- 1.5 degrees not 2 degrees
+      - Where did the 12% we are missing go? How many hit the foil? 
+
+Preliminary background results: PEEK reduced background by around a factor 10.
+   - Have to run more to see positrons. 1 in 100k, 211 on electron side. 
+   - Why are there still 211? Next step is look at some events. It could be an alignment issue with the model. Might be identifiable by eye. 
+
+   - Hampton and TRIUMF will be helping each other with code management and decoding/digitisation
+   - Discussing dead card: Michael says we need JVME code from JLab. There’s a bootable image somewhere, get it from Michael. Have other controllers with existing compact flashes that are running, so could clone those
+      - Can also ship it back to Michael if we have to. But prefer to have him send a new one. 
+      - Can we go bigger? Not sure. Linux distribution is old. Has not been further maintained and developed. Better not to migrate away from the architecture much. KO has a whole box of them. But need whole JVME unix version. 
+
 ## September 18, 2023
 
 Jared: will eventually join DarkLight, not sure in which capacity. For now, taking a gap year and doing research. Will be doing EM Cal for TPEX/EIC. Doing some analysis on test beam data.
