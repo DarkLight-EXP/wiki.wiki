@@ -1,4 +1,66 @@
-September 25, 2023
+## October 16, 2023
+
+Cameron/scattering studies
+   - New STL files from Chris - look good? Yeah seem fine, no PEEK variations though
+   - Validation issues from last week:
+   - Should offset between bottom and top GEMs be such that dy = 0?
+      - We should ask Michael how offset was chosen.
+   - Coordinate system? Decision: swap x and y.
+   - TODO Kate: get these slides from Cameron
+   - E field scaling: thought it should be 36.14, Cameron found closer to 34.3. So instead of changing scaling to make them the same, change position to make them the same. Or both. 
+   - Doug: you cannot shift the GEMs up or down along their long axis, bc of physical constraints.
+   - Jan’s plan:
+      - Put the GEM as best we can according to the CAD model
+      - At what scaling gives the same coordinate for e-/e+? Not zero but the same. Scale to 10 different momenta and send in 10 different momenta and check that they end up in the same spot.
+   - Is Doug’s number energy, kinetic energy, or momentum?
+      - Scaling is defined to allow +/- 20% of the nominal momentum through the vacuum chamber.
+      - Showing his trajectories plot. Chris defined vacuum chamber based on trajectories
+      - Cameron has a diagram of where the midpoint should be: 0.852 m away from the target
+      - Doug used momentum to give us his number. So that is for momentum. 
+   - Jan suggests: define all particles by momentum and mass. Agreed.
+   - On counting secondary hits: 
+      - TODO: Cameron will look at dx dy between all of the hits, event by event, to see how many are close together enough that they would be merged. Use 0.4 mm?
+   - On scattering studies: 
+      - Want to be matching beam energy which is 30 MeV kinetic.
+      - For validation when we’re checking the nominal momenta we use momentum, and for scattering studies we use energy. 
+
+Decision on SAR plots
+   - Pinged Oliver and Jon
+   - Decided to wait til Wednesday
+
+GEANT result of discussion with Aveen
+   - Got some debugging code, Laura is making progress
+
+
+## October 2, 2023
+
+Discuss scattering results with PEEK
+   - Question from Jan: energy and timing distribution of particles on e+ side.
+      - Answer: energy known; what is the timing question? Then it can be added
+   - Question from Doug H: was the rotation fixed? A: yes
+      - He put things back where they should be. Could be off by a few mm here. Cameron has the distance right.
+   - Question from me: how does Doug want us to proceed?
+      - We can get STL file from Chris
+   - Next steps on the PEEK tests:
+      - Chris is not overly busy right now
+      - Could ask him for some help.
+      - Doug will talk to him. Yay
+   - Next step for Cameron: 
+      - Investigate pathology of e+ side trajectories 
+
+FLUKA/beam shape stuff:
+   - Ethan: issue seems to be transoptr handles overlapping magnetic fields
+   - Aveen fixed strengths of quads, then separated them, as a test: showed that agreement improves a lot as magnets are farther apart. Looks like FLUKA is the more correct of the two, so we can proceed with using it for license tests.
+   - Ethan will follow up with Aveen and see how things are going. Can try to add some transoptr to that.
+   - Laura: will follow up with Aveen this week to talk about things and see how things could converge better
+      - Beam shape from Aveen, but will confirm later in the week
+      - Bishoy suggested tracking via step sizes instead
+   - Ethan describing flowchart:
+      - Magnetic field isn’t coming from transoptr. Transoptr optimises strengths and locations of magnets. But some other code actually does the fields. Fields aren’t coming out of transoptr but out of the other code. 
+      - G4 should therefore match fluka not transoptr
+
+
+## September 25, 2023
 
 Cameron/GEMs:
    - Things mostly worked out in the end. Slight issue where the origin point was not in the same spot. Needed to measure the diagrams to move the point. 
