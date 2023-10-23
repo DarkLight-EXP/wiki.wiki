@@ -1,43 +1,41 @@
 ## October 23, 2023
 
    - Laura and Aveen
-       • Output beam parameterization from Geant4
-       • Geant4 and FLUKA look consistent
-       • Transoptr does a hard edge for field extent, Aveen has a fix but it is not implemented in the rest of the beam profiles in Geant4 or FLUKA
-       • Aveen is on work trip right now
-       • Slight differences between Geant4 and FLUKA, but not sure if this is due to different transoptr parameterizations
-   • Kate
-       • Safety report
-           • TRIUMF is thinking about it but no official comment just yet
-           • Higher energy with target out
-           • Lower energy with target in
-               • Two separate documents
-               • This is an addendum to previous SAR, rather than new report
-               • Minimizes writing
-           • TRIUMF group will do all the writing
-   • Jan
-       • Maximum and minimum currents?
-           • Low energy collimator exists and is installed
-               • Not useable because it conflicts with diagnostics
-               • Not designed for e-linac
-               • Chunk of metal with holes drilled in it
-               • Need some approval to put it in the beam line
-               • Maybe Doug Preddy?
-       • Unclear what energies are achievable
-       • How many target slots will we have?
-           • Currently 3 slots
-               • 1 micron Ta
-               • 0.5 micron Ta
-               • Beryllium Oxide screen
-           • Maybe we redesign with 4 slots?
-           • Depends on how controllable beam current is
-   • Cameron
-       • Switched X and Y coordinates to be in dispersive frame, but -X is near higher momentum, should be switched
-       • Showing low energy hits in GEMs
-       • Some questions regarding size of GEMs and chamber exit window, need an updated stl from Chris
-      • Shows track that is nominally at central momentum and angle
-           • Looks quite off center line
-      -
+      - Output beam parameterization from Geant4
+      - Geant4 and FLUKA look consistent
+      - Transoptr does a hard edge for field extent, Aveen has a fix but it is not implemented in the rest of the beam profiles in Geant4 or FLUKA
+      - Aveen is on work trip right now
+      - Slight differences between Geant4 and FLUKA, but not sure if this is due to different transoptr parameterizations
+   - Kate
+      - Safety report
+         - TRIUMF is thinking about it but no official comment just yet
+         - Higher energy with target out
+         - Lower energy with target in
+         - Two separate documents
+         - This is an addendum to previous SAR, rather than new report
+         - Minimizes writing
+         - TRIUMF group will do all the writing
+   - Jan
+      - Maximum and minimum currents?
+      - Low energy collimator exists and is installed
+         - Not useable because it conflicts with diagnostics
+         - Not designed for e-linac
+         - Chunk of metal with holes drilled in it
+         - Need some approval to put it in the beam line
+         - Maybe Doug Preddy?
+      - Unclear what energies are achievable
+      - How many target slots will we have?
+         - Currently 3 slots: 1 micron Ta, 0.5 micron Ta, Beryllium Oxide screen
+         - Maybe we redesign with 4 slots?
+         - Depends on how controllable beam current is
+   - Cameron
+      - Switched X and Y coordinates to be in dispersive frame, but -X is near higher momentum, should be switched
+      - Showing low energy hits in GEMs
+      - Some questions regarding size of GEMs and chamber exit window, need an updated stl from Chris
+      - Shows track that is nominally at central momentum and angle
+      - Looks quite off center line 
+      - Doug will track down updated drawings from Chris
+      - Check after the meeting showed aluminum window definitely responsible for most of scattering
 
 ## October 16, 2023
 
