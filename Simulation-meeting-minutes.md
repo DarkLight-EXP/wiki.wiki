@@ -1,3 +1,44 @@
+## October 30, 2023
+
+Update on vacuum chamber/Update on scattering studies - designs from Chris?
+   - 20 microns or 10 microns exit window (aluminum)
+   - Ask Cameron to rerun studies with new design, keeping peek as standard for now
+   - Look at stuff outside of real +/- 20% and see what happens.
+
+Update on optics
+   - Aveen update: looks actually good
+   - FLUKA matches better than ever and looks better than ever
+   - TODO Kate: follow up with magnet company
+      - Can we do a 1 T magnet with the larger radius restriction
+         - If no, how much longer do we need it to be?
+      - How strong is the strongest we can make a magnet the same size as the one we have now?
+      - Are these strengths OK
+   - TODO Kate check with Cameron re meeting timing
+
+GEMs digitisation code
+   - Update Olympus repo from current repo
+   - Can look through that. Gemini plugin.
+      - Bishoy can help Laura to work on this, and show us how Cooker works
+      - Bishoy has actually run cooker on Cedar too
+   - Jan will make a new MUSE repo on DarkLight and push current Muse code there. We can steal code from that. - DONE
+
+Discussion re collaboration meeting:
+   - Cameron’s update:
+      - Elastic scattering rates with new design
+      - Scattering due to material layers (windows, gems)
+   - Throw in results from Julia R?
+   - Look at rates from neighbouring momenta scattering off chamber bits near GEMs (+/- 50%) [Story?]
+   - Doug would like a plot with a bump with a bump on it. [Story?]
+
+Anything non obvious we should be talking about?
+   - Doug: Ethan giving Mexico City talk, who wants to go to Lake Louise?
+      - Sounds like probably Jan or Laura 
+
+People to assign stuff to:
+   - Not Jared, he’s doing TPEX
+   - Story has some experience - let’s see if he can do this?
+
+
 ## October 23, 2023
 
    - Laura and Aveen
