@@ -1,3 +1,28 @@
+## November 6, 2023
+
+   - Chamber will be somewhat modified from last version but not done yet
+   - Doug will email us the x and y location of centre of the nominal gem tracks
+   - ANSWER: 833 mm in x (distance horizontally from target) and 442 mm in y (vertical distance from target) is where nominal momentum tracks should hit
+   - For the collaboration meeting:
+      - What do you want to see for scattering results?
+      - If Chris sends everyone the stl’s tomorrow, can we get results with those?
+      - Cameron says yes, 10 hours to run high stats so we just need the results from the stl
+   - New magnetic field file?
+      - Caveat: met with Jim, Ernie, and Chris and Ernie said current turn number is 11500. Told Xiaxing and she generated the field files and now Ernie might have changed his mind. Won’t change the field much - it’s the iron that defines the magnetic field. All this means is that the scaling to get the nominal things in the nominal place changes. [Moving back to the smaller flange]
+      - Scaling for the new field: 1.1/33 versus 30? No real reason
+   - To be aware of: size of events on the GEMs is quite small. 
+      - Next steps for after collaboration meeting: Plot out rectangle on the GEMs where we can expect hits from particles in acceptance, and cut anything outside of that.
+   - Cameron: field binary file was hosted by someone on dropbox, do that again?
+      - TODO Jan: put binary file on his server so we can get it from there
+   - Ethan & Aveen:
+      - Aveen has a small update. 
+      - Got measured field gradient in PMQ, and it’s different from how they were modelling it.
+      - Flatter top, steeper rise and fall.
+   - TODO Kate: reach out to Sabr.
+   - Bishoy: GEMs. Going to strip the MUSE code and put everything GEM related (GEMINI) into DarkLight. But we also need some of the other GEM stuff? 
+   - Skip next week’s meeting.
+
+
 ## October 30, 2023
 
 Update on vacuum chamber/Update on scattering studies - designs from Chris?
