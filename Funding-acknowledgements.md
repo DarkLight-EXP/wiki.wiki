@@ -1,4 +1,4 @@
-List of grants by institute and PI that should be acknowledged in publications and/or talks. Please add any that are missing, and keep updated.
+List of grants by institute and PI that should be acknowledged in publications and relevant talks. Please add any that are missing, and keep updated.
 
 Hampton (Michael Kohl): 
    * NSF Major Research Instrumentation PHY-1436680 (2014) funded GEM construction; was awarded for original DarkLight concept
