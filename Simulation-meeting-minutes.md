@@ -1,3 +1,38 @@
+## November 27, 2023
+
+Discuss overlap between Laura’s modifications to actions file and possible Cameron trigger work
+   - Open pull request
+
+   - If we run what is in master right now, we get:
+      - Old vacuum chambers, including old aluminum window
+      - New PEEK
+      - Controllable angles.
+   - Additional stuff we have from Chris is:
+      - Single piece from Chris with spectrometers, target chamber, everything stuck together
+      - When using that, takes twice as long to run
+      - Exit window is different in this one.
+      - To run with this, we’ll need to upload the new one and modify detector construction. Cameron has this in his arm
+   - For running and saving random seeds:
+      - /run/setSaveSeeds true —> saves seeds to files
+      - /gun/setSeeds filename
+
+Establish a working mode for this
+   - Talking about regular merging into branches
+
+Ongoing work
+   - Cameron is working on resolution for momentum and angles
+   - He’s working in the text outputs -> do not delete!
+
+TODO list
+   - Investigate step size in GEMs 
+      - Should turn it down to order 400 microns
+   - Still need to implement scintillators
+   - Laura will split up the actions file
+      - Cameron to check if there are things he should push to it first. Then we’ll do it
+
+Discuss documentation system
+   - Let’s try the wiki instead
+
 ## November 6, 2023
 
    - Chamber will be somewhat modified from last version but not done yet
