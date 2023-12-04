@@ -1,3 +1,31 @@
+## December 4, 2023
+
+Bureaucracy
+   - Set up Laura and Ethan as extra co-hosts and run test on the meeting room
+   - Git for keeping materials
+   - Laura to take over from January
+
+Beam optics
+   - Beam optics note expected this week
+   - Aveen to test 10, 20, 32 in addition to 30. This is for Moller scattering.
+      - Ethan testing 31, 32 in comparison
+      - Get Aveen to try 31 and 32 if we really identical comparisons
+   - TODO Kate: get multiple scattering distribution of particles to Aveen for lower energies
+
+Geant4 development
+   - Practicality: good? Seems to be. 
+   - Idea is that simulation is a plugin called by cooker
+   - Eventually moving simulation package into Cooker. This means that it will be able to see header files for custom classes that way. So probably not worth hacking away at it now.
+   - Get large amount of storage on CEDAR? Maybe.
+
+Cameron working on resolution studies
+   - Transfer function fitting program: goes from focal plane back and forth to target coordinates 
+   - Two separate files for the two directions
+      - One takes field as input to calculate transfer matrix
+      - The other takes the transfer matrix and works backwards to target coordinates
+   - TODO: need to check the input assumptions, transfer matrix, etc
+
+
 ## November 27, 2023
 
 Discuss overlap between Laura’s modifications to actions file and possible Cameron trigger work
