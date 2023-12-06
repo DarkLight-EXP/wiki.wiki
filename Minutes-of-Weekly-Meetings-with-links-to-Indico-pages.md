@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-** December 6, 2023 **
+## December 6, 2023
 
 Chamber plans:
    - Design work now being done by Joe Dodge (?)
@@ -59,7 +59,7 @@ Meetings
    - Keep using Doug’s zoom room, and he will make and propagate more meetings into the future
    - Time fine through end of January. MIT people & Jan won’t know time slots for teaching til later. 
 
-** November 29, 2023 **
+## November 29, 2023
 
 Magnets & chambers
    - Sent drawing package for dipole chambers to Jim over the weekend. They chatted on Monday with the Bates designer who will be going over them
