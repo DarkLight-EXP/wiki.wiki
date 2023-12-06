@@ -2,6 +2,87 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+** December 6, 2023 **
+
+Chamber plans:
+   - Design work now being done by Joe Dodge (?)
+   - At BNL this week
+   - Chris will forward his email address and I can send a ping to him. He’ll be able to share this.
+
+Support for GEMs: ideas on how to mount them, but nothing concrete. Joe will do the design. 
+   - Mike suggests the scintillators should mount to the GEMs as a single detector package, and mount the whole thing to the magnet. 
+   - Chris agrees. So this should be the plan.
+   - Joe already has the black plastic supports and GEMs. And we can discuss. 
+
+Gas tank location
+   - Manifold and flow meters downstairs.
+   - Bottle upstairs; single tube down.
+
+Storage
+   - Request from Ernie: we wanted magnet power supply up on the roof, which means a 50m cable down to the magnet. 
+   - At the magnet, 20 V and 120A or something. But if we drop 4 V going 50 m, then you need a 24 V power supply up to a 30 V supply.
+   - Me: can we just spend a bit more and figure this out?
+   - This will come up again and again. Request will be that we put things on the roof. 
+
+Controls
+   - We will have ion pump and NEG pump under the chamber. Do we control that, or does the e-linac?
+   - Valve should be interlocked with gauges. So unless gauges on both sides 
+   - Will be integrated in EPICS.
+      - Doug: but when we’re starting up, we’ll want to see if it pumps down without opening the gate valve to the linac. 
+      - Ultimately very happy to have it part of the TRIUMF system. But roughing pump initially will just be on a button, etc.
+   - Get the dialogue going with the right people to see how we should coordinate this.
+   - Question: do we have a portable pumping cart? TODO follow up and check that we can roll in a roughing pump.
+   - TODO set up a discussion with vacuum people at TRIUMF to figure out all these issues.
+      - What if we have to change targets? Under what circumstances do we open vacuum and change something, if we have to, and how do we do it? Establish a plan/procedure.
+
+Access
+   - At the beginning, there will need to be a lot of in and out during commissioning.
+   - Later is when we could avoid it.
+
+Optics
+   - Worst case scenario is 10 MeV at 300 μA. But let’s go the other way - find max current per energy and Ethan can use that.
+   - Kate to check with Thomas on this way of defining what’s OK
+
+Report on GEM progress
+   - Ryan: working on setting on trigger. Borrowed a generator from JLab, working on getting it going. 
+   - Trying to get some output visible on the scope. But Ryan is heading off to PSI now. 
+   - Laura: physical setup is ready to go, now getting files off the computer.
+      - Got the code for the MOB safe - it’s in the electronics room hidden under a table. 
+   - Is Ryan trying to use a scintillator for triggering? Yes - trying to set up a trigger latch and a busy latch with this gate generator. Not sure if the register is working. 
+   - Have to have (good to have?) the busy signal since the rate from the source could be pretty high.
+
+Triggers
+   - Mike, KO, and Nicholas met yesterday. Nicholas has printed some new pieces for the 8-scintillator array. When Ben is back, wants to take data along the length of the scintillator to get end-to-end timing resolution. Continuing testing, going well.
+   - Peter’s testing continuing on the distribution board, looks good
+
+Meetings
+   - Keep using Doug’s zoom room, and he will make and propagate more meetings into the future
+   - Time fine through end of January. MIT people & Jan won’t know time slots for teaching til later. 
+
+** November 29, 2023 **
+
+Magnets & chambers
+   - Sent drawing package for dipole chambers to Jim over the weekend. They chatted on Monday with the Bates designer who will be going over them
+   - TODO GEM supports: can ask Jim about it, he might be able to do it.
+   - Richard met with Jim and Ernie on placing orders, things are going well
+   - Ernie has whole package for magnets, imminently about to send to the company in New Zealand
+
+GEMs:
+   - Hampton has been helping Laura set up the external trigger via the pulser
+   - Laura has a discriminator ready to go and that will hopefully help
+
+Triggers:
+   - Work in progress, lots on ongoing measurements
+
+Simulation:
+   - Ongoing: getting resolution code running with multiple users
+   - TODO: redo resolution
+
+E-linac:
+   - Still trying to figure out what’s going on with the pump. Relying on the vendor.
+
+[Gap without minutes taking system.]
+
 **January 10, 2023** - General Meeting: [https://indico.mit.edu/event/672/](https://indico.mit.edu/event/672/)
 1. Chris updates about the additional hardware on the target chamber (see sample [image](https://indico.mit.edu/event/672/attachments/697/1172/darklight%20model%20update.png)
 ) uploaded to indico).  Doug Preddy asks how hard it is to access the neg pump for service.  Chris clarifies that there's no moving parts or likely reason to access it for service, save to bake it out.  Can be removed without affecting the alignment.  Thermal cycling won't affect alignment either.
