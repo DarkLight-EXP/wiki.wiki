@@ -10,9 +10,13 @@ Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by t
 
 ## Meetings
 Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simulation meetings are Mondays at 10 am Pacific/1 pm Eastern.
+
 [Indico pages](https://indico.mit.edu/category/3/)
+
 [[Weekly meeting minutes|Minutes-of-Weekly-Meetings-with-links-to-Indico-pages]]
+
 [[Simulation meeting minutes|Simulation-meeting-minutes]]
+
 [Simulation meeting slides](https://github.com/DarkLight-EXP/wiki/tree/main/presentations/Simulation%20meetings)
 
 ## Software and simulation
