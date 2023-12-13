@@ -2,6 +2,69 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## December 13, 2023
+
+Integration & safety
+   - Radiation safety
+      - Long discussion with Thomas yesterday on set of conflicting/contradictory instructions we’ve been given 
+         - Largely stemming from the major changes at CNSC: consequence is no one at TRIUMF knows what the right answer is
+      - We think current goal is to treat DarkLight as part of E-linac commissioning plan
+         - Commissioning plan
+         - Safety assessment and review of the experiment
+      - We should keep everyone higher up in the loop about this plan, remind them of it regularly, and let them object if they learn more that contradicts this
+      - I will meet with TRIUMF scientist working on licensing conditions handbook this afternoon; he may tell us more.
+      - No disagreements in the room
+   - Beam parameters request: coming up, will circulate an edit link
+      - Screen share Stephi’s doc
+      - https://www.overleaf.com/7991641436kygntxgvtnyj#740f59 
+   - Next up: have to move forward with TRIUMF’s next reviews. Gate 2/3: could we get this done by early February?
+      - Outstanding items: finalised drawings, beam optics, radiation safety information.  Drawings for surrounding stuff (hut, cable trays, etc) - should be easy
+      - This review will look in detail at the design and results of our earlier reviews and ensure everything is OK.
+      - Thomas and Stephi need to test fast valve. Ask Dimo to test it
+   - At commissioning and running, if other groups need consumables, should we get them a sub account? Or how do they want to handle it?
+      - At Olympus, set up an account at DESY. 
+      - Maybe easiest to let us do things and let them reimburse us
+
+Optics:
+   - Lots of debugging work. Suspect last remaining item is RMS definition (off by some geometric factor). Discussed with Thomas 
+   - Initial running will be limited to 20-30 MeV without new optics. 
+
+Design/drawings for chambers and magnets
+   - Status of order? Bid package sent out?
+      - Richard met with Ernie, Joe, Jim yesterday. Ernie has requested a new quote from Buckley. They have fine tuned magnet and coil so he wants a new quote. Sounds like we’ll get it by Christmas.
+      - Scattering chamber is out for bid. No news from Jim on time frame. 
+      - Vacuum chamber is good to go, caveat the exit window pressure test. Will meet with Joe and Jim tomorrow to go through a few details
+         - Geometry has tracks centered in the GEMs, from what Cameron shows. But GEMs are shifted down towards magnet yoke so we expect trajectories in the lower part of the GEMs.
+         - Need to check with new geometry.
+         - Doug will design this and Cameron can modify his geometry. 
+         - Trigger scintillators need to be adjusted so they overlap with the particle trajectories. We don’t have design for the supports, but that’s something to go over tomorrow.
+   - Jim also raised that there has been no design for the shielding.
+      - Spoken with Ethan: neutrons are pretty low. 
+      - Idea is wall of poly vertically, lead box around detectors.
+      - Add a bit of lead with the poly? TBC. Let’s check without first.
+      - Size of GEMs, horizontally: worrying. Take this into account.
+   - Joe: thanks for Dropbox link! How final are these? May I pass them along to people at TRIUMF?
+      - Likely will be asked for installation drawings (whatever those are called) as part of Gate 2/3. 
+         - Suspect we will also be asked for results of failure tests for vacuum. Are those something that have to wait til we have the vacuum chambers actually in hand?
+         - Easiest to just use the actual vacuum chamber
+   - Best way to share with everyone? https://www.dropbox.com/scl/fo/iuufqqevskmgk00kz6sc2/h?rlkey=f3d4e6yqhurjypkgpvc2jb3s2&dl=0 Can people test this?
+   - Need to define interface between MIT’s responsibility and TRIUMF’s responsibility
+
+GEMs:
+   - Manju started getting Ar/CO2 and source set up. Will be able to get more progress this week. Working on latching to get started with cosmic rays too
+   - Laura: got a source; moved the GEMs back to Ar/CO2
+      - Where gas bottles live at TRIUMF: Mike can show us
+
+Triggers:
+   - Low voltage distribution board is working
+   - Other tests later this week.
+
+Argument about where stuff goes
+   - Big argument about where stuff goes
+   - Compromise is good, but so is rationality
+   - Let’s get a cost estimate and see
+
+
 ## December 6, 2023
 
 Chamber plans:
