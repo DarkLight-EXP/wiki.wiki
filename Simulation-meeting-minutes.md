@@ -1,3 +1,39 @@
+## December 18, 2023
+
+For weekly meeting, do we want one this week?
+No - MIT can just proceed.
+Skip meeting on Wednesday and meet next on Jan 10th
+
+Update on scattering
+   - Aveen thinks this looks sensible
+   - Plan to see where we’re at next time we meet
+
+GEM digitisation
+   - Laura hitting issues: 
+      - seems like digitisation is working, outputting what looks good.
+      - Subsequent reconstruction with gemini is not outputting anything.
+      - VSCO (?) isn’t working well with darklight - expecting something it isn’t getting, tracking it down
+   - Should we be using code from ELFIN?
+   - Only thing different is number of channels. So there may be assumptions about squareness that we would have to loosen.
+   - Manju using cooker from ELF
+   - Ethan: be guided by ELF version of the code
+
+Any GEM progress at Hampton/JLAB?
+   - Have Ar/CO2 bottles set up in the lab and should be able to get the source today. 
+   - Trying to play with a delay generator 
+   - Thinks they can do something before the end of the week
+   - Discussion re looking at the four bad gems. Michael ok with doing it but not sure Manju should do it alone. Ryan is at PSI. So it’ll have to wait til first week of January.
+
+Question about nitrogen versus not:
+   - Doug says you can just flow nitrogen for a day or so, no need to really leave them on nitrogen all the time
+   - Manju has theirs on N2
+   - Michael told us to keep them on nitrogen
+   - So we don’t think we have to but we will do what he says
+
+## December 11, 2023
+
+Entirely devoted to talking about beamline optics and Geant vs Transoptr. Slides in git.
+
 ## December 4, 2023
 
 Bureaucracy
