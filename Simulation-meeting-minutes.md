@@ -1,3 +1,23 @@
+## January 10, 2024
+Will send an email around to see if there are conflicts with the current meeting time for the new semester.
+
+GEM digitization
+   - Laura: fixed one issue related to the gain not being set which caused the APV channel readouts to be enormous. Now fixed, but still no hits. Investigating.
+
+Scattering
+   - Thomas and Aveen working on implementing latest setup, checking the full list of energies
+   - New RMS scattering from Kate is still a bit too large, but closer
+
+FLUKA
+   - Ethan is working on implementing detector shielding to prevent radiation damage. Numbers to be checked with Doug.
+   - Hut with no roof + donut
+   - Borated polyethylene + lead
+   - Unsure what the "damage" reported by FLUKA from the 1 MeV equivalence scoring is, no units. Ethan will ask FLUKA expert and send around paper.
+
+Detector model
+   - Doug: Joe Dodge has taken over the design of the magnet chambers from Chris, has made some small changes. GEM position may change slightly.
+   - Joe will send around new files once design is stable
+
 ## December 18, 2023
 
 For weekly meeting, do we want one this week?
