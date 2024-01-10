@@ -2,6 +2,50 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 10, 2024
+
+Magnets & chambers: status?
+   - Haven’t heard from Ernie since the new year. Has been talking with Buckley. Requested a new quote and some details.
+   - Met with Jim and Joe yesterday and scattering chamber is in good shape. 15 weeks delivery from last week (end of April). 
+   - Vacuum chambers for the spectrometers: Jim and Joe have been making some modifications so it’ll be possible to manufacture, then will send it off to the same people. Found a way to make the same thing with half the price.
+      - They’ll show what they’ve done to Doug at 1 
+      - Doug will make any physics changes that are needed
+      - Michael is asking about rates into APVs
+      - TODO Cameron/us: add sensitive detectors in the simulation and see what the rate is in the scattering studies that ends up in the APV
+   - Chris will officially be done with DarkLight at the end of the month. Before then, need to verify that Joe can transfer files in whatever.
+   - Kate TODO: set up access to vault for Joe. 
+   - Convergence on the PEEK? Not yet
+   - Awaiting answer from Ernie on increased power supply cost if they go up high
+
+GEMS: news
+   - Michael showed some nice slides
+   - Reminder that they were seeing readout errors with cosmic for the triggering
+   - Now have a simplistic latching mechanism with gate generator. Needs 1 ms to 2 ms busy time.
+   - Really simplistic, fine for testing but not what we want for the experiment
+      - More sophisticated one uses V262 module and releases it with last line of frontend program. Need this, or something else that produces a logic pulse in response to a line of the software. TODO: ask Konstantin for that.
+   - MPD receives data from APV on previous trigger, then needs dead time, and does not produce a busy signal. So what you’re essentially doing is manually adding that.
+   - What is actual readout time for the GEMs?
+      - Michael says 200 microseconds is “aspirational”
+      - Around 200 for 4 APVs, and we have 13. Assume it’s somewhere near 700 or 800 microseconds. 
+      - Can pull out timestamps and evaluate differences.
+   - Takes up to 2 ms to clear out all the FIFOs. 
+   - Guess on upgraded system: will we see it by December of this year? Michael: maybe. Lead time on VSX+VTP is around six months. With that scheme we will fix a lot of these problems.
+      - 5 kHz is the hard limit for APVs.
+      - MPD processes the APV data that arrives: analog to digitised. Firmware then forms an event, binary blob, that has the sequence of all digitised words. So that’s then translated to the crate. So it’s the event creation on the MPD that is the limiting factor.
+   - Thinking about adding heat sinks to the distribution boards - they get super hot - or a fan
+      - Heat sinks are like fingernail size.
+      - Peter has some heat sinks, could get them from him
+      - Excess heat also depends on over voltage. At 5 it should get pretty hot. APVs are drawing a lot of current, and it can drop if we have the wrong wire gauge.
+   - Laura filled in on status of GEMs at TRIUMF
+   - Software sharing: Git!
+   - Logs: google docs. Laura will share hers. 
+      - One doc for TRIUMF, one for Hampton, and we’ll each have a link to the other’s
+   - Jan and Ethan need to think about event synchronisation across GEMs. Once we move to more crates we need to be careful about that.
+   - Could generate a trigger ID and distribute to all subsystems
+   - Ethan: should think carefully about a nice simple architecture to do this.
+   - Issue with delay between trigger and latch turning on? Mike knows how to do this better. Gave some advice on using output from the same discriminator
+
+
 ## December 13, 2023
 
 Integration & safety
