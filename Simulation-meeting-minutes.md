@@ -1,4 +1,33 @@
-## January 10, 2024
+## January 15, 2024
+Meeting time: conflicts for some, Laura will send around poll
+
+GEM digitization (Laura)
+   - See slides on github
+   - Now reconstructing hits
+   - GEMs have been updated to DL dimensions but APV configuration is still the MUSE config, working on updating
+   - MUSE APVs have only 250 channels for two, DL APVs have full 128 channels each
+
+Vacuum chambers (Doug)
+   - Finalized vacuum chamber design
+   - 10 cm of peek, window now aligned with trajectories
+   - Can possibly add lead shielding for APVs
+   - Window ledge is quite close to flange, but around 5mm clearance everywhere 
+   - Plenty of peek for elastics on both arms
+   - Step files can be sent around
+   - Ask Kate about how she wants files transferred for G4 sim + drawings
+   - Dropbox?
+
+FLUKA detector shielding (Ethan)
+   - See slides on github
+   - Borated polyethylene at TRIUMF?: they are funny shapes. Big sheets from wall? Doug has some at Bates that he may be able to ship to us?
+   - Lead brick instead of 1 cm thick sheet may help with photons
+   - Need to understand the dark current limit better, Mike: 200-300 nA is the dark current we expect out of the box
+   - Energy distribution of the gammas? And finer position? could maybe implement thicker shielding in some problem places
+   - SiPMs need to be added to FLUKA simulation, currently just looking at integrated dose in shielded box to give upper limit 
+   - This shielding eliminates hot spots on the ceiling, so concrete not needed
+   - Proton beamline on other side of the wall, need to figure out if this affects us, in particular the electronics hut
+
+## January 8, 2024
 Will send an email around to see if there are conflicts with the current meeting time for the new semester.
 
 GEM digitization
