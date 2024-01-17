@@ -2,6 +2,46 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 17
+
+Updates on simulation
+   - Regular meeting on Monday
+   - Made some progress on GEM digitisation
+   - Ethan made progress on the detector shielding sim in FLUKA
+   - Doodling for new meeting time, fill in if you want to attend
+   - Laura and I working on ironing out differences in sim
+
+Updates from TRIUMF
+   - Managed to fix problems with pump (yay!)
+   - Continuous beam delivery to Faraday cup for several days before Christmas
+   - Started yesterday morning for 1 kW continuous beam delivery 20 MeV to demonstrate 3 days continuous beam. A few issues have come up.
+
+MIT
+   - Quotes out on scattering chamber now in addition to spectrometers
+   - New design is easier to manufacture and should be totally fine
+   - Still need to get STEP files
+
+Hampton/GEMs
+   - Got latch triggering working with gate delay generator. Fixed time. Got it working with a source though
+   - Now measuring latency
+   - Next step is smart controlled latch release
+   - Then test the software for cluster reconstruction and start mapping
+
+Triggers
+   - Nicholas reports he’s redoing the silicone for the current systems. Hope to have one complete system ready to test tomorrow or Friday.
+   - Lots of Nicholas’s time in this at the moment. Hope to have two systems back collecting data late next week or early the following week
+
+Richard’s update
+   - Had a good discussion at the collaboration meeting on subject of increasing the beam energy
+   - Ask to Kate and Jan to hear from the lab about the options. A presentation or writeup about the possibilities and how we might realise them.
+       - Option A, option B, possible timeline, what the costs are.
+       - Accelerator div needs to tell us what they want to do and what they would need to do them, and then that’s a problem we can try to solve.
+       - If we build a unique facility for electron scattering in North America there will be options, but the design has to be driven by the lab.
+   - So if lab drives the design, we can see how we can help. 
+   - Need commitment from the lab that we can keep using this area for an electron scattering facility
+   - So they need to tell us what they want, rather than us telling them.
+
+
 ## January 10, 2024
 
 Magnets & chambers: status?
