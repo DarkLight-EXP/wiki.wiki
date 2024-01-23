@@ -1,3 +1,28 @@
+## January 23, 2024
+
+Cameron just back from vacation. Anything to report on?
+   - Needs a week to just get back on track
+
+Laura reporting on beam optics
+   - Looking at magnetic field simulation to test 
+   - Checks for Kate and Laura to do:
+      - Compile and run each others’ code
+      - Run Kate’s code with g4 11
+
+Ethan update
+   - Nothing to update us on
+   - Kate requested that Ethan give us a nice version of plots to show the CNSC rep
+
+Stephi discussion
+   - Ran successfully around 32 hours continuous before power bump killed the test.
+   - Probably due to the extreme weather
+   - Back to new attempt.
+   - Will not be in meeting tomorrow because she’ll be on call tonight 
+
+TODO Kate
+   - Email Ernie and Arthur, cc Stephi and Doug, to set up power supply discussion
+
+
 ## January 15, 2024
 Meeting time: conflicts for some, Laura will send around poll
 
