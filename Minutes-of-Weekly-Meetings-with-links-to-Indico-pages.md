@@ -2,6 +2,41 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 24
+
+General news
+   - Coordination meeting tomorrow, 2:15
+   - TODO Jan: make Indico agenda for tomorrow; make list of points to discuss if we get time
+   - MOU - Doug will give to Richard. We need to go back to the lab and ask them to modify the things that need modification. 
+   - Immigration rules: 120 day rule
+
+Accelerator news:
+   - Attempt #2 at the 3-day running
+   - 1 kW, around 28 MeV (= 30 microA?)
+
+Magnets etc news:
+   - Jim: making drawings for chamber; in contact with the machine shop. Scattering chamber is on schedule. Hope to get this chamber into their system in the next week or so.
+   - Ernie: figuring out the power supplies.
+      - Hasn’t talked to New Zealand yet but planning to talk with them Friday or Monday. Order will go out shortly after.
+   - Next plan is to start going through the rest of it, just focusing on the chamber to get it out.
+
+Trigger update:
+   - Ben news: been waiting on Nicolas to finish new setup that changes silicone curing. Gabby and Ben connected all the electronics back up and it seems to work. Now fixing a light leak. Hope to take data by end of week.
+   - Powerboard order for pre-amps has gone through. Probably 2-3 weeks delivery time
+
+Simulation:
+   - Works in progress. GEM digitisation ongoing; FLUKA shielding ongoing.
+   - Beam simulation side: need to discuss with Thomas and Aveen, but we are making progress on understanding what the differences are and why this is happening
+
+GEMs:
+   - Ryan: latching actually causing troubles, but now fixed. Redid a latency scan and started to see GEM signals. Working on code to see clusters.
+   - Also did a cosmic run and it looks like there are some strips in the APV that aren’t working. Swap in some APVs they know work to identify whether it’s an APV issue or an issue with the back plane.
+   - Michael: showed some plots of efficiency vs latency, etc. Dead strips visible as white streaks in a hitmap, very useful
+   - Need to work towards a more sophisticated efficiency definition
+   - Mike: operating voltage tested before? Michael: in a 70/30 gas, using 4100 to 4200 V. Then there’s a gas mixture dependence of the voltage. At 75/25, it should be around 5% lower, around 3800. Here maybe expect to operate at 4000, but approach carefully from below.
+   - Plan to move TRIUMF GEMs back to real gas next week. Mike: still ominous rumours of a bus strike.
+
+
 ## January 17
 
 Updates on simulation
