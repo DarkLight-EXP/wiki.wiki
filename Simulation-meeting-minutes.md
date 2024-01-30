@@ -1,3 +1,45 @@
+## January 30, 2024
+
+Getting updated STL files
+   - Joe wants to talk to Chris to see about how he was providing these
+   - Doug will talk to him after this meeting and he’s able to get back in touch
+
+G4Sim/Cameron update
+   - Waiting on STL
+   - Noticed that when we switched to STL for everything combined, it was a factor 2 slower
+      - Cameron was running on the lab computer using 16 threads, and found 100 million events was 8 hours
+   - Maybe just ask for separate pieces for the spectrometer arms and the chamber
+   - Try with Autodesk Fusion - this would let us make our own STL of whatever we want 
+      - https://www.dropbox.com/scl/fo/iuufqqevskmgk00kz6sc2/h?rlkey=7repp8r3kv7f4os79vaiuxzs5&dl=0 
+      - Who can do this?
+      - Cameron is struggling with fusion license. But you can get a free license. 
+      - Let’s see if Cameron can give it a try, and Jan will help him if he gets stuck
+   - Plan: Cameron, Story, and Laura will give this a try and we’ll see where we get with it
+
+GEM digitisation 
+   - Editing geometry
+   - No showstoppers, just more work
+
+Beamline simulation
+   - Talked with Aveen last week. Need to update magnetic fields.
+   - Meeting this afternoon
+
+Ethan
+   - FLUKA updates? 
+   - Appropriate geometry in place for shielding. Nothing to show because it’s just boring to look at, but hopes to have detailed comparison with dose rate at SiPMs next week, with variations in the shielding.
+   - Will have a table of results next week
+   - Figuring out nicer plotting to get us something for Michael T
+   - Flying to Switzerland tonight and will be back in a week and a half, but will be online
+
+Bishoy
+   - Will have a pipeline in place soon: generator to G4
+   - Thanks
+
+Doug
+   - G4 course? Doug will forward to the list
+   - At JLab.
+
+
 ## January 23, 2024
 
 Cameron just back from vacation. Anything to report on?
