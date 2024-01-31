@@ -2,6 +2,63 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 31, 2024
+
+Chairing today: Kate
+
+Other items
+   - Daniel, new potential undergrad from Stony Brook
+
+MIT chambers and magnets
+   - Doug spoke with Jim and Ernie yesterday. Finalising discussions with Florida company doing spectrometer chambers. The company had suggestions about making it easier, and Joe is updating the drawings to match.
+   - Ernie is talking with Buckley in NZ. Going OK. They are making drawings of the coils that just needs approval and we’ll go ahead with that.
+   - Ernie still waiting for info on input voltage in phase from Arthur. 
+      - TODO Kate: ping Arthur to put us in touch with electrical guys
+   - On STL files: Joe will get to it today, and then “something”. Told him we were exploring possibility of editing and translating using Autodesk. But he will push most recent versions to Dropbox, and will try to get us the STL files too. 
+      - Come back to discussion with TRIUMF vault manager in 2 weeks or so.
+
+GEMs
+   - Working on analysis of data. 
+   - Last time: latency scan and high voltage scan. Working on efficiency definition.
+   - On hardware side, still need to swap out the potentially failing APV card and see if that fixes it.
+   - At TRIUMF, moved GEMs back to ArCO2. Hope to poke them again in the next few days.
+   - TODO MIT: send instruments on spectrometers (gauges, hall probes, etc) to Jan so he can start looking into how to read them out.
+
+Triggers
+   - Konstantin and Ben set the voltages on the distribution board and took a run on the weekend.
+   - Errors on the i2c bus over the weekend, Konstantin is unsure what happened. Still needs to be diagnosed. 
+   - Two of the counters were rather noisy so their time resolution was worse. As usual, 300 ps without time walk on the best one. Other one will still need help.
+   - Have to decide how to handle bonding of silicone connecting light guide to SiPMs. One will give better connection but be harder to repair, while the other will be fast to repair but needs pressure.
+   - Bought heat sinks for the backs of the boards.
+
+E-linac update
+   - E-linac ran for almost 80 hours last week. Longest down time was 4.5 hours. 
+   - Got machine out of the ditch and now we can turn attention to the users. 
+   - Mike question: can we raise the current? Stephi: still some glitches we have to figure out, that relates to waiting on the power 
+   - Once we have the collimator, we won’t have to worry so much about these things and it will be easier to turn up the power.
+   - Richard reminds us that we actually have a lot of work we can do, and science we can do, at low power. We could probably already do something very useful with what they are doing now.
+   - Thomas: yes there’s quite a bit of flexibility in what we can do.
+   - Richard: great, cause we will actually want to start small.
+   - Jan: to confirm, you could now run on CW? Thomas: no, 90%. But that’s enough for now. With gun improvements we can try to run with lower peak current, but haven’t done it yet. 
+     - In the past, limited to peak currents above around 100. But we saw 300 last year, and based things on that.
+     - Issues we were seeing at that point was from RF, rather than gun. 
+     - Other case, what Richard wants, will let us get lower. Should be able to go below 100 microAmp peak. Duty factor is anywhere up to 90%. 
+   - Thomas: should try lower peak current, putting collimator in, etc
+   - Shutdown: when, how long? Construction starting around March 1 and will take at least 6 to 8 weeks.
+   - Mike: can get radiation monitors for radiation monitoring. 
+     - Can we get half an hour at 1 to 10 kW with the monitors in?
+   - Will open the hall next week, so we can go down at that point to do that.
+   - Thomas: also want to stick the PMQ downstairs. 
+   - Open hall day: they can probably do Tuesday. Then it will be a week before we can get in. 
+   - Confirmed plan re safety report to Ethan
+     - Need to buy new PMQs.
+
+Simulation/beam optics update
+   - Scattering is now the same
+   - Thomas: one thing important for FLUKA is knowing about the tails. The tails are what is creating the losses. So that’s a reminder that we need high stats. Ethan has done high stats runs in the past, and can do them again when we do this. It’s like 1 part in 10k that’s the problem.
+   - Need to get model from Aveen
+
+
 ## January 24
 
 General news
