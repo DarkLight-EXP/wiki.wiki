@@ -1,3 +1,29 @@
+## February 6, 2024
+
+Beam optics
+   - Aveen, Thomas, Laura met last week and ironed out a few issues between Transoptr and G4
+   - WIP, still trying to settle on some sort of definition for what gets thrown out of G4 to preserve some agreement between it and Transoptr
+   - Should at least agree up to the first magnet
+
+FLUKA
+   - Ethan's slides are in the git repo
+   - Some interesting results, including some increasing does with shielding thickness. Secondaries?
+   - Run for additional shielding thicknesses, more stats, more sensitive detectors for different particles
+   - For fluence, no issue with 1000h run, dose more concerning need to understand SIPMs better (manufacturer dependent)
+   - Shielding hut location should be finalized. Mike will send along.
+   - Also need hard number on the proton shine from the hole in the wall. Should be a paper on TRIUMF servers somewhere.
+
+Detector Simulation
+   - Cameron able to get stp file into Fusion, solidworks file posing issues
+   - Autodesk license causing some problems for Story, educational license?
+
+Mass Resolution (Cameron)
+   - Old code is working, but should make new G4 files
+   - Unsure of status of MainzGen to G4 pipeline, will have to ask around
+
+Cooker (Bishoy)
+   - Radgen root file not producing in cooker, but fine in standalone. Work continues.
+
 ## January 30, 2024
 
 Getting updated STL files
