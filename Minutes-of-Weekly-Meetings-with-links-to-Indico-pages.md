@@ -2,6 +2,66 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 7, 2024
+
+Chairing today: Jan
+
+Executive meeting report
+   - TRIUMF really wants to support DarkLight
+   - Need to follow up ourselves and keep the doors open
+   - Richard has talked with Jeff Kraft and exchanged emails with Oliver K. Our cavities are Tesla type cavities 
+   - Hold another meeting soon where we will talk about MOUs, collaboration agreements, etc
+
+Laura sim update
+   - Beam optics: still working on it. Had a pretty productive session last week. At this point we are mostly hammering out a definition for what agreement is.
+   - MIT doesn’t have STL files yet? Can Joe make those?
+      - Story is trying to use student version of Solidworks to do this.
+   - Ethan gave a really interesting update on the shielding for FLUKA. Slides can be found on the Github.
+
+Accelerator update
+   - Something broken in the HV cage. Known since the new year that there is oil coming out of a tank with an HV resistor. Not too sure why
+   - Accessed the e-hall on Monday. When they touched the oil tank, it was very warm. So that’s worrying
+   - Resolving a bunch of different mysteries but need to fix all of this. Might be able to limp along for another couple weeks, or might have to shut down early. It’s a simple fix but it needs to happen.
+   - Can’t move the shutdown.
+   - If we can limp along for another week, might be able to do background tests for Mike
+   - Thomas has characterised the performance of the low energy collimator but hasn’t had a chance to plot it yet. We’d love to see it though.
+      - Can’t put full CW beam on that collimator because it has a power rating around 50 W
+      - Thank you Thomas!!
+
+News from MIT from spectrometers
+   - Out for competitive bids on chambers
+   - Magnets converging. Based on Ernie’s interactions with them, they can’t make exactly what he wants so they are working on finalising a solution.
+
+
+Trigger updates
+   - Solved i2c problem: shortened cable & changed resistor.
+   - Taking data over the weekend and last night. Ben showed some plots
+      - Plot of time difference vs width: weird two peak structure
+         - Jan question: is banding in time direction a TDC binning issue? Ben: not sure yet, haven’t had time to look at it.
+         - Michael: could it be n photons? We don’t think so 
+      - Jan: has TDC actually been characterised with a signal generator? Mike: supposedly it’s all calibrated, but we need to check.
+      - Plot of time vs width with and without clamp on end of scintillator - no width structures
+         - Ritu: this has worse resolution than the previous one, why?
+         - Mike: different coupling mechanisms
+         - Ritu: do we have same condition for scintillator 1? Yeah that’s this one, and it’s just not as good
+      - Top of plot flattens out correctly, giving us square shape, when we include the clamp
+      - Ben: if wrapping isn’t tight to the scintillator, we get weird reflective paths that could extend path length, maybe
+      - Jan: but that doesn’t line up with path length. Could clamp improve connection from sipm to scintillator
+
+   - Question to Jim and Ernie: can they send Jan instruments on vacuum chamber so he can plan?
+      - Jim: preferred vacuum gauge?
+      - Doug: we split into convectrons and ion gauges
+   - Ernie: has received power info he requested?
+      - Not yet
+      - TODO Kate: need to poke Mel that this isn’t a work request thing
+
+GEMs:
+   - Working on measuring efficiency vs operating voltage with St-90 source and scintillator triggers
+   - Need to go to higher voltage, still working on that
+   - These are higher than from Japan - yes, bc gas mixture has changed. They are now running 75/25 like us. This should correspond to ~200 or 250 V difference in operating voltage
+   - Mike: should we worry about gas mixture given humidity problems in Vancouver? 
+
+
 ## January 31, 2024
 
 Chairing today: Kate
