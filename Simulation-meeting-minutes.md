@@ -1,3 +1,35 @@
+
+## February 13, 2024
+
+GEM digitisation
+   - Geometry updated to match our actual setup (wooo)
+   - Laura will validate and push soon
+
+Beam optics
+   - See slides in Gitlab repo
+   - Laura and Aveen actively working on this
+   - Disagreement in what scattering RMS seems to be, even with all magnets off, between Transoptr and Geant
+       - Aveen thought/question
+      - Today: trim RMS and give to Transoptr and compare to trimmed output
+   - Will still track highly outlying angles in FLUKA
+   - Transoptr is happy with non-Gaussian but not with non-linear
+   - Will tinker more today and then add back in the simplified out components (beam spot size, magnets) and track how agreement evolves
+   - Happy to proceed if this works
+
+FLUKA
+   - We should set up a chat with Ethan about what SiPMs can handle
+   - He has nice plots for our guys ready to go; will send them as soon as axis labels look good
+
+STL/Fusion
+   - Win working on converting files; they currently have a ton of edges
+   - Story having some g4 issues; we should debug with him offline
+
+Bishoy & cooker
+   - Want to have generator class as global (topmost include directory in Cooker)
+   - Some ongoing issues with getting that working smoothly, though
+
+
+
 ## February 6, 2024
 
 Beam optics
