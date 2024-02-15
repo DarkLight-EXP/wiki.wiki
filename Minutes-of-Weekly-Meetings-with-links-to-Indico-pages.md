@@ -2,6 +2,64 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 14, 2024
+
+Chairing today: Kate
+
+Update on beamline and TRIUMF status
+   - Laura and Aveen have been working on hammering out beam optics agreement
+   - Showed slides in sim meeting.  Now have agreement they are happy with.
+   - E-linac: gun is broken, but it seems just a matter of getting a spare part.
+   - Collimator good to go by June. Parts ordered.
+
+FLUKA/safety
+   - Ethan’s results. Bring to safety people next. At this point we’re becoming a little bit statistics limited for damage to detector components, so Ethan is moving things onto the MIT cluster.
+   - Compiled it all in the past, so it’s just a question of how FLUKA handles processing
+
+Update from MIT: magnets and chamber
+   - Good news: scattering chamber should be delivered by the end of April. 
+   - Vacuum chambers for the spectrometers will go out for order this week and we expect them to be delivered around the middle of May.
+   - So all the vacuum systems can be assembled and tested at Bates in May and June, and in principle could be shipped to TRIUMF in June. Would allow us to assemble vacuum components all the way to the dump. 
+      - Allows assembly, testing with beam, etc. So projection at the moment is that would be available in June.
+   - Delay in production of dipole magnets at Buckley. Quotes look as expected but delivery is 8 months. Puts delivery of magnets in October.
+      - Would expect delivery of magnets to TRIUMF at the end of the year.
+      - Ernie will try to speed up the process once the order goes out, but there’s no guarantee it will be faster than this.
+   - Jan: can we do something else? 
+      - Kate: just do it, it will not save time to go elsewhere 
+   - Option for shipping stuff here: does not include the vacuum chambers in the magnets. So either:
+      - Delay installation of everything and break vacuum once
+      - Or install everything else, test what we have, then break vacuum again to install magnets.
+   - Stephi to check with Dimo and Thomas
+      - Possibility to put in collimator at the same time as the chamber etc.
+   - So looking at possibility for two breaks of vacuum: one in late June and one at the end of the year.
+   - Jan: can we do just one? Doesn’t help.
+   - Richard: later schedule for the spectrometers would probably help the GEMs, right?
+      - Michael: we’ll have a much better tested system on that timeline. More time makes this a better product.
+   - From MIT’s side, if we decide to do the two-phase commissioning, they can support us
+      - Stephi points out that we can solve problems in two steps too. 
+
+Update from Hampton: GEMs
+   - Work in progress. Using a source, working on latency and high voltage scans.
+   - Main task was to interpret the data
+   - Multiplicity challenges, there are thresholds in the analysis that can be varied. They are working on those: systematically scanning the thresholds to get efficiency outputs
+   - Operating at 4000 V, highest they have gone at this point.
+   - Will work on maps soon.
+   - Need to resurrect reading out multiple GEMs
+   - New schedule works well for them
+   - Ryan will have some plots.
+
+Update from TRIUMF: triggers
+   - Working on the analysis
+   - Somewhat unsure of Konstantin’s report at present, but we did fix the i2c problem. 
+   - Issue with new mounting brackets. Nicolas meeting with Gabby and Ben to work on light leaks.
+
+Simulation updates
+   - Status of STL conversion from solidworks files
+   - Win is making good progress on being able to merge big pieces together, but we haven’t figured out how to merge 
+   - Try importing stuff without screws
+   - Keep trying ourselves.
+   - Set up a meeting with Joe in a week or so if we haven’t got it sorted out ourselves.
+
 ## February 7, 2024
 
 Chairing today: Jan
