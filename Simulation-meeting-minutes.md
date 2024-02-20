@@ -1,3 +1,62 @@
+## February 20, 2024
+
+Update on beamline sim: Laura at conference, so not much progress at present.
+   - Added magnet and it is not agreeing anymore. 
+   - TODO: try to make a call. Let’s discuss with T & A on Tuesday.  Kate to send email.
+
+FLUKA
+   - Update from Ethan: plots ready to go to CNSC; agreed on it yesterday
+   - TODO Kate: send this.
+   - Ethan looked over Mike’s papers on dose in the SiPMs. 
+      - Mike performed radiation tolerance studies in the past. Appeared quite sensitive. Mike’s old studies were done with pions and muons, but it should be normalised so Ethan thinks the interpretation would still be OK.
+      - Mike thinks that because damage is due to dislocation, it could be less bad with electrons
+      - Studies from 2007/2008ish.
+      - Other studies Ethan saw had quite similar results.
+   - Studies were looking at degrading response to individual photons. So we do have some amount of leeway there. Could lose single photon resolution.
+      - We don’t need single photon resolution - energy resolution is really broad anyway due to scintillator being thin. So we don’t need very good resolution.
+      - Trigger doesn’t have efficiency studies yet. Ben did a small test in December but wasn’t in coincidence or doing actual runs.
+   - Can we actually irradiate and test? Issue is not wanting to sacrifice 4 SiPMs for this.
+      - We have 10 to 20 spare SiPMs and will end up with around three detectors. Not a ton of spares for this.
+   - Are there studies from Muse? They are using same SiPMs …
+      - Really low beam current
+      - Mike can ask JPARC guys too
+   - TODO Kate and Mike: look into whether we can test irradiating a board.
+
+Bethe-Heitler:
+   - A1 collaboration wrote an electron-carbon generator for this?
+   - Ethan got hold of the author
+   - Could use it for validation
+
+STL file production: Win?
+   - In current step, can output .stl file for any part we want. But it seems like there are too many details for Geant. When we run events, it gives a warning about overlaps. 
+   - Trying combining surfaces. Works for some of them but not others. E.g. can combine big pieces of PEEK but not the screws. 
+   - Trying to take out screws. Cameron tested file and we’re still having issues with overlap. 
+      - Do you know which file it is? Seems to be the PEEK?
+   - Win talked to one other Fusion expert at SBU but they were not able to help with this.
+   - Jan will take a look.
+   - Could be overlap between chamber and PEEK?
+      - Win will try making a self-consistent model with new chambers too
+
+Resolution checks with new setup: Cameron working on this but needs more events.
+   - Dusted off the cobwebs of the file input code. Works; runs. Used event file that I sent before. 
+   - Needs to update some of the G4 model. 
+   - Used python file from before
+   - Python code which fits transfer matrix: reads tracks from G4 and just fits those. Doesn’t make any assumptions about magnetic field
+   - Event weights? Can Cameron check?
+
+Ongoing G4 modifications:
+   - Win adding triggers
+   - Story adding APV cards
+   - Laura will add some of Cooker event metadata structure. 
+
+Bishoy
+   - Model: run radgen as part of cooker or standalone. Get root files out of it that we can put into G4 as input parameters. So trying to set up to compile inside Cooker framework. Can do that now.
+   - Check README: can run it just the same way we ran it by itself.
+   - New pull request
+   - For MainzGen, just going to modify CMakeLists for now. 
+   - TODO Kate: get MR into MainzGen
+   - Students working on pipeline from generators to G4. Make sure we can get the files and run them in G4 etc.
+   - TODO Laura: click big green button and accept it. 
 
 ## February 13, 2024
 
