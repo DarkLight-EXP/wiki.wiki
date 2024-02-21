@@ -15,6 +15,7 @@ FLUKA
    - Studies were looking at degrading response to individual photons. So we do have some amount of leeway there. Could lose single photon resolution.
       - We don’t need single photon resolution - energy resolution is really broad anyway due to scintillator being thin. So we don’t need very good resolution.
       - Trigger doesn’t have efficiency studies yet. Ben did a small test in December but wasn’t in coincidence or doing actual runs.
+   - Muse radiation damage studies documented here: https://www.sciencedirect.com/science/article/pii/S0168900220311980?via%3Dihub 
    - Can we actually irradiate and test? Issue is not wanting to sacrifice 4 SiPMs for this.
       - We have 10 to 20 spare SiPMs and will end up with around three detectors. Not a ton of spares for this.
    - Are there studies from Muse? They are using same SiPMs …
@@ -23,7 +24,7 @@ FLUKA
    - TODO Kate and Mike: look into whether we can test irradiating a board.
 
 Bethe-Heitler:
-   - A1 collaboration wrote an electron-carbon generator for this?
+   - A1 collaboration wrote an electron-carbon generator for this (see https://link.springer.com/article/10.1140/epja/s10050-023-01128-y)
    - Ethan got hold of the author
    - Could use it for validation
 
