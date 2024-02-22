@@ -2,6 +2,60 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 21, 2024
+
+Chairing today: Jan
+
+MIT status update
+   - Everything has now been ordered. No update on the delivery date.
+      - Chamber order is out; waiting for confirmation of delivery.
+      - Magnet order is in process at the moment, doing some admin to get it placed.
+   - Getting gauges that TRIUMF likes; getting info on pump controller
+   - TODO: need a meeting to integrate ladder controls into EPICS, slash modify them. Jan can do it?
+      - Yes, Jan can do it.
+      - Doug sent diagram for controller to me, ages ago.
+   - TODO Kate: find this info, send to Jan, post on wiki, figure out with Jan and team who should set up what.
+   - TODO Kate: reopen thread about gas lines to e-hall. How do we monitor?
+
+Mike & the triggers
+   - Mike showed some slides
+   - Plots seem to show potential TDC problem rather than necessarily cabling or board problem
+   - Cause of double peak? Different cable lengths
+   - Any evidence of attenuation? Not really studied yet
+
+Ethan
+   - Discussion in simulation meeting around radiation damage for SiPMs; general agreement that we may need to actually expose detectors to radiation and see what happens to them. Reminder of that. Sent around MUSE results.
+
+Bishoy
+   - Got Radgen working nicely. MainzGen is also part of larger cooker framework and can also run it standalone.
+
+GEMs:
+   - Doing a comparison between some firmware versions?
+   - Would make sense to have a single unified GEM control framework that everyone shares. No need for it to be separate for MUSE and DL.
+      - Michael: nothing actually new for DL; just cherry picking a sub-set of Muse for this. 
+      - Why not just update to full Muse version? Trying to do less work.
+      - Means everything is preliminary and to be discarded again. 
+   - Currently seeing close to nothing on every 4th channel?
+      - Baseline? APV data are fine, but signals seem to be missing (?)
+      - Seems to be a version difference thing also
+   - Mike: critical to have event display working for us here at triumf
+   - Doug: we also need it for calibrating the magnets
+      - Discussion followed on whether or not this will actually be useful for magnet calibration
+
+TRIUMF
+   - Doug P: did find a fault on the HV connector. Lifted it out of the oil bath and are cleaning it up before replacing the connector.
+
+AOB
+   - Collaboration meeting?
+      - Await confirmation on delivery dates for vacuum system. Could be shipped in June. Could schedule meeting in end of June before things arrive, or have people come for the meeting once things are already here (would be in July)
+      - 2.5ish days. 
+      - TODO Kate: Send out doodle poll or excel sheet to see which weeks people are available.
+   - TODO executive meeting: either Friday or after 4 pm SBU time (1 pm our time). Try a Thursday at 1:30 pm: 29th or 7th. Send a doodle.
+   - 2 x 4 x 16 sodium iodide crystals that could be used for cosmic rays. Better than what we’re using? Unclear. Bases are grouped in 8s, and each crystal takes around 800 microamps at +1000 V. Mike: we should have power supplies for that. Doug isn’t sure.
+      - Send us a picture so we can take a look. 
+      - Doug says Ethan and Jared and himself had set these up and were quite pleased with the result. 
+    - Michael is also interested since one of his scintillators has a broken light guide and they’re pretty noisy, so they aren’t getting great results with their cosmic stand. Doug: yeah could also send a pair down to Hampton.
+  
 ## February 14, 2024
 
 Chairing today: Kate
