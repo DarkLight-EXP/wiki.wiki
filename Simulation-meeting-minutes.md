@@ -1,3 +1,64 @@
+## February 27, 2024
+
+Beamline sim
+   - Aveen and Laura got it to agree with no magnets, with scattering angle and with and without beamspot
+   - Adding one magnet back in doesn’t agree any more. Meeting this afternoon to iron it out.
+   - FLUKA plots sent to CNSC contact
+
+Step file situation
+   - Win update: had some slides to show
+      - Last week, was running into an overlap issue. We had hypothesised it might be the PEEK overlapping with the spectrometer
+      - To debug, she turned off everything except the PEEK
+      - Still got error, and even when not combining parts. So error when combining or not combining. 
+      - That said, combination didn’t include everything. Only possible to combine into two pieces (right hand side and left hand side). And still not possible to combine in screws.
+      - Also tried just half of the PEEK (single piece) and then it does not complain.
+      - So something interesting where we need it all combined into single pieces in order to be safe against errors.
+      - Jan: need to figure out why Fusion doesn’t want to combine these parts
+   - Doug: is PEEK the only issue?
+      - Win: not clear, just playing with PEEK so far.
+      - Doug: originally no screws in the PEEK. Joe: they’re still just pins, not threaded screws.
+      - Joe can make a version without holes for Win
+      - Longer term, we need to be able to edit this ourselves so we aren’t totally dependent on Joe.
+
+Trigger implementation (Win, Story)
+   - Win has initial location estimate down, with triggers in place - still needs to work on verifying all the code to make sure that the output is what we want
+   - APV’s (Story)
+      - Relative coordinate system is good if you want to center things on the GEM but really annoying if you want to move things around. 
+      - Needs to validate coordinates with Cameron. Then it should be smooth sailing from there
+      - Ethan: has his code from Mainz to send along that could help. Two special classes (spinor, 4-vector) from Harald that may have some sharing restrictions. Jan says this is fine, Harald is on DarkLight.
+         - I also think that we have the code already
+         - Ethan will fwd to Story but let’s not GitHub it til we have explicit permission
+
+Bishoy:
+   - All generators are working now. 
+   - No big update this week though
+
+Laura:
+   - Last week, thinking about trying to validate the GEM digitisation. Can either:
+      - Option 1: Put the event number and the timestamp and run number and whatnot in the Geant files as integers and then modify Gemini code to take those instead of metadata classes
+      - Option 2: if we ultimately want those metadata classes, we could try to add them, but we’ll have to modify output trees
+      - Jan: we have to write the metadata classes. No way to avoid that. So then do option 2.
+      - Need to access tree with analysis manager. This may require some fussing. Need to follow MUSE example?
+      - Move away from AnalysisManager? Overload it? Something for Laura to play with.
+      - Coordinating with Win? Can Win push it right now?
+   - Longer term: do we want to integrate Geant with cooker?
+      - Jan: not sure. Advantages of having it as a standalone program. Question really is whether we want a bunch of slow control stuff in there?
+      - MUSE has it separate. Seems like a not bad idea.
+      - If you run it as a plugin you have to rip out the G4 event loop and put your own in. You *can* but it’s a bit icky.
+      - Conclusion: leave it separate for now, but update the tree to be compatible with having the metadata output.
+
+Cameron:
+   - Resolution results: surprisingly good. 120 keV.
+      - Why not worse than before? 
+      - Jan hypothesises that it’s because the angle is super messed up anyway
+      - Tests to do:
+         - Try with no window
+         - Try with window very dense (e.g. lead)
+   - Question from Michael about size of beamspot on GEM
+      - Directed toward the collaboration meeting slides from Cameron
+   - Jan wants a paper on the sim
+
+
 ## February 20, 2024
 
 Update on beamline sim: Laura at conference, so not much progress at present.
