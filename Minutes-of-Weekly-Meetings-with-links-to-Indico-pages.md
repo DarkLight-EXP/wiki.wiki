@@ -2,6 +2,87 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 28, 2024
+
+Chairing today: Kate
+
+Collaboration meeting dates discussion: 
+   - Everyone who has answered so far is happy with July 10 or July 17
+   - If you do NOT like those dates, go answer the newdle!! Otherwise we will fix the meeting for one of them.
+   - If we have the collaboration meeting in July, we would anticipate having vacuum system at TRIUMF at that time. We could be in a position to install, if everything else comes together.
+
+Two phase installation discussion.
+   - Stephi has not had a chance to discuss with people yet
+   - Thomas was not opposed to two phases
+   - Doug Preddy and Marco Marchetto were going to reach out to Buckley and see if the date could be advanced
+      - Ernie has been in touch personally with someone at Buckley. Planning to discuss expediting the magnet timescale.
+      - Issue: order still stuck in the MIT procurement system. Hopefully moving on today. After that we can get in touch.
+   - Possible bottleneck: PMQs?
+   - Beam pipes and flanges
+      - Metric 
+   - Possible approach: 
+      - Order beam pipe to MIT, order PMQ’s to MIT
+      - Get MIT to do welding of pipe pieces
+      - Send back
+   - Items that have to come together for that:
+      - Need to add collimator to design 
+      - Need to get drawings into TRIUMf system
+      - Need to make sure everything is up to date
+      - Need to determine pieces needed to connect
+   - Target controls
+      - Current target controller has an interface where you say go or no go and get position as analog voltage over linear readout. Not ideal but it depends how we want to integrate it into the rest of the system. Could replace electronics with something 
+      - Need end stops (switches) on both sides that tells it to stop
+   - What does TRIUMF control system have? 
+      - Switch inputs and analog control inputs spare, then can do this all in EPICS
+      - If not, we need to maybe build new electronics.
+   - Can this not go farther away from the target? Could we put motor control and whatnot in the hut?
+      - More worried about readout. But 50 m is OK - we’re doing that now.
+      - 10th mm resolution on position is probably good enough
+   - Thomas: can we involve controls group? 
+   - TODO Stephi: set up meeting between controls group and Jan.
+      - Jan will bring options and questions.
+
+Simulation todos
+   - Need to update Cameron’s studies of distribution of hits in GEM plane with up to date models, and try what happens when moving in and out of plane like Doug’s studies
+      - Right now, the plan is to get the transfer matrix from the simulated magnetic field. If the simulated field is correct, we’d get the GEM location correct.
+      - What this study would tell us is can we see if they are in the right place from the image in the GEMs
+      - If they aren’t, then 
+   - We need to document everything.
+   - Can Jan present us with explanation of how the reconstruction works?
+      - TODO: Yes, he will do for an upcoming simulation meeting
+       - Thomas can help
+       - Can we map the field? That would give us what we need. That seems like the thing to do.
+
+TODO Everyone:
+   - Everything needs to go into the TDR.
+
+MIT update
+   - If you have a 30 MeV beam and magnet is tuned for 30 MeV, 
+      - TODO Doug: send Kate plots. Post plots in TDR with description of what we are looking at.
+   - Doug has plots with no multiple scattering. 
+      - Shows the impact of not being at the focal plane.
+   - Cameron has plots *with* multiple scattering; showed at previous collaboration meeting
+   - Jan and Michael discussion
+      - C-slit is a collimator with small holes at known angles. If you have a transfer matrix that is good enough to reconstruct what hole a track came from, you can use it to calibrate your reconstruction basically. We don’t have one.
+      - Helpful for some things, but is it helpful for finding the focal plane?
+      - Was there a plan for a rotating collimator in the spectrometers? 
+         - Collimator is fixed at the moment.
+
+SBU update
+   - Got the STL file export working correctly, and are able to edit the PEEK
+      - Solved overlap issue.
+      - TODO Win: make STL files for everything
+   - Jan has a student who would maybe work with him on the target.
+
+Trigger updates
+   - Ben & Gabby: Konstantin moved the MIDAS triggering from old page to new page that is dissociated from alpha-g
+   - Document what is where? Ben: in progress
+
+Hampton updates:
+   - Multiple MPD modules and different firmware versions available
+   - Cosmic ray data from Ryan and Manju
+   - Start next week’s meeting with update from Ryan
+
 ## February 21, 2024
 
 Chairing today: Jan
