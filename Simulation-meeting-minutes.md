@@ -1,3 +1,37 @@
+## March 5, 2024
+
+   - Doug pointing out that taking a random deep chunk out of the PEEK is not allowed because of bowing
+   - Win has really nice looking STL files included in Geant
+      - Any noticeable slowdown? Win hasn’t noticed much
+   - Laura: 
+      - finishing up multithreading modification to get digitisation into GEANT
+      - Found a bug but doesn’t think it affects anyone
+   - Jan: did we ever resolve generator ambiguity?
+      - Me: nope
+   - Cameron: will push changes to allow running of resolution studies
+   - Jan reminds us we should do a paper
+   - Story: APVs progress
+      - Has them on one spectrometer
+      - Need to ask Michael what material to approximate them as
+      - Clarification on coordinate system: axis on the left in both, not mirrored around the beamline
+      - Bethe-Heitler generator progress? Not yet.
+   - Beam optics:
+      - Got agreement with target in, no magnets
+      - Added magnet back in; seeing disagreements again
+      - Ongoing tests since last Tuesday: see slides
+      - Ethan asking: how good is convergence?
+         - Expect “no target but magnets” to agree.
+   - Ethan on shielding
+      - We are waiting on news from CNSC
+      - Implemented concrete hut in its appropriate location
+      - Dose rate in hut is essentially room background type stuff. Very low.
+   - Doug: reminder we need to to schedule meeting on coordination.
+      - TODO Kate
+   - Doug: about to order carbon foils (1 micron and 2 micron); will ship directly to TRIUMF
+      - Jan would prefer 100 nm
+      - Doug does not think this can be done
+
+
 ## February 27, 2024
 
 Beamline sim
