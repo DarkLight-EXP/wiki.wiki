@@ -2,6 +2,43 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## March 6, 2024
+
+Chairing today: Jan
+
+MIT:
+   - Waiting on statements about when things will be delivered
+   - Hall probe looks like it makes things super easy because it has its own EPICS server
+   - Mike: has the purchase order escaped from MIT bureaucracy?
+      - Yes; now waiting for a reply from Buckley
+   - Ethan maintaining public facing website: https://darklightatariel.mit.edu/
+   - Joe to come back to drawings in the next week or two
+   - Drawings here https://www.dropbox.com/scl/fo/iuufqqevskmgk00kz6sc2/h?rlkey=7repp8r3kv7f4os79vaiuxzs5&dl=0 are fairly recent - from Joe end of January
+
+Hampton
+   - Ryan showed very nice talk - TODO get slides to upload to Indico
+      - Discussing latency in triggering read-out for the GEMs
+      - Plot of efficiency is in %, so 9% is sort of peak achievable there at the moment
+   - Some discussion on interpretations and next steps
+
+TRIUMF
+   - Trigger
+      - Trigger update from Ben discussing cross-talk in twist and flat
+      - Mike would like to see the individual times with a time difference versus width
+      - Should be able to show time walk corrected versions next week
+      - Long discussion about to what extent geometry is affecting shapes in the results
+      - Conclusion to redo studies with 
+   - Beam optics
+      - Aveen and Laura converging
+         - Good enough for magnet purchasing
+         - Will freeze the strengths and positions now, and document (beam optics design note)
+         - KP will review physical structure of the magnets next week then place order.
+
+Bishoy update
+   - Finalising MainzGen integration into Cooker
+   - Will then organise its output into G4
+   - Wants to encourage everyone to start using merged version through Cooker whenever we use this. Good way to try out the changes.
+
 ## February 28, 2024
 
 Chairing today: Kate
