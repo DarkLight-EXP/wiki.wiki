@@ -5,6 +5,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 ## March 6, 2024
 
 Chairing today: Jan
+
 Slides posted on Indico page here: [https://indico.mit.edu/event/932/](https://indico.mit.edu/event/932/)
 
 MIT:
