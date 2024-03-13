@@ -2,6 +2,50 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## March 13, 2024
+
+Chairing today: Kate
+
+MIT:
+   - Ernie: purchase order finally placed. Delivery time in quote is standard delivery time: can potentially be updated. 
+   - Communicating tolerances for outgoing pipe: Ernie will check with Chris and Amcorp (?) about what was communicated.
+   - MIT actually already has a design for the clamps.
+      - Loop Ernie in on magnet discussion - he prefers clamps because you can’t squish the magnet casing
+      - MIT can make them; easy
+      - TODO Kate: contact Doug P and make sure he is OK with Ernie’s suggestion
+   - List of hardware
+   - Stephi will be in touch about diagnostics and what is where
+   - Richard: chatted with head of accelerator at JLab and they have spare cavities. 
+      - TODO Oliver: reply and/or follow up to see what we can get
+
+Space for computers:
+   - Only space where there is some A/C is the old e-linac room
+   - For DAQ we want at least a GB or maybe a 10 GB private network
+      - Essentially this limits things a lot more - basically want an ethernet cable 
+   - TODO Mike: ask Konstantin to contact Jan about DAQ network
+      - Konstantin will know about what spot is OK for temperature
+   - Stephi: if we want to use old e-linac control room, which is air conditioned, we need to talk with Kathleen
+      - Reminder that some options we discussed were either old e-linac control room or spare office over in proton hall 
+
+CSNC:
+   - Need to update ARIEL SAR
+   - Need standalone DL safety report
+   - K&S will talk with TRIUMF people in two weeks to sort out exactly what we need to change
+
+Trigger:
+   - Talking about cooling: Nicolas might be able to replace spacer with copper plate for better cooling. Doing temperature measurements now.
+      - Room temperature for 4 boards without cooling: Ben can do tomorrow
+
+Hampton:
+   - Manju & Ryan finished taking some of the mapping runs. In parallel, trying to decode these with the Muse master branch. Had to copy some code over but it worked. Still see the strange pixelation effect - working on getting rid of it.
+
+Collaboration meeting in July: 
+   - Assuming we’re also going to be doing some installation work around the same time
+   - Work permit for Ethan?
+   - TODO Kate: ask Maxine about getting work permit for Ethan
+   - TODO Kate: ask Maxine for letters of invitation for everyone, once attendees confirmed (later)
+
+
 ## March 6, 2024
 
 Chairing today: Jan
