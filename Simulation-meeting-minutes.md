@@ -1,3 +1,34 @@
+## March 19, 2024
+
+Laura
+   - Fixed bizarre cooker issue from last week
+   - Trees being output from G4 has cooker-friendly event info etc
+   - Was not being written properly, now it is
+   - Beam optics: found bug last week but fixing it basically didn’t change anything 
+   - TODO: put exact specs of beam pipe on TDR. Diameter is in metric, yes?
+
+Update on beam energies and optics
+   - 29 looks bad. Below (down to 27) and above we can get decent tunes though
+   - 20, 10 etc are going to be a mess because PMQs way over-bend the low energy beam. We are going to have to figure out a maximum current (probably with FLUKA and using best-case tunes) and get low energy collimator involved.
+   - Need to specify some of this stuff in safety report?
+
+Win
+   - Working on adding sensitive detectors in simulations
+
+Cameron
+   - Had to revert the stl’s because of missing facets in the ones that were on git
+   - “Slightly broken”: error messages about incomplete geometry
+   - Can we ignore it? Maybe
+   - Need to add how to save and reuse random seeds to README
+
+Story
+   - No updates today
+
+Bishoy
+   - Since G4 is a subdirectory of cooker, should we delete that and keep it as a submodule?
+   - Ethan: push everyone into cooker.
+   - Move after current changes merged
+
 ## March 12, 2024
 
 Miscellaneous G4 stuff
