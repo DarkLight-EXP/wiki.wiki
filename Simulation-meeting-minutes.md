@@ -1,3 +1,38 @@
+## March 12, 2024
+
+Miscellaneous G4 stuff
+   - Laura put in an MR with her changes. Good to merge?
+   - Cooker stuff: event info is not working in simulation in either Muse or DL; Laura will take a stab at fixing that.
+   - Win: G4 gives exceptions/errors in 4.11 and not in 4.10 for the current geometry
+      - Seems like nothing’s really missing in results, but the warnings are still a bit unnerving
+      - Could try taking out small screw holes on the windows?
+      - Progress on triggers: working on it. Can see it in Win’s master branch if you want to check it out.
+
+Beam optics
+   - Aveen is redoing checklist to make sure things are OK at all energies. Still need to solidify where BPMs and diagnostic elements
+      - 29 MeV looking weird
+   - Once Aveen is happy with numbers we can put in the orders.
+
+Ethan shielding update
+   - Newest idea is to wrap the chamber in around an inch of lead and poly
+   - Might need to take out a bit right around the outgoing pipe because of the PMQ
+   - Small box still remaining around SiPMs but it’s very simple: 1 cm lead with no roof. Seems enough.
+      - Doug: could take off the back wall too, could make cabling easier. 
+      - Ethan: maybe you just need an L shaped wall?
+   - Very good improvement in rates!!
+   - Looks OK for SiPMs too.
+   - Running temp in the hall? Not huge. Governed by outdoor temperature. It was probably cold winter temperatures that fried the gun. 
+      - In the summer, is the hall cooled? Stephi: normally it’s very stable around 22 degrees. 
+   - TODO Ryan: ask Michael if he can buy us new cables that are thinner
+   - Aveen to Doug: is field map for spectrometers from November the latest?
+      - Yes
+   - TODO SBU: put final field map on the server
+
+Bishoy: has a pull request
+   - If we want to modify MainzGen going forward we could maybe do it in cooker?
+   - Was a git submodule and now it’s just ported into the package.
+
+
 ## March 5, 2024
 
    - Doug pointing out that taking a random deep chunk out of the PEEK is not allowed because of bowing
