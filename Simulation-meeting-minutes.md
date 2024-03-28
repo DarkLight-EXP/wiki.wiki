@@ -1,3 +1,22 @@
+## March 26, 2024
+Laura (GEM digitization)
+   - Slides on git
+   - Merge request submitted for Muse -> DL geometry changes for GEMini in cooker
+   - Some updates also made to G4 along the way so EventInfo and RunInfo propagated through to the cooker properly
+   - Pedestal values: measured value, will wait until we have physical GEMs
+   - Validation plots: double peak structure observed, resolution is also too small (by ~ factor 10), investigating
+   - Would still like to try to understand where this is coming from
+   - Beam optics: Working on getting diagnostics hammered out for next week
+
+Win (Trigger G4)
+   - Ongoing merge request
+   - Multithreaded output file not behaving, working on it
+
+Bishoy
+   - Planning to move the Geant4 simulation over to the cooker folder after ongoing merge requests are complete
+   - Will be pushing some changes to facilitate this, Laura can test
+
+
 ## March 19, 2024
 
 Laura
