@@ -1,3 +1,43 @@
+## April 2, 2024
+
+   - G4 updates
+     - Laura was finishing up the GEM digitisation and integrating Cooker
+     - Merged yesterday
+  - Cameron & resolution studies
+      - Slides available - make sure they are posted
+      - Window moves things in the right direction, but need to do test with higher density material
+      - Confusing results changing transfer matrix.
+      - Transfer matrix: take GEM x and y and difference in x and y to the second GEM, and fit to get the minimum difference?
+      - Training is on flat random distribution; resolution is on signal. So perhaps it does better when the signal is distributed more broadly?
+      - Looking at output from tmafit.py
+         - Blue is difference between polynomial fit and data points it’s trying to describe, point by point, which is kind of Gaussian
+         - Width of Gaussian is a metric for how good the fit is
+         - Orange is a fit to blue; width describes how good it is
+         - Original polynomial fit is four values mapping to one value
+      - Maybe better thing is to plot the different resolutions that are being fitted, with fits, and we can look at them by eye
+   - Some issues with errors being thrown when running current code in multithreaded mode
+   - Warning from Ethan: do not upgrade XCode to 15. And older versions not compatible with newest Mac OS.
+      - Story says he has done some of this but it’s a mess, yeah 
+      - Need a VM?
+   - Win update: was coding in non multithreaded compatible way; now moving to multithreading. Should be ready shortly. But might want to fix current errors before merging in her new code
+   - Story update: mainly trying to do tasks that seem to compile OK. Did a lot of digging around yesterday and day before trying to make things compatible with 15.3. Had mild success. Gets visualisation working and just gets segfaults at the end.
+      - Now just finalising APV cards. 
+   - Ethan: FLUKA update
+      - Discussion with Rock went well
+      - Ethan committed to doing 50 MeV studies also
+      - Said DL needs to finalise everything. And once that’s done we schedule a second meeting with Rock and Roxana. Rock would want to see some results and then he’ll give seal of approval and assign someone named Max to help us write safety report.
+      - Rock doesn’t think anyone from TRIUMF needs to rerun the code, but this may also be a strategy to avoid committing person power. 
+      - Rock says we need to get report in CNSC’s hands by July.
+      - Max will help us with stuff like the gas bottle safety, lockout procedure, etc.
+      - Concrete hut does not have to go in the FLUKA or the safety report.
+      - Proton beamline is considered a low occupancy area. Other side of wall where the 
+   - TODO: Absolutely, 100% need to clarify whether or not the area behind the wall is going to be a low occupancy area. Now, vs 5 years from now. When it is a hole in the wall will it be locked out while e-linac is running?
+      - Can we ask someone other than Rock about this?
+   - Further minimisation of amount of lead we need: don’t really need to shield backwards direction? From our perspective there’s no need to have anything back here.
+      - This also depends on whether there’s any occupancy rates in the tunnel.
+      - We have no guidance on rates for dipole/quad tolerance
+   - Ethan needs beam optics as soon as possible; he can then follow up on this. Documentation we have says this is a low occupancy area
+
 ## March 26, 2024
 Laura (GEM digitization)
    - Slides on git
