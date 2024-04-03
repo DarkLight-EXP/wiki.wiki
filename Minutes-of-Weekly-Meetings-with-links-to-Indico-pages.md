@@ -2,6 +2,62 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 3, 2024
+
+Chairing today: Kate
+
+Scheduling & first phase installation
+   - Think Stephi gave update last week but that it was possibly hard to hear her audio
+   - Basically: TRIUMF is going to help us but they are not going to green light installation until they have documentation in hand.
+   - Set up regular (2 weekly) integration meeting
+      - Stephi, Jan, me, Doug H, Doug P, Ernie, Jim
+   - Ethan: Rock said Max (?) would help us write the safety report
+
+Funding
+   - Summer 2026 as a decent guess for when Phase 2 might start? We think so
+   - Michael negotiated renewal with Gulshan who is giving increase for electronics. For damaged GEMs, Michael has a repair quote and Gulshan will pay for that too.
+
+Collaboration meeting
+   - MIT has some left over funding
+   - Jan prefers not to pay for alcohol
+   - Kate to post experiment number on Indico and circulate it
+   - Kate TODO make sure I actually booked auditorium
+
+FLUKA/background rates
+   - Shielded hut: don’t include in safety report specifically. 
+   - Does need to be in the model, though
+   - Ethan shared update on shielding ordering
+      - Would still be really nice to know what the EM quads can handle
+      - Doug P will try to track down the studies by Marco
+   - Shielding
+      - Can Jim do the design?
+      - Then we can machine it
+   - Doug P thinks we can actually machine it ourselves
+   - Agreement: MIT makes design, TRIUMF makes shielding
+
+Beamline design
+   - Aveen got stray field info from Xiaqing. It’s larger than it was before but they aren’t incredibly worried because it’s still smaller than what the steerers can handle. “Not the best but not the most concerning”
+   - Needs to add this to Transoptr to really confirm
+
+MIT updates
+   - No particular news. Expect scattering chamber in the next weeks and chambers for the dipoles in May. Will start assembly of the vacuum system after that.
+   - TODO: confirm whether we want them to make beam pipe pieces with PMQs on them. They have time at Bates to do this if we send them PMQs and right materials they can do it.
+      - Two phase installation: how do we turn on?
+   - Need co-op student to look at optics for low energy running
+
+Stony Brook updates
+   - Win has pushed update to get trigger working for multithreading
+
+Hampton & the GEMs
+   - Worked on mapping of APV channels to strips. Seems to be different for these GEMs. Talking also with SPS at JLab. Ongoing work.
+      - APV mapping but then also from connector to strips, which depends on the GEM
+   - “Work, but not a problem”
+   - Big picture: doing this now because we were hoping to measure efficiencies. Quantity that would describe this most closely is how often you have one event over nothing, in case of source triggered run, and we never saw efficiencies above 50%. Looks like clusters were fractured, which seems like a mapping issue.
+
+TRIUMF trigger news
+   - Two matching paddles and going to do a few runs with them to see if the data looks as expected.
+   - Have a time of flight run going on now with 15 cm gap
+
 ## March 13, 2024
 
 Chairing today: Kate
