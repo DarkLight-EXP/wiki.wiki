@@ -2,6 +2,27 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 10, 2024
+
+Chairing today: Jan
+
+MIT
+   - Signed off on drawings
+   - Working with Buckley on timeline
+   - Assuming that TRIUMF will do cabling
+      - TODO Kate: talk to electrical 
+   - Jan will do the programming to get power supplies controlled by EPICS
+   - TODO Kate and everyone: need to get correct drawings to Joe. Why did this not come from Chris?
+      - Kate has sent drawings to everyone relevant
+
+Trigger news
+   - Ben working on preparing another paddle system, Gabby is improving timing resolution calculations
+   - Accelerator news: almost got layout done
+
+Hampton
+   - Still working on the latching, in touch with some relevant experts
+
+
 ## April 3, 2024
 
 Chairing today: Kate
