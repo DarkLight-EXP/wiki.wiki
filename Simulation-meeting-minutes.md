@@ -1,4 +1,4 @@
-## April 15, 2024
+## April 9, 2024
 
 Laura update:
    - Was doing GEM digitisation validation
