@@ -1,3 +1,43 @@
+## April 15, 2024
+
+Laura update:
+   - Was doing GEM digitisation validation
+   - Showed some plots of double peak structure; also resolution looked way too good
+      - Win & Jan figured out double peak was from saturation
+      - Resolution: nothing seems to be wrong in code, but unclear if it is accurate representation of reality
+      - Proposes offline chat?
+      - Ethan: how are you determining the reconstruction? Gemini vs straight out of sim. Ethan: tracking resolution is different from hit resolution, and this is hit resolution, so it should maybe actually be this good
+      - Doug H: in these plots, resolution is +/- 20 microns, but GEM resolution is more like +/- 125 microns.
+      - Pitch width is 400 microns.
+      - Ethan: so this just comes from how well you can reconstruct a hit from charge sharing. Doug: I don’t believe it can do this well. 
+      - Laura: digitisation spreads charge over six or seven channels. Doug: that’s 2.4 mm. How could it then come out this precise?
+      - Ethan: there’s no smearing applied on top. Laura: there’s some random noise: pedestal, common mode. This is showing you can fit a Gaussian to a Gaussian distribution very well. So not surprised it works so well.
+      - Laura: we should add smearing at this point, shouldn’t we? Doug: Yes.
+
+Win: G4 multithreading with trigger code?
+   - Can’t figure out what is going wrong and why it seems to be platform dependent.
+   - Looks like a memory issue
+   - Suggestion to try smart pointers to possibly clean this up
+
+Ethan & shielding
+   - Needs to implement rim based on info from Doug
+   - Waiting on beam parameterisation for next steps
+   - Question to Aveen: status of clarifying where beam elements are
+      - Stephi has been working on this. Need to get something firm from her. We know.
+
+Doug
+   - Transoptr: what computer does it need to run on? Anything is fine.
+      - Doug has a student who could possibly work on this over the summer. We think it’s easier to do this at TRIUMF but could be done.
+   - Doug met this morning with Richard and Ernie and Joe. Model for beamline that Joe has bears little resemblance to what we think is real. Got model of beamline downstream from scattering chambers and magnets from Chris, and doesn’t think it’s correct.
+   - Doug: looks like old extracted beamline. Kate: shouldn’t it be?
+   - Need to coordinate this with Thomas and Stephi. 
+   - May have stands needed for scattering chamber etc. That would be nice
+
+Bishoy
+   - Current resolution code works with visualisation
+   - Has an undergrad who can join the project - can they get cedar account? Yes, but we might want to put them under Mike
+
+
 ## April 2, 2024
 
    - G4 updates
