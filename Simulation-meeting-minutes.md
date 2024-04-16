@@ -1,3 +1,55 @@
+## April 27, 2024
+
+Cameron updates
+   - Kind of froze resolution stuff for now; Cameron’s instructions work and it runs
+
+Story
+   - APVs have been coded up but not pushed, because Story wasn’t working on a fork 
+   - Wants to know how to work around incoming MR that will move the repo he is working in
+      - Laura: move will maybe happen in a different branch for now
+
+Aveen
+   - Got some help from another member of the group. Familiar with G4Beamline; could give second (third?) opinion
+      - He implemented it in G4Beamline and spotted a bug while doing so
+      - Still an odd scaling factor between the two, but at least everything kinda matches more now
+         - Scale factor scales field for PMQs by 1/(factor)^2.  EMQs are fine.
+      - Thomas implemented TransOptr element initially. 
+   - What was the error? Just a typo fix that introduced another typo
+   - More or less ironed out location of different elements with Stephi. Thomas wants design review before ordering magnets
+      - TODO poke Thomas about scheduling this design review meeting.
+      - TODO can we send field to Ethan?
+         - Aveen: wants to check the confusing scaling factor first
+         - Ethan: would like file already if we can get it
+         - TODO Aveen: send Fortran file to Ethan
+
+Ethan
+   - Nothing materially changed with chamber updated
+
+GEMs discussion
+   - Laura showed some slides
+      - Double peak: consequence of channels saturating. Is it due to cap she identifies? Jan: yes, set close to a physical maximum. Readout electronic can only read out a maximum value. So there is no way to improve it in the code.
+         - Leave it or update? Leave it since it’s what the ADC really does.
+      - Overly good resolution: discussed with Win. Basically need to save more than one hit in GEMs.
+      - Limit of step sizes: yeah need to revisit this
+      - Doug: even if there is just one hit in the GEMs (one electron generated in the active area), it still showers and produces a distribution, and the resolution of that should be of order 120 microns. Nothing to do with sum of the GEMs
+         - Cameron: particles come in at a steep angle to the sensitive area
+         - Ethan: think this is a question of what we are calling a hit.
+         - Shower is not currently simulated. We are not including gas volume, we are just looking at electron itself.
+         - Doug: you don’t want to simulate the shower. That’s a hell of a lot of electrons. Instead take the initial ionisation point and add something like a 120 micron spread on the readout layer.
+         - Cameron: also we are reducing the density of the material to suggest the holes.
+   - Cameron: do we know what step size we want? Doug: half a mm should be fine. Cameron: not currently set manually but should be pretty easy to do
+   - Laura: let’s go ahead and add the extra hits in and change the step size
+   - Do we want to add noise to the channels? Wait and measure
+   - Pedestal and gain values: ?
+      - Have we been using GEMs at TRIUMF? Not really; working on trigger and waiting on instructions from Hampton. That said, if we had something we specifically wanted to measure we could do that.
+      - Ethan: would be cool to see clusters. Laura: did that a while ago with a pulser, but waiting on real trigger
+   - Cameron: what is current process of running Cooker on G4 output file?
+      - Laura: don’t have to do anything to the output. Then gemini_digi recipe for the digi step will also output a root file. Then gemini.xml converts that to hits.
+
+TODO Kate:
+   - Follow up on David’s reimbursements - not heard even an acknowledgement
+   - Follow up with Connor re Ethan
+
 ## April 9, 2024
 
 Laura update:
