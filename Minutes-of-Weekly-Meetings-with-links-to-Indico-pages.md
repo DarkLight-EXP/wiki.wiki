@@ -2,6 +2,37 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 17, 2024
+
+Chairing today: Jan
+
+MIT update
+   - Expecting the scattering chamber up from Florida later this week
+   - When that arrives, will start assembly & vacuum test
+   - Integration meeting went well. Doug will make a list of salient points to send around.
+   - Actual position of the experiment: it is defined, we need to state where it is relative to something that we are confident in. 
+      - Distance is from exit of dipole
+      - Going to send the info to Bates, and then they will send a new model back to us
+      - Positioning of magnets is established; now adding things like steerers.
+   - Start with emails and move on to a meeting if need be
+
+TRIUMF
+   - Not really any news from trigger side. Building a third setup to check results of third setup; some issues with silicone curing
+   - No news in last week from integration or e-linac
+   - MainzGen help:
+      - Should always have many events, even if the cross section is still tiny.
+      - Positron side could be where problem is coming from?
+      - TODO Kate: look through all the plots with Sarah again
+
+Hampton
+   - Ryan: made some progress with mapping; granularity weirdness is gone
+   - Used readout code from UVA
+      - Once you get the mapping right, the readout board is the same.
+
+SBU
+   - Pull request for resolution merged
+
+
 ## April 10, 2024
 
 Chairing today: Jan
