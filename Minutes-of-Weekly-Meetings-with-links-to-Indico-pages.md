@@ -2,6 +2,43 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 24, 2024
+
+Chairing today: Kate
+
+Discussion on the experiment location and bellows problems
+   - Decision is to slide it downstream
+   - We will use the existing little bellows spool piece
+   - Aveen will update optics and pass locations of everything along to Joe
+   - Joe will put everything in the model and return 2D drawings to TRIUMF
+      - Stephi can call him to go through implementation
+   - Agreement with Richard that once this is done and we have everything in the model, we will have a proper design review with the experiment and the lab to check we aren’t missing anything else
+   - Flange to the bellows is 8 screws
+
+Further MIT updates
+   - Joe looking at target ladder and maybe needs to come down a little farther
+      - Should work out the range of motion and maybe add a spacer
+   - Message from Amcormp regarding feet on the chamber; working on it
+
+Stony Brook update
+   - Simulation side: some discussion between Aveen and Ethan on beam optics. Win’s working on trigger scintillator simulations. 
+
+Hampton/GEMs
+   - Not too much to report this week. Ryan busy with MUSE work fest, Manju is taking shifts at JLab. 
+   - Recent work on mapping issue: looks like a different mapping involved from ordering of pins of connector to strips. Looks like it’s not in the straight sequence it looks like. JLab folks have a similar board in MUSE; looking at their code. 
+   - Granularity mostly gone but uniformity not certain at this point.
+   - Taking more data and working on it. Taking a cosmic run last week.
+
+TRIUMF: trigger updates
+   - Ben & Gabby taking some source data for position resolution
+   - Working with Hyper-K group to try to get non-expired silicone to use
+   - Still trying to figure out where the source went
+   - Distribution board location
+      - Potentially asymmetric but with equal cables
+      - Want some angled walls for the shielding
+      - TODO Kate: send distribution board model to Joe
+
+
 ## April 17, 2024
 
 Chairing today: Jan
