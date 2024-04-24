@@ -1,3 +1,21 @@
+## April 23, 2024
+
+   - No-target beamline optics now matches perfectly
+   - Aveen should have sent to Ethan a preliminary version
+   - Issue raised by Doug: no bellows upstream
+      - Aveen needed to raise the same point
+      - We need to fit in a bellows and a steerer
+      - Alternative: cut spool piece off to make space for a bellows, and re-weld
+      - Don’t have a design review for chamber
+      - If we put a bellow in there and everything moves towards dump by this distance, would that work?
+      - Ideally we need to gain about 4 cm upstream. Possible challenge is collimator opening.
+   - Can we please get 2D drawings of chamber posted somewhere?
+      - Doug will talk to Joe after this meeting
+   - Aveen to send code to Ethan
+   - Bishoy and Ethan mucking about with some merge requests
+   - Ethan will put code on Git if he can (Bethe-Heitler vs Moller?)
+   - Story: visualisation issues in QT6. Working on it
+
 ## April 16, 2024
 
 Cameron updates
