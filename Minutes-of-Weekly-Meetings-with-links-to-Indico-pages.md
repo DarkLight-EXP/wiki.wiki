@@ -2,6 +2,44 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## May 1, 2024
+
+Chairing today: Doug/Jan/Ross
+
+MIT:
+   - Follow up to bellows discussion from previous weeks: moving the whole experiment 7-8cm isn't possible as stands for magents and beam diagnostics components upstream of the beam dump interfere. 
+   - Have around 4cm of motion possible upstream of beam dump. Will cut off BPM upstream of the scattering chamber and change this section to include a bellows and shorten it as much as possible. Some combination of this beam pipe and moving the components upstream of the beam dump should get us there.
+   - Jim will work out solution for next week.
+   - Scattering chamber will be delivered by May 7th and will have design for the shielding soon.
+   - Stands/supports for the GEMs and trigger scintillators:
+      - Mike: don't have a specific design for the trigger supports yet.
+      - Will exchange some dimensions/drawings offline and MIT can design.
+      - Will also design something for the distribution board.
+      - Michael: question regarding the GEM spacing. +/- 5mm of vertical adjustment, tilt will also need to be adjustable? 1 deg?
+      - Long discussion about whether to have individual components be removable or have as one big piece. Mainly concerns regarding the GEM cabling being accessible without removing the whole setup/lead shielding. Schedule a separate meeting in order to discuss this in detail.
+   - No vacuum chamber delivery dates yet.
+   - Ernie has been in touch with Buckley working on timeline.
+
+TRIUMF:
+   - Gabby: silicone problems, stopped curing
+   - HyperK is making a big batch later this week and we'll see if this fixes the problem. Could be a mixture measurement issue due to the small batches that we make.
+   - Cures on the desk but not in the setup.
+
+Stonybrook:
+   - Win: finishing up getting the trigger digitization and basic analysis code into cooker. Some things will need to be tuned based on the real setup, will need to discuss with the trigger experts.
+
+Hampton:
+   - Ryan and Manju have continued data taking, mapping is mostly figured out.
+   - Some channels on the APVs not responding.
+   - Tried swapping APV positions, swapped patch panel, but issue persisted.
+   - Going to try swapping backplane and see if issue persists.
+
+Doug: beam energies?
+   - Steffi: will have to fun simulations
+   - Range between 20 MeV and 30 MeV
+   - Can't handle 10 MeV due to PMQs
+   - With different configuration of PMQs would it be possible to go lower? Thomas: Don't really want to break vacuum to install alternative PMQs, runs risk of dust contamination that would be deterimental to operations.
+
 ## April 24, 2024
 
 Chairing today: Kate
