@@ -1,3 +1,16 @@
+## April 30, 2024
+
+    - Laura: working on some centralized MC samples, almost done, just ironing out some kinks.
+    - Ethan:
+       - has most recent magnetic field file from Aveen, but not focusing in one coordinate in FLUKA
+       - Think this is an issue with the translation from Transoptr to FLUKA
+       - Laura TODO: will check in G4, haven't run with target in for the latest model yet
+    - Other beam optics:
+       - The plan to shift everything won't quite work, as supports for the magnets/beam diagnostics will interfere. Will have to do some combination of shuffling and chopping the beamline pre target chamber. See also the discussion in the main meeting.
+    - Win: adding scintillator digitization code to cooker, just finishing up
+    - Bishoy: Debugging some issues with G4 root input files instead of the .dat files we were using before
+    - Ethan has made a Dropbox for Joe to put solidworks and step files. Will send around a link to anyone interested.
+
 ## April 23, 2024
 
    - No-target beamline optics now matches perfectly
