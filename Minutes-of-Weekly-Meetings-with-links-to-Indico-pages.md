@@ -6,6 +6,9 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 Chairing today: Doug/Jan/Ross
 
+Ross's PP-EEC draft slides and screencaps of shielding discussion posted on Indico page here: [https://indico.mit.edu/event/940/](https://indico.mit.edu/event/940/)
+
+
 MIT:
    - Follow up to bellows discussion from previous weeks: moving the whole experiment 7-8cm isn't possible as stands for magents and beam diagnostics components upstream of the beam dump interfere. 
    - Have around 4cm of motion possible upstream of beam dump. Will cut off BPM upstream of the scattering chamber and change this section to include a bellows and shorten it as much as possible. Some combination of this beam pipe and moving the components upstream of the beam dump should get us there.
@@ -16,7 +19,7 @@ MIT:
       - Will exchange some dimensions/drawings offline and MIT can design.
       - Will also design something for the distribution board.
       - Michael: question regarding the GEM spacing. +/- 5mm of vertical adjustment, tilt will also need to be adjustable? 1 deg?
-      - Long discussion about whether to have individual components be removable or have as one big piece. Mainly concerns regarding the GEM cabling being accessible without removing the whole setup/lead shielding. Schedule a separate meeting in order to discuss this in detail.
+      - Long discussion about whether to have individual components be removable or have as one big piece. Mainly concerns regarding the GEM cabling being accessible without removing the whole setup/lead shielding. Schedule a separate meeting in order to discuss this in detail.  Some images at https://indico.mit.edu/event/940/attachments/1151/1965/shielding%20discussion%20screencaps.pdf 
    - No vacuum chamber delivery dates yet.
    - Ernie has been in touch with Buckley working on timeline.
 
