@@ -1,3 +1,48 @@
+## May 7, 2024
+
+Conclusion re meeting time: no objections
+
+Laura on the RadGen cross section issue
+   - Showed some slides on the situation
+   - What we’ve done up til now is correct
+   - Matching cross section to documented values? Need to check still. 
+      - Simulation doc does not match TDR and is probably more recent
+
+Win on trigger sim status
+   - Will be away next week to graduate (yay!)
+   - Very helpful slides; we should make sure they get posted
+   - In trigger, added two recipes: one for digitising simulation and one for analysis. Analysis should work on data or simulation.
+   - Very nice implementation of simulation digitisation based on real detectors
+   - Question: is 160 ps the time difference or time resolution? Mike: thinks it’s time difference
+   - Resolution is coming out somewhat too good. Mike thinks Landau spread probably not being correctly accounted for.
+   - Mike: can share some signal shapes. Gabby will look in the Overleaf and try to send something.
+   - For now, code is good to go if we just want to know if there’s a coincident hit in the trigger.
+   - Question: counter naming.
+      - Move to a near the beam and b away from the beamline for the sides
+      - Otherwise keep Win’s naming scheme with e/p and 1 to 8 (or 0 to 7)
+   - Win can try increasing resolution.
+
+Aveen on beam optics
+   - Design document with no cutting & shifting is in internal circulation
+   - Tomorrow Jim will show solution that modifies beam pipe upstream of scattering chamber but is not sufficient by itself; will see a move downstream of about half an inch.
+   - Order of operations: wait for confirmation from MIT on exact location they need, then Aveen will work out modified optics and update the design note.
+
+Bishoy on framework
+   - Weird root issues. Working on it.
+
+Doug
+   - Cameron was doing the work on simulation the elastic events.
+   - Time we need to finalise that.
+   - Laura and Win will meet to discuss making some PEEK shapes. Win can make those and upload before vanishing
+   - Still need someone with spare cycles to run it.
+
+Resolution studies from Cameron
+   - Documented in slides from a few weeks ago
+   - Should go in TDR
+      - Ethan working on bringing TDR up to date
+   - Can we get Cameron’s stuff into the sim document
+
+
 ## April 30, 2024
 
     - Laura: working on some centralized MC samples, almost done, just ironing out some kinks.
