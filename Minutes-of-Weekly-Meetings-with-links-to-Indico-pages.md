@@ -2,6 +2,58 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## May 8, 2024
+
+Chairing today: Kate
+
+Thank you Ross for PP-EEC talk!
+
+TRIUMF integration
+   - Collimator weirdness currently trying to resolve
+
+Need to request installation person power
+   - Need to decide how many days we need
+   - TODO Kate: Talk with Oliver and Thomas about what we should be doing to make this plan converge
+   - Commissioning is different if installation is in two phases
+   - Doug will handle commissioning plan
+
+Richard:
+   - Wants a document amongst the collaboration first
+   - Just write down what institution will do what
+   - Will help MIT to justify what they’re doing to DOE
+
+Three documents total:
+   - 1) what are our expectations of each other?
+      - Each group should summarise what they have contributed, what they will contribute, and their estimate of person power
+      - Each group send me 1 page and we’ll put them together into document 1. Not legal, just internal
+   - 2) one page MOU
+   - 3) inter-institutional equipment loan (based on TRIUMF stuff)
+
+MIT
+   - Custom bellows that they should be able to install on the chamber when they get it
+   - Chamber shipped yesterday
+   - Just want to confirm it’s exactly what they think it is
+   - Should be able to confirm distance number by this time next week. Looking at 1 to 1.5 inches. Jim will confirm next week.
+   - TODO Kate: go down and take photos of how nuts/screws/flange are attached just downstream from dipole on the corner
+   - Is that a fixed flange as opposed to a rotatable flange
+      - Rotateable will have a space behind it so it can rotate on the knife edge.
+      - If I take a picture Jim can tell us
+   - Doug received drawings for mounting plates for trigger scintillators. Send to Joe and Jim
+   - Still need to discuss supports for GEMs. Michael had some input. But he is likely out of luck for what he wants. Potentially need to have a meeting to explain it to him?
+      - Ryan will talk to him about it
+ 
+Hampton
+   - Ryan swapped one of the five backplanes yesterday to try to fix issues with something not responding. Took a cosmic run.
+      - He noticed some of the connections to the backplane didn’t look secure, which he has hopefully fixed
+      - Michael had worried that this was an issue with the readout board but Ryan thinks that’s not the case
+
+Stony Brook
+   - Win has done good work on trigger sim
+   - Going to work on PEEK shape tests in Fusion
+
+TRIUMF detector side
+   - Silicone issue is fixed. Found working ratio. Third setup ready to go. Nicolas is preparing another one.
+
 ## May 1, 2024
 
 Chairing today: Doug/Jan/Ross
