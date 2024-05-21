@@ -1,3 +1,28 @@
+## May 21, 2024
+
+   - Got updated location for detector
+
+PEEK studies
+   - Discussed electron arm last week
+   - Going to play with positron arm today and give something to Jim tomorrow
+   - Doug: demonstrates that sides don’t need anything special
+   - Conclusion: try making channel in the middle for the e- arm
+
+Updates on the low-energy beam lines
+   - Angela: was able to get the carbon scattering angles
+   - Put those in and found some orientations that should work for 1 micron carbon at 20 MeV and at every other energy as well
+   - Will have updates with plots next week with the new shift number
+
+Framework (Bishoy)
+   - Needs some tests
+
+Ethan
+   - Needs updated optics. Hopefully have something next week.
+   - Some issues with TDR - debate about what we are meant to be using
+   - Agreement to use the old (original) one (owned by Richard)
+   - Agreement that Ethan can remove old text
+
+
 ## May 7, 2024
 
 Conclusion re meeting time: no objections
