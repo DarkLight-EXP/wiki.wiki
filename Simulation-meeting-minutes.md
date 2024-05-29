@@ -1,3 +1,26 @@
+## May 28, 2024
+
+Samples
+   - Laura has first versions up on Cedar
+   - Slides define what weights are
+
+Beam optics discussion
+   - Aveen: Transoptr defines initial and final edges of magnets, and they do not correspond to the physical magnet edges. Actual final shift is around 5 cm?
+   - Goal: everyone defines distances from crossover point?
+   - Length of beamline in Transoptr = length of beamline in real life, but magnet is represented by an effective length not a real length
+      - Physical length of beam path + effective length of magnet
+      - Jan is worried that the Transoptr representation of the field effects is therefore not really correct
+      - Aveen showed an image demonstrating that the effective edge of magnet doesn’t mean end of field, rather a sort of inflection point as field drops towards zero
+   - Next steps:
+   - MIT model has proper physical size of the magnet
+   - MIT model has proper size of chamber and whatnot
+   - Need MIT numbers from cross-over point:
+      - Cross-over point to target
+      - Cross-over point to end of bolts on the flange connection downstream from chamber
+   - Kate and crew will go down to e-hall and measure some things
+   - Doug: can the cross-over point on the dipole be surveyed? Kate: doesn’t really matter
+
+
 ## May 21, 2024
 
    - Got updated location for detector
