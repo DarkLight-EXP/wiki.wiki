@@ -2,6 +2,70 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## May 29th
+
+Followup on location definition & optics
+   - Joe received; Jim not online
+   - Asked Doug for model including dump. He’ll take a look and see if he can find something better
+   - Doug H: can we take off the concrete shielding?
+      - Yes but it’s annoying
+   - Discussing how to get the files to send to Joe
+   - Location of target and target chamber relative to dipole to flow from MIT to Aveen; locations of downstream items to be set by Aveen and to propagate back to MIT
+
+Follow up on PEEK?
+   - Mostly covered it yesterday
+   - Positron arm is as good as it gets
+      - Solid PEEK is 41 kHz that cause a trigger
+      -  The ones that are triggering are usually not the ones that have gone through the fringe field outside the chamber, so we don’t have to worry about it
+   - Joe redoing PEEK design? Yes.
+
+Collaboration meeting
+   - Post fees and link on Indico
+
+MIT
+   - Jim putting together scattering chamber to leak check it
+   - Joe says one spool piece needs to be made; sent to shop this morning
+   - Locations: Joe can get these to Aveen tomorrow
+
+Hampton
+   - Ryan and Manju started initial commissioning of 2nd gem. See some cosmics. 
+   - Yesterday, shipped four defective GEMs to CERN. They will investigate and come up with a plan.
+   - Considering to have Ryan and/or Manju work on repairs too if need be
+   - Michael thinks the 1 week extension here for collaboration meeting is a bit wasted. 
+   - Mike: wants them to do knowledge transfer to Laura, and thinks an extra day could be useful
+   - Michael: beyond single GEM plane commissioning, Michael also wants to establish two-GEM readout chain. And then the procedure for that will be established and could be passed to Laura.
+   - So Michael agrees that a consultatory day or two would be useful but not much beyond that.
+   - Doug: 
+      - Himself and Ethan will both come on Sunday before the collaboration meeting, giving Monday and Tuesday to come to TRIUMF and work on stuff
+      - Possibly by sometime in July the scattering chamber will be shipped to TRIUMF (Kate points out some bottlenecks)
+   - TODO: Carnet expiring for the two GEMs
+
+SBU
+   - Is busy with Muse
+
+TRIUMF
+   - Trigger status: Gabby. Nothing super huge, working on position resolution studies. Not down to 3 cm, but could at least tell which side of the trigger, maybe down to thirds if all goes well
+   - Run into part shortages to put together next unit. Screws and such. 
+   - Q to Doug: when can we actually build this thing? Depends on when the e-linac will be closed.
+      - Thomas: any day would work 
+   - Mike sent size of room to Doug H and Michael
+   - 2 VME crates (well, 1 VME and one VXS but not before next year)??
+   - Doug H to Thomas: what are the energies and currents we will have available?
+      - Energy: depends on whether or not the darklight target is in, and would depend on optics design.
+      - More specific answer after the meeting.
+      - Currents: absolute limit is the 10kW. For low current:
+         - Tried low energy collimator and it works, so we can reduce by 1 to 2 orders of magnitude
+         - Also have much more stable gun now so it’s able to go a lot lower.
+         - Combining these, can make it almost as arbitrarily low as we want
+   - Discussed that Angela is looking for low energy optics possibilities that we could do in a first phase.
+      - 2 phase solution would then allow for that
+
+## May 15th & 22nd:
+
+Chaired by Jan
+
+If anyone has minutes please post!
+
 ## May 8, 2024
 
 Chairing today: Kate
