@@ -1,3 +1,35 @@
+## June 4, 2024
+
+Laura update
+   - Cleaned up sample generation but Cedar is down
+
+Beam optics
+   - Aveen waiting on numbers from Jim and Joe. 
+      - Jim will get the numbers later today
+   - Angela
+      - Bunch of good stuff, but mostly for the carbon target.
+      - Has arrangements that work with the old code, will update
+   - Reminder to everyone that we may not be able to use what she is doing if it requires a vacuum break
+
+Ethan question to Doug
+   - Joe made some slight changes to the shielding
+   - Looked at most updated STEP file (May 20th) and confused about what he’s seeing. Black is lead, what is the green? Why don’t they go all the way up or down?
+   - Doug: borated poly doesn’t bend easily, need to machine it to fit around the rectangular beam pipes and the circular one. Joe was trying to find an easier solution. But should just extend the lead all the way down and the poly all the way up. Otherwise good enough.
+   - Ethan: that’s what he already did and gave to Joe; wondering why he had changed it.
+
+PEEK
+   - Laura waiting on shape from Joe to try
+   - Doug: Jim was also going to look at Laura’s suggestion to see if it works. That is maybe what Laura has in mind
+   - Discussing the channel - will test
+
+Win & Bishoy updates
+   - Win has been focused on EIC lately, but will be back to trigger shortly
+   - Bishoy going to test out new MC samples and see how they look
+
+Doug
+   - For integration meeting: Doug made an Excel spreadsheet with who is responsible for what
+
+
 ## May 28, 2024
 
 Samples
