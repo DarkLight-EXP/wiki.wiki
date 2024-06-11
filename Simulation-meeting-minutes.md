@@ -1,3 +1,24 @@
+## June 11, 2024
+
+General
+   - SBU has a google drive we can use for file sharing
+
+Beam optics
+   - Has something that looks pretty good, but needs to do checks with the target out.
+   - Can set up safety review and gate reviews shortly but would like to see at least things in hand for Ethan first
+
+SBU
+   - Bishoy: still doing EIC school 
+   - Student Daniel (2nd year undergrad) working on DarkLight
+      - Showed some nice histograms of hits in GEMs
+   - Win working on fine-tuning scintillator digitisation. Getting some waveforms from Gabby to model the output a little better.
+
+Absences
+   - Ethan going to a conference next week
+   - Laura will be at ISOTDAQ
+   - Kate to do next two weeks of meeting
+
+
 ## June 4, 2024
 
 Laura update
