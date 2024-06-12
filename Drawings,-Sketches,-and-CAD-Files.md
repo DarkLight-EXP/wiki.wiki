@@ -1,4 +1,4 @@
-[Slides on design of slim quadrupoles](https://wikis.mit.edu/confluence/download/attachments/203655566/DLQuad.pdf?version=1&modificationDate=1655311651000&api=v2) - 20220609 - Harald Merkel
+[Slides on design of slim quadrupoles (Harald's design)](https://github.com/DarkLight-EXP/wiki/files/8873662/DLQuad.pdf) - 20220609 - Harald Merkel
 
 [CAD Design for slim quadrupole](https://seafile.rlp.net/d/d5aecccaf52e40b396d7/?p=%2FQuadrupole&mode=list) - 20220609 - Harald Merkel
 
