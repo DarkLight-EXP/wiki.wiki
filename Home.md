@@ -16,7 +16,7 @@ Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simula
 
 [Indico pages](https://indico.mit.edu/category/3/)
 
-[[Weekly meeting minutes|Minutes-of-Weekly-Meetings-with-links-to-Indico-pages]]
+[[Weekly meeting minutes|Minutes-of-Weekly-Meetings]]
 
 [[Simulation meeting minutes|Simulation-meeting-minutes]]
 
