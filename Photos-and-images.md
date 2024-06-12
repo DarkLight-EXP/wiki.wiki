@@ -44,4 +44,4 @@ https://wikis.mit.edu/confluence/display/DLatARIEL/Photos+of+DarkLight@ARIEL+Bea
 
 ## Full experiment schematics
 
-[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/solidworks-drawings/darklight-entirehall.png">](https://github.com/DarkLight-EXP/wiki/tree/main/images/solidworks-drawings)
+[<img src="https://github.com/DarkLight-EXP/wiki/blob/main/images/solidworks-drawings/side-view-whole.png">](https://github.com/DarkLight-EXP/wiki/tree/main/images/solidworks-drawings)
