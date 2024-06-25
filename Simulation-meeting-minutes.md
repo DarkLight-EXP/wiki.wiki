@@ -1,3 +1,42 @@
+## June 25, 2024
+
+David:
+   - Got radgen working a week ago, but some additional problems came along
+   - Started working on putting together the python scripts
+   - Ran into radgen issues 
+      - Is it correct that Radgen generates a positron beam with a positive energy? Jan: yes this is a feature not a bug.
+      - Mainzgen: correct was “post-swap” - the electron vector.
+      - Jan is skeptical: shouldn’t QED background care if this is an electron or positron?
+      - David: no that’s not what this means
+      - Jan: but it is considering the beam electron also
+      - [lots of digging through the code to check this] Looks like e2out needs to be the electron because it can be swapped with e_out (the beam electron)
+      - What really distinguishes them then is what happens in the acceptance check - in that sense we define which is which
+      - noecut cuts only on e2, so that says e2 is the positron and e1 is the electron
+      - So David actually has to check carefully what antisymmetrisation in QEDCalculation is doing to see if this is right
+      - Looks right now like putting the wrong one in is just swapping from e1=electron in IntegrateQED to e1=positron in QEDCalculation
+   - Request from Doug that we fit this in as a talk at the collaboration meeting
+Bishoy & Daniel?
+   - No updates yet, but Daniel has started writing an analysis plug-in that can be used by everyone down the road.
+   - Bishoy is porting in some Gemini stuff from Muse. No idea how they look but will try to get them in.
+Win: 
+   - Gave an update on trigger digitisation last week and got some suggestions. Will prepare an update for the collaboration meeting. 
+Story: 
+   - Struggling with some software. GEANT crashes
+Aveen
+   - Got the 31 MeV run done. Showed last week with the locations moved. 
+   - Realised in last meeting that Angela has been using different multiple scattering for other energies; hadn’t been doing that for her studies, so will introduce that now. Angela is going to give Aveen updated scattering angles.
+   - Getting numbers to Ethan: on the to do list to get it him. Got a draft document ready to go on everything, but wants to get it approved at TRIUMF before sending to the whole collaboration.
+   - Angela doesn’t have mag field files yet but could make them. Would be nice for Ethan to be able to check those too. 
+   - Doug: if we’re considering doing the commissioning/calibration with lower fields & carbon target, would be good to have those FLUKA calculations in hand as well
+   - What can we do now?
+      - 20 to 30 in carbon
+      - Doug is not happy with it
+      - Kate proposes trying some other data analysis based way to do the calibration; Doug is not happy with that either
+   - Ethan: what is the lowest current?
+      - Can’t detect lower than 5 microamps
+
+
+
 ## June 11, 2024
 
 General
