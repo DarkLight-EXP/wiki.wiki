@@ -2,6 +2,131 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## June 26th
+
+Jan chairing
+
+MIT update
+   - Vacuum chambers expected mid July
+   - Ernie still pushing on magnets, hoping for news by collaboration meeting
+   - Scattering chamber is under vacuum and doing well
+   - Leak in one of the windows. Just a blank, not the permanent one, so not overly concerning
+   - Discussion of which port needs to be optical
+      - We want the one that is facing inwards to the room to be optical
+   - Should figure out the infrared camera we want to use
+      - Can we get away with normal camera with infrared filter?
+   - The carnet: evidently the person holding the carnet has to go to the customs office and deal with it
+
+TRIUMF
+   - Poking electrical group about moving us up priority
+   - No news on collimator yet
+   - Small amount of mu metal enough to shield PMQs
+      - Hopefully this resolves design enough that we can move forward
+   - Aveen sent optics stuff to Ethan and he has a preliminary run on that
+      - Generally overall features look quite similar between the two
+   - Now Aveen working on adding in scattering angles for different energies
+   - Trigger news
+      - Things are going well!
+      - Code completely overhauled
+      - Two new paddles, so can really start ramping up the testing
+      - Testing addition of copper plate on the back of pre-amp board, which is dropping temperatures by ~ 5 degrees C
+      - 2 to 2.some-ish cm question?
+      - In the model we have 1.5 cm right now
+      - Could look to GEANT to see the hit distribution at 2 vs 2.5 cm above the GEM? [TODO see if Win can do this]
+         - Looked at some studies from Doug and from Chenxi/Cameron/Kate. Should potentially get something with more quantitative measures of loss
+      - Holder design is nominally there - could Doug share it with us offline?
+      - Send updated drawing to the team? Not sure it is the right time for that, might waste their time when it isn’t all set
+   - DAQ news
+      - With 8 set up bars, now able to measure one full set of scintillators for one arm. Doing some readout tests for that this week.
+   - GEMs: waiting to fire them up before the collaboration meeting
+
+SBU
+   - Might be receiving some computer parts at TRIUMF in the next couple weeks
+
+Hampton
+   - Set up the 2-GEM stand and cabled up all the electronics. Can communicate with both sets of APVs; high voltage is stable. Ryan modified the front end code to read out pedestals from both GEMs. Will put it on argon and lower the top GEM to take some cosmic data
+   - Discussion about possibly adding connectors to the GEM HV - maybe discuss at collaboration meeting?
+
+Do we want to put in any abstracts to DNP?
+   - Deadline July 8
+   - People who want to do something, send around abstracts, and let’s see where we are next Wednesday 
+
+
+## June 19th
+
+Meeting cancelled
+
+## June 12th
+
+Kate chairing
+
+List of what we want to run with for accelerator div
+   - Targets
+      - 1 micron carbon
+      - 1 micron tantalum
+      - The screen
+   - Beam energy
+      - Enormous argument about energies
+      - Jan: really just need to test at 2 energies that are some distance apart
+      - Jan: if we put in the magnets like we need them for 30 MeV, what is lowest we can go? 27 with tantalum
+      - Thomas: problem here is that we had no clear project requirements.
+      - Jan: what does 27 mean? Nominal current, 1 micron Tantalum. But it doesn’t scale very well. If we go to an energy under 20 MeV you send 3/4 of the energy in the pipe. 
+          - Evaluate with carbon and lower current and see how it does.
+          - Time to collect requirements, and then we try to be as close as possible to the requirements
+      - Must write requirements. This is a must, this is a good-to-have, this is a dream. Then we compare how we can do it.
+         - Clarifications: we can now go to lower currents
+         - Want to run at a lower energy with Ta? C?
+         - Issue with lower energy is that we lose most of it, and can only afford to lose a few watts, so we could then only run at a few watts.
+    - TODO Doug H: write page with this.
+
+GEMs
+   - Stripe in same place with 2nd gem. Thinks it’s more of a daq error than a mapping error
+   - Mapping is by APV card, repeating, and would turn up on both axes, so that isn’t it
+   - Goal is a pair of gems soon
+
+MIT
+   - Testing the window material. Kapton seems to be a safety factor 4. Also testing aluminum. Kapton deformed significantly, so point at which they pass through is about a cm lower than where the window is. So that’s an extra cm of multiple scattering in air.
+   - Still waiting for special bellows but proceeding with vacuum tests
+
+## June 5th
+
+General news
+   - Spreadsheet of responsibilities from integration meeting; will be saved somewhere central
+   - Ready for payment for collaboration meeting attendance; will post and circulate
+
+MIT
+   - Bellows should be ready to go by end of June/early July
+   - Lid for chamber in progress
+   - Doug has the windows
+   - So basically have everything in hand for scattering chamber. Still need magnets for spool piece etc.
+   - Useful for someone from TRIUMF to come down there to look at things? And be part of vacuum testing and whatnot?
+      - Could float the idea to Doug P
+
+Hampton 
+   - Update from Ryan: taking a cosmic run; only see one vertical streak now. But like before, don’t populate the full active area. Looks to be in the same y position.
+      - This is the second chamber
+      - So it might not be a chamber problem, if it’s in the same position
+   - Michael started to review the readout board schematic again and seeing what might be going on
+   - Ryan feels like we would see this in more places if it was a readout board design issue
+   - Also tried probing the connectivity from strips on the readout board to socket output and didn’t find any problems. So doesn’t seem like a soldering problem of individual channels
+
+SBU
+   - Updates next week. Jan and Ethan still away
+
+TRIUMF
+   - Numbers to Aveen: do we have what we need? 
+      - Some ambiguity on box locations?
+      - Exact location?
+   - Lots and lots of discussion. 
+   - Everyone to follow up together
+
+Thomas wants Kate to email Sabr right now about whether the magnet matrix can be made with something magnetic
+   - Doug: would also reduce field of permanent magnets, no?
+   - Thomas: yes they would have to account for that in the model
+   - Doug thinks it would be easier to put a couple layers of mu metal; Thomas does not
+   - TODO Kate: email and ask
+
+
 ## May 29th
 
 Followup on location definition & optics
