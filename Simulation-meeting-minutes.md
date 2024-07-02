@@ -1,3 +1,33 @@
+## July 2, 2024
+
+Ethan et al
+   - Complete agreement between TransOptr, FLUKA, Giant!!!!!
+   - Distances are all in agreement
+   - MIT-Bates shielding can be decreased
+   - Really wonderful news.
+   - Kate working on SAR
+   - Question: validate with Max from RPG?
+   - Ethan notes about collaboration meeting: is coming in person!!
+   - TODO Kate: contact Max from RPG for sit-down while Ethan is here
+
+Magnet purchasing
+   - Stephi is checking with Thomas
+
+Angela
+   - Re-checking solutions with new beam size
+
+Bishoy
+   - He and Daniel working away
+
+David
+   - Found NaN error! To do with beam geometry, but we aren’t using it anyway so we can just turn it off. At 2 billion events with no crashes. Looks good!
+   - What Jan said last week: e2out was the original pass. This makes sense in the context of QEDBackground.
+   - To validate, back to trying to compare to Madgraph.
+      - Diagrams don’t account for iSR
+   - Switched to heavy ion target
+   - Seems like Madgraph is really struggling with the ISR implementation 
+   - Jan has a very old version that might be adapted to do better?
+
 ## June 25, 2024
 
 David:
