@@ -1,3 +1,23 @@
+## July 2, 2024
+
+Kate updates
+   - Problems with electrical group - no progress getting plug design done for hut
+   - Should get progress on the cables & power supply locations for the spectrometers
+   - Ion pump power, 2x spectrometer power supplies.
+      - TRIUMF needs to do spectrometer cables
+      - Are we doing ion pump power cable? -> Jim to check
+
+Stephi questions & replies
+   - One water flow connection each for spectrometers -> yes
+   - What is the vertical distance the ladder moves with one full turn of the screw? -> Jim to ask Chris
+   - Spectrometer dipole is controlled by experiment? -> yes
+   - Need to name the spectrometer dipoles so we can tell apart -> call them left and right (looking downstream). 
+
+Should look at new PEEK design
+
+Jim will follow up with Joe on whether or not the 2D drawings solved the problem of beam pipe connections between optics & dump
+
+
 ## June 18, 2024
 
 Stephi meeting with Mike Rowe from Controls to talk about work request
