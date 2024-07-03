@@ -2,7 +2,70 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-## June 26th
+## July 3, 2024
+
+Kate chairing
+
+Collaboration meeting.
+   - No visa for Sid, Manju
+   - Figure out where Connor is now and go poke her for Ethan
+
+Brief round table
+
+SBU
+   - Re Doug’s numbers: count rates seem right but scattering momenta seem off. To discuss
+   - Win upgraded visualization to QT6 and G4 is still working on support. So right now when you pick the colour for the objects, it doesn’t work right if it’s transparent.
+      - Could go back to v5 but it’s not really supported anymore
+      - Should be not a problem as long as you can turn off the visualisation of the magnets when we need to see what’s going on inside
+
+TRIUMF
+   - Laura to test new PEEK
+   - Triggers: up and down. Had a trigger made with a copper plate installed. Temperature control was going well
+   - Setup emulating positron and electron arm. Moving some around the other day and found that a lot of the light guides were broken off. Maybe just broken because they’ve been unplugged and plugged in a lot, maybe because the copper is heavier? Long story short, we need to rebuild one of the paddles.
+      - Does explain the weird data coming out of channels 7 & 8
+   - Only main problem in the data is that going back to the longer cable messed up the peak shapes again.
+   - If we do use this copper plate, and bring it out the bottom, right now we have a 2 cm foot on the bracket holding the triggers. If we bring the copper plate out the bottom we add another 3 to 5 mm. We would want to check the effect on the solid angle of acceptance. 
+      - Test 2 vs 2.5 cm above GEM plane, and in terms of x-y location, aim to collect the densest area of tracks
+      - Win to do this :)
+   - Still don’t have a design for the support structure. Need to figure out whether it’s Joe or Philip who wants to do that. 
+      - Mike thinks Philip is doing the package for the triggers, and then Joe will do the overall supports that hold it in place along with the gems. Need to figure out order of operations on that.
+   - Beam optics: design essentially done, now just deciding on approval process to order next magnets.
+
+Hampton updates
+   - Ryan: started taking cosmics with the 2-GEM stand
+   - Ryan can add us to the git we’re using if we give him our GitHub usernames
+   - We can try to get our software updated to newest version by Monday
+   - Kate & Laura to get it back on the gas tomorrow
+   - Ryan: once we get that together, we can try to read pedestals before we try to set up a trigger
+      - Laura: had that much set up with the software that was on the crate when we got it, so that seems OK, but we should retry with new code
+   - Front-end code? Using what was on the computer that we got.  Is this also something we could update via Git? No.
+   - Jan trying to buy a server, not sure if it will have arrived by the collaboration meeting (probably not) but we could move to network boot and get rid of compact flash card
+      - Set up to daq17 now, so it should be easy
+      - Jan can do this while he’s here, did it recently at MUSE
+
+Doug’s slides
+   - Carbon rates harmless
+      - Have to see what the GEMs can take to see exactly how high in current you’d want to go
+      - Jan points out it’s 100% dead time so we’d take the same rate on both of them. DAQ rate probably 2 or 3 kHz so we can’t take data faster than that on either side. Would take new electronics to get the rate up to 10 or so, and we won’t have those.
+      - Ethan: question also is whether you can distinguish between hits. MHz we were discussing was whether the GEMs could discern individual hits from each other. But that’s a higher rate than the readout rate.
+   - Likely unit error making the scattering momenta look so low
+      - This would remove differences between C and Ta
+      - Any current low enough to reduce the rates in the GEMs to around 1 to 2 kHz is good; doesn’t matter exactly what the current is
+   - In principle nothing wrong with doing it with carbon except the scattered energy being lower (but it should go away)
+   - Jan: would like to see it with both at highest energy anyway
+   - What is uncertainty in beam energy? @ Stephi? 
+      - Uncertainty at 30 MeV is about 500 keV, so more than a percent. Has to do with how we calculate beam energy from our dipoles. This depends which magnet we use for measuring beam energy. We have a small discrepancy between the different magnets, but we use one of them every time. So we have systematic errors that are not included in the beam energy display. So Stephi thinks it’s actually about half an MeV even if we don’t show that. Variation in the display is less than that.
+      - That’s a study we’ll want to do
+      - When they quote beam energy, it’s kinetic energy not total energy
+      - If we wanted currents down to the nA level, is that’s possible?
+         - Stephi: can’t diagnose it, so can’t tell if we’re there. This was never meant to run that low
+         - How low can we measure? About 5 to 10 microAmps. Faraday cup can go to 1 to 5 microAmps.
+         - Wouldn’t hurt the machine to try to run lower, but could hurt us maybe, if it’s too high rates for the GEMs?
+         - Can we get a rate from the triggers? Yep, we’ll have an analog output that we just feed into scalers.
+         - So we could measure that and just wing it, even if the rate is a bit unstable.
+         - If current drops away that’s not a problem. If it suddenly jumps up to microamps that might be a problem. So kind of depends on how stable the current is. 
+
+## June 26, 2024
 
 Jan chairing
 
@@ -52,11 +115,11 @@ Do we want to put in any abstracts to DNP?
    - People who want to do something, send around abstracts, and let’s see where we are next Wednesday 
 
 
-## June 19th
+## June 19, 2024
 
 Meeting cancelled
 
-## June 12th
+## June 12, 2024
 
 Kate chairing
 
@@ -127,7 +190,7 @@ Thomas wants Kate to email Sabr right now about whether the magnet matrix can be
    - TODO Kate: email and ask
 
 
-## May 29th
+## May 29, 2024
 
 Followup on location definition & optics
    - Joe received; Jim not online
@@ -185,7 +248,7 @@ TRIUMF
    - Discussed that Angela is looking for low energy optics possibilities that we could do in a first phase.
       - 2 phase solution would then allow for that
 
-## May 15th & 22nd:
+## May 15th & 22nd, 2024:
 
 Chaired by Jan
 
