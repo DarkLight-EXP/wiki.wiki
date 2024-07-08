@@ -3,6 +3,8 @@ Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by t
 ## Collaboration organisation
 [[Membership list|Collaboration-List-(2022)]]
 
+[[Shared responsibilities list|Shared-responsibilities-list]]
+
 
 ## Experiment status and design
 
