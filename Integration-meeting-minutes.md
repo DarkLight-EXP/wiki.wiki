@@ -1,3 +1,41 @@
+## July 16, 2024
+
+The model
+   - Went through the 2D drawings with Jim to figure out what’s what and where it needs to go
+
+Cables
+   - Power cables from power supplies to spectrometers, from their power supplies. 2 each: positive and negative to the power supply.  244A, unspecified volts. Power supply is 32V to cover DC cable loss, heating, etc. 250 A is DC current from the power supply. Plenty of current and voltage.
+      - Doug Preddy: we have MCM 300-A cables. We can use those.
+   - Flow meter and thermal switch cables: one of each for each spectrometer = 4 total. Small easy cables, but they still need to be pulled
+      - Controls for this: is Jan’s business. So Doug P needs to send the info on this to Jan so he can set it up.
+   - Also need place (and cords?) to plug them in upstairs?
+   - Ethernet cables from power supplies to computer/switch (not to downstairs)
+   - Fiber cable from hut downstairs to switch upstairs. Need 
+   - Ethernet cables from Hall probe controllers to the switch downstairs (in the hut)
+   - Hall probe cables from controller in the hut to the Hall probes. Probably what it came with is only 2m and we’d need to make new ones, but this is a Doug H question and we need to poke him on that
+   - Power outlets in the hut [TBD]
+   - Ethernet cables from VME crate to switch
+   - Pump power supply
+      - One being sent by MIT. Has to go on the roof. They have a 15m cable that they can send and we can scavenge the ends off it to use on a longer cable.
+      - Ernie is going to send info on the other power supply
+
+Need to get five power cables made here at the lab.
+   - Four for the spectrometer power supplies. Ends on cables? Ernie will tell us. 
+      - Not a long lead time item as long as we have the components. Pull it in then put the ends on. 
+      - Need to know a location for the power supplies before we can know lengths
+
+Magnets
+   - Done and boxed at Buckley and now Ernie is working on getting them shipped
+
+Screw pitch for the target controller
+   - 200 steps per revolution 
+   - Linear travel per 1.8 degree step: 5/10000ths of an inch
+   - Pitch = 0.1 inches per rotation
+   - 3/8 by 10 ACME thread (book from 1995)
+   - We should probably measure it anyway, since what Chris has in the model is not representative of that
+   - Kate has calibration for voltage to position
+
+
 ## July 2, 2024
 
 Kate updates
