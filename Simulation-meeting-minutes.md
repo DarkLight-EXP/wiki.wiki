@@ -1,3 +1,28 @@
+## July 23, 2024
+Ethan
+   - SAR is in progress, Ethan is adding figures for FLUKA
+   - Aim is to have draft by August 2nd  for informal review to make sure everything is in there. ~25 pages. 
+   - Still have not heard from RPG person who was supposed to review FLUKA code
+Stephi
+   - In progress: Aveen’s internal note is in review for beam optics
+   - Design review will be internal get together sometime next week
+   - Need wrapped PMQ measurements before we order
+Laura (G4 GEMs + PEEK update)
+   - See slides on github
+   - Ethan: still plans to package entire spectrometer arm into one part? Laura: maybe eventually, want to finalize trigger position first.
+   - PEEK: can put lead to mitigate the e+ arm rate
+   - Still want to try to reduce the e- arm a little, Laura will send along where the fails are
+David
+   - Still working on MG5 to generate something we can compare with MainzGen
+   - Some Fortran issues
+   - Got the code from Jan, which was MG4. Uses a model to replace SM with heavy ion model, but MG5 can do this natively. HI mode imposes a proton PDF that is deformed on both particles. Initial state pair production does not work as intended, have error message setup. Electron PDF needed, but can’t overwrite the PDF applied by HI mode.
+   - Theorist at MIT: Jesse Thaler. David will send him an email.
+Story
+   - Frame not in yet (Laura todo)
+   - Ethan took a look at the thesis sent around by Michael, they are pretty rad hard
+   - If we ran for 30000 h you may see some effect on the APVs
+   - Story will keep working on getting the worst case scenario dose
+
 ## July 2, 2024
 
 Ethan et al
