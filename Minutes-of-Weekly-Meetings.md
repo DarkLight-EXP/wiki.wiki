@@ -2,6 +2,61 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## July 24, 2024
+
+MIT
+   - Air freighting the magnets from NZ. No date yet, but hope for next week.
+   - Vacuum chambers inside the spec had two week delay, but should be here next week too
+   - After they get here can do the vacuum tests after they are fit in the magnets
+   - Trial powering of the magnets and measure the field with Hall probe but no field map
+   - Have to drill some holes in the magnets at Bates, will take a couple weeks but will then ship to TRIUMF for field mapping
+   - Scattering chamber is at MIT campus, macine shop is cutting off upstream port at correct length, will then go back to Bates where bellows and flange will be welded to upstream portion.
+   - Then will clean it and pump down, leak check and send to TRIUMF.
+   - Sometime in September should have everything at TRIUMF.
+   - Final form of the PEEK still outstanding, design that was best in simulation doesn’t work structurally, Laura and MIT are iterating can maybe do a little better.
+   - Jim is retiring soon
+
+Angela
+   - See slides on sim github
+   - Is testing setups for C with the target out to make sure the setups are still good for the beamline folks
+   - They all work, just have to change the EMQ values, which is fine
+   - The 50 MeV Ta works fine as well
+   - Attempted to optimize the lower energy Ta, but they don’t work. This is expected, but was worth a try
+   - Now is working on the 2 um Carbon target
+   - Doug: have we ordered the PMQs? Laura: not yet, Aveen’s note is still under internal review
+
+Mike
+   - Tried 8 scintillator setup last week
+   - Strange behaviour in ADC phases on some channels
+   - Investigating whether there are problems, don’t think it’s software as it’s duplicated. Might be something on the FPGA. KO is looking into it.
+   - Crossed paddles so we had coinc between top and bottom 4 run over the weekend
+   - Hopefully by next week might have more updates
+
+David
+   - See sim meeting minutes from yesterday
+   - Since yesterday, tried downloading the nightly as it has says it has integration of the ISR in HI mode
+   - Still giving the same error as before
+   - Is now writing Jesse Thaler an email
+
+Ethan
+   - Working on the SAR with Kate and Stephi
+   - See sim meeting minutes from yesterday
+
+Laura
+   - PEEK discussion: Jan is concerned about the positron arm rate
+   - Solid PEEK was by far doing to best, tried everything I tried in the electron arm on the positron side, so lowering won’t help
+   - Doug wants to check that the magnetic field is correct and height where the solid PEEK starts in the G4 sim (0.2 m in Doug’s code, 0 is at beam height)
+
+Ross
+   - New paper on the arXiv for muon g-2 agreement
+
+Ryan
+   - Probing the noise on the GEMs for the ADC threshold. Can probably go a bit higher, but investigating
+   - Cosmic data with varying voltage on the top GEM to test this
+   - Question to Laura: did you fix the issues you were having?
+   - Laura: no. Power outage caused crate to power down and has been behaving weirdly, in particular MIDAS start run button not working. Will continue to investigate today.
+
+
 ## July 3, 2024
 
 Kate chairing
