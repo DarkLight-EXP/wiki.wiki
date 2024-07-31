@@ -2,6 +2,45 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## July 31, 2024
+
+Trigger status
+   - Good news, the weird peak shapes in the time difference plots are going away
+   - Angela will work on assembly
+
+Accelerator news
+   - Replacement part is purchased, waiting another 3 weeks for it to arrive
+   - Still working on little things in the low energy section. 
+   - Training some new operators at the moment
+   - Some low energy testing
+   - Has anyone heard from Oliver about meeting with JLab people? No
+
+Documentation
+   - Thomas has added basically everything to master commissioning plan, with just a couple points still open. Would like to reference DL SAR
+   - Stephi working on similar minimal modifications to the ARIEL SAR
+
+MIT
+   - Jim’s last day, retirement party for him tomorrow. He may come back, he may not
+   - Joe has been taken over by Ernie to work on Moller
+   - Trying to get Jim to make new design of PEEK
+   - Welding ongoing with upstream piece of beam pipe. Cleaning and vacuum testing to follow
+   - Vacuum chambers for dipoles have been delayed another two weeks 
+   - Magnets ready and sitting in NZ
+   - Got the convectron cable, now sitting on Jim’s desk
+   - Saw a preliminary design for shielding around the GEMs when talking with Jim
+   - Questions: 
+      - Thomas: what chamber was vacuum tested? The scattering chamber. Can data be shared with TRIUMF? Bc last time when we pumped down the other target chamber we found that there was a leak. If we can see if we have the same speed to pump down and whatnot it would help us
+      - Who should we email with questions? Keep emailing Jim.
+      - Request: please get Jim to use his limited time on finishing beamline connections, not on the PEEK.  
+
+Simulation
+   - Story reran with more realistic gun mode and had better results
+   - Win discussing coordinate system for GEM & trigger with Laura. Gabby also sent over some files for signal shapes 
+
+The carnet
+   - Wait and hope Queenie fixes it, and otherwise poke Barry next week
+
+
 ## July 24, 2024
 
 MIT
