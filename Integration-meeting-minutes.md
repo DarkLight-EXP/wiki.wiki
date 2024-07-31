@@ -1,3 +1,21 @@
+## July 30, 2024
+
+Motor info for controlling the target ladder
+   - We have it spoken but we want it written. Please answer email
+   - Just the little thing that’s on the target ladder. Eastern Air Devices, 34 body stepper motor. Not made anymore. Ernie is checking his filing system
+
+Confirmation of the ion pump purchase - send us the catalog info
+   - Any other pumps? This is it, right? I got info on power supply and cable from Jim but still missing info on pump itself. Needed for Dimo.
+   - Ion pump: gamma vacuum Titan ion pump. 2 3/4 conflat. Will dig up recipe for activating it. 
+
+Beamline connection - did the 2D drawings work
+   - TODO Kate: re-send Jim the version of the dump drawing that has the collimator in it
+   - TODO Kate: schedule review, aiming for 14th & 15th.
+
+Doug has convectron gauge and 175 feet of cable for it in his car. Will bring it out to bates
+
+Adding bellows now, making stands next
+
 ## July 16, 2024
 
 The model
