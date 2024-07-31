@@ -1,3 +1,57 @@
+## July 29, 2024
+
+PEEK
+   - Doug still wants to talk about the PEEK
+   - Wants to see it get down at least as low as Laura’s best design. Currently around 50% worse. Best design is 210 kHz and Jim & Doug’s best design is 290 kHz.
+   - Waiting to talk to Jim but Jim is busy; Laura is going on vacation on Tuesday
+   - Win could probably do it while Laura is gone. Doug expects this to be necessary. Laura will train her.
+
+Gem position work
+   - Laura’s update merged
+   - Did we figure out which distance from window to GEM is correct? Doug will check. Thinks we want them as close as possible to the window. Michael might complain because the foil could touch the flange but let’s try it
+   - Doug thinks his simulation has 10 mm
+
+Trigger work
+   - Win got nice displays working in DAWN
+   - Added cosmic sim to compare to our real data: 2 GeV muons roughly vertical
+   - Still too narrow ToT
+   - Has discussed getting more scope traces with Gabby; she’ll do that
+   - Is threshold really 80 mV?
+      - So far yes, but Gabby will study lowering it soon
+   - Acceptance study for trigger: need to figure out best proper position for it
+   - Should we revisit optimal central momenta? Yes
+   - Jim is currently looking at support design. Have a plan. Now need to get trigger holder to them.
+      - Need to get the fans in there too; they’ll add weight.
+   - Doug talking about getting rid of some APVs again. Thinks we can get it down to 9
+
+About the model and moving to PMQ ordering
+   - Doug to follow up with Jim about where we are at in filling the gap. Jim should phone us if he is still confused. Doug to confirm a time estimate to Kate right away so Kate can 
+   - Can Shaquille train Angela to do the magnet measurements?
+   - Tasks for Angela:
+      - Can help Gabby with scintillator wrapper
+      - TRANSOPTR side work of comparing FLUKA beam profile and TRANSOPTR beam profile. Simple things to try would be playing around with multiple scattering and seeing if it makes a difference.
+
+About the safety report.
+   - Still no Max K
+   - Rock had said Ethan should schedule things with him and Roxana once things are coming together. Should talk to Roxana and find someone else to look at this. TODO Kate: go talk to Roxana
+
+Story
+   - Showed some plots
+   - 30 MeV but not sure of mode. Has to go back and check that
+
+GEANT status
+   - Need Joe to make useful step files not one big block of everything, please
+
+David’s MG5 update
+   - MG5 does include ISR Feynman diagram, it was just drawn really weirdly so it was confusing
+   - Went ahead and implemented new model which actually was super straightforward!
+   - Cuts are also successfully added in the FORTRAN code
+   - Only thing left is additional Python script layer in MG5 that somewhere checks if all variables included in the FORTRAN code are defined somewhere else, and it’s complaining that they’re defined twice now.
+
+What should we do about the carnet?
+   - Talk to Barry. Think it’s been taken care of but at some point the carnet has to be sent back to the company that issued it in the first place, with the receipts and stamps and stuff.
+
+
 ## July 23, 2024
 Ethan
    - SAR is in progress, Ethan is adding figures for FLUKA
