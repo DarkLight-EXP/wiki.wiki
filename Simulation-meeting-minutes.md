@@ -1,3 +1,34 @@
+## August 6, 2024
+
+General
+   - FLUKA update: going to Roger; Roxana is going to handle that as well as review SAR
+   - SAR is kinda okay at present
+
+Updates from Win
+   - Working on triggers; could use more waveforms.
+   - Gabby can get her ~100 but not more
+
+David
+   - Doesn’t seem to matter what he asks for, he still gets the same amount of events out
+   - Stats are garbage
+   - Possibly could try a ton of tiny parallel runs
+   - Possibly could turn off unweighting, which he thinks is potentially the problem
+   - Jan: this is exactly the same thing they saw. At low energies they eventually gave up. Problem is the Bethe-Heitler cross section is so strongly peaked: 8 or 10 orders of magnitude in a degree. It just can’t hit it.
+   - Many more solutions that fulfil the kinematic cuts but don’t give you cross section
+   - Solution for comparison was to turn everything up to higher energy
+   - Jan suggests: ask someone from PRad who is safe? Any names?
+   - David will email mailto:afanas@email.gwu.edu and ask what kind of simulation they’re using on PRad
+
+Story
+   - Switched to basic mode, firing electrons at target
+   - Was able to run 100 million events (1e8?)
+   - Looking at order 10^4 Gy only
+   - Any vertical error bars? Not at present. Maybe Geant calculates some errors?
+   - Ethan: depends how well Geant knows these low energy cross sections. From what he’s seen the model with shielding in actually has higher dose. Ethan finds photons give the biggest dose followed immediately by neutrons
+   - Story has no cuts on particles depositing energy in APVs. Possibly ignoring low energy neutrons
+   - Check physics package and see if he can understand the low energy particle inclusion and scale
+
+
 ## July 30, 2024
 
 PEEK
