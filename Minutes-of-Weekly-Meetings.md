@@ -4,6 +4,8 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ## July 31, 2024
 
+Kate chairing
+
 Trigger status
    - Good news, the weird peak shapes in the time difference plots are going away
    - Angela will work on assembly
@@ -42,6 +44,8 @@ The carnet
 
 
 ## July 24, 2024
+
+Jan chairing
 
 MIT
    - Air freighting the magnets from NZ. No date yet, but hope for next week.
