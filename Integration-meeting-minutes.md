@@ -1,3 +1,47 @@
+## August 13, 2024
+
+Discussion of alignment and PMQs
+   - Can experiment handle misalignment of beam striking target?
+   - Doug says lateral shifts should be OK. What about angular shifts? Fraction of a degree. 
+   - If we know where it is, and it’s consistently at that place, we can correct for it.
+      - Thomas: how consistent?
+   - Collimator that sets entry into spectrometers is around 400 mm from target. So 1/400 = very small fraction of a degree = 2.5 mRad
+   - Tells us that lateral offsets will have a bigger impact than angular ones, since 2.5 mRad would be very large for the beam
+   - Would be good if we know it when taking data because then we can simulate for it, calculate for it, correct for it
+   - For alignment, let’s see if we can get all 3 PMQs aligned relative to each other on a table in the lab before we take them downstairs and install the whole pipe
+      - This will also let us see if there’s any cross talk between the quads. 
+      - TODO us: book a week of Shaquille’s time for this, OR convince Marco to let us use the equipment
+   - This is important ahead of the review, so we can talk about it there.
+   - For the review
+      - Steering (Thomas), magnet results with shielding (me)
+      - Physical layout (Stephi)
+      - Aveen: show design document
+      - Stephi chairs
+      - Aveen’s doc first, then Jim, then alignment/steering/diagnostics etc
+      - Find PMOG design review form and fill that in (just the usual template I think)
+
+Bellows
+   - Jim and Joe were looking at the bellows for the target chamber, and it’s basically too tight to work as it is.
+   - Doug Preddy: they loaded studs into the flange by the bellows, put it in place, then screwed the studs into the threaded thing and nuts in the outside edge. A pain to do, but did allow them to do up the joint
+   - Joe: even doing that there’s not enough clearance to compress the bellows and get a conflat seal in there.
+   - [Kate and Thomas went to talk to Petr]
+   - Easiest solution to the problem is to make a smaller bellows. The ID would be smaller. Say a 1.5 inch bellows on the ID. 2 inch OD and 1.75 inch ID might work. 
+      - Thomas: no.
+   - Next solution: drill out flange on the dipole?
+   - Doug Preddy: another idea that I did not understand, but Joe will check
+   - Jim and Joe will discuss tomorrow and see what they can do
+
+What about the length of the beamline? Has that been fixed now?
+   - Stephi will follow up with Aveen
+   - Joe will follow up with Jim
+   - Doug H has things to follow up with them
+
+Concrete
+   - TriStar is pretty good and pretty fast these days. Could slip a suitcase block with a hole in it into that order. They have a good form for that already
+   - Order of magnitude budget estimate: 3k for a 6 foot block
+   - Drilling holes through the suitcase block could irritate Dragan anyway
+
+
 ## July 30, 2024
 
 Motor info for controlling the target ladder
