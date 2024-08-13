@@ -1,3 +1,41 @@
+## August 13, 2024
+
+GEANT updates
+   - Win: Lots of signal traces. Shape doesn’t change much, but very big range in energies here
+   - Looks like real cosmics have a much bigger range of energies than is in Win’s sim
+   - Question from her: this is in channel 2, which TDC channel is this in the output files?
+      - Gabby: will check in person and let her know, it’s down to some crazy cabling
+      - Gabby: also will send along a newer root file to have something to compare to
+   - Win: can we cross check with a source?
+      - Gabby: we can, but they’re very similar. Will send a root file from each, though.
+      - Mike: remember the source has other problems because you go below 2 MeV. It’s a beta spectrum that goes down very low. But energy loss from a low energy electron is not very different from a high energy muon
+   - Mike: now raising question about what we would lose in solid angle if we added more structure at the ends of the scintillators.
+      - What happens if we lower length from 17 cm to 15 cm? What fraction of the hits are near the ends of the scintillators?
+      - All the tools to do that study are there, just need to do it
+      - First order: hit map so we can check number of hits
+      - 2 cm above is correct
+      - Length is using engineering drawings, and seems correct
+   - Story: nothing this week
+
+Bishoy & Daniel
+   - Daniel writing the recipe to run the GEM analysis plugin
+   - Ethan: is this cluster finding, or higher level stuff? Bishoy: higher level. Not tracking yet, more stuff like energy profiles. Ethan: should be using gemini cluster finder. Laura already working on that?
+   - Sid is putting in tracking code (huh!)
+   - Win: once you have the digitization, the rest of the code should just work. So if Laura has the digitization working then they’re basically sorted out. And Sid will work on tracking
+   - Conclusion: everyone from Stony Brook needs to talk to each other. A local meeting on this might be helpful. Win to remind Sid about these meetings.
+
+David update
+   - Tried what Jan suggested and ran 100 GeV, and it takes forever. But even at 10 GeV it did not give a significantly higher yield. Got 500 accepted out of 100000 simulated events, but it’s not enough to actually learn anything. 
+   - Otherwise, looking into how to solve the phase space integration problem that Jan explained. Hoped to speak to him some more but he isn’t here, so will send him an email for a chat this week. Initial step size setting probably not working.
+   - Got an answer from PRAD that they are using a generator that is just electron scattering and brem without pair production so the direction there wasn’t helpful
+
+Ethan/FLUKA
+   - Poked around comparing FLUKA to TransOptr where there was a small difference in the vertical distributions.
+   - Tried a few things and nothing worked.
+   - Not concerning, but an open question.
+   - Otherwise, not much
+
+
 ## August 6, 2024
 
 General
