@@ -2,6 +2,96 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## August 14
+
+Jan chairing
+
+Stony Brook
+   - Computers
+      - Send Jan everything that there is
+      - 2 servers and 2 clients with 2 monitors each
+   - No news from Win & Bishoy
+
+MIT
+   - Nothing new to report. Missed MIT meeting yesterday, which was Richard and Joe
+   - Expecting magnets and vacuum chambers, but no news yet
+   - Still looking for a solution for the upstream bellows
+   - Joe hasn’t been able to get in touch with Jim but will touch base with him first thing in the morning
+
+TRIUMF
+   - On the new PMQs: Aveen presented everything to Rick yesterday. 
+      - Rick had no major comments except for the extreme sensitivity of the steering on the magnet alignment.
+      - If middle PMQ is misaligned by even a mm, we can’t compensate for that.
+      - Need to work on a steering solution for that, as well as work on alignment very precisely for that. 
+   - On the review: are we talking about both sets of optics (weak and strong)?
+      - We can, everything else applies the same way
+      - Thomas is nervous about what we say to CNSC if we have two different sets of PMQs
+      - Need to describe the two different sets of PMQs and what their limits are
+      - Right now, Thomas doesn’t know what’s safe to run with those PMQs and the carbon foil. 
+      - Need to know what is the limit and communicate it to CNSC
+      - What Ethan would need to do to test this to get Thomas running limits he’s confident in:
+         - Implement weaker PMQs in Angela’s catch-all solution positions
+         - Then, per energy we want to run at:
+            - Adjust EMQ strength
+            - Run enough stats to get a decent idea of power limit.
+         - Maybe also work out a maximum current with tantalum foil and weaker optics, at whatever representative energy we want to test it at. Annoying though.
+      - If we know, for example, that we can’t use the Tantalum beam with the weaker PMQs, we need to implement that restriction in Controls so we can’t get away with doing it
+         - Usual beam loss monitors would stop it, but it’s “second line of defence” and we would want to not wait til we trip them
+         - Jan: need some interlock anyway because we don’t want beam while the target is moving, don’t want full beam power on the scintillator, etc
+         - Potentially just add this to existing work request
+         - Need to manually switch restrictions on and off as we change the optics
+   - Trigger update (Mike & Gabby)
+      - Weird result that the copper paddles are performing worse than the others, which is the opposite of how we think it should work. 
+         - Think the source might be positioned wrong, and/or big impact from having them on the bottom
+
+Simulation/David
+   - Negative results: ran simulation at higher energies but it hasn’t helped much. Stats still super low. 
+   - Tried lighter target? Yes. Didn’t help. Did work for Jan back in the day.
+   - Answer from PRad was not helpful
+
+GEMs
+   - The frontend APVs need power, which also feeds the output op amp. That power can come from the MPD or can come from something external. Is it from something external? If so you don’t want two power supplies on the same line [something?] 
+   - Look for either jumpers or solder bridges labeled with these two numbers, just make sure they are not connected. Should be “both open already”
+   - Will Ryan do this? Unclear
+
+For tomorrow’s review
+   - Kate to look for a room
+   - Circulate Aveen’s doc when there’s a version she wants people to read
+
+## August 7, 2024
+
+Kate chairing
+
+Computing
+   - Go check what’s there
+
+MIT
+   - Magnet is going to be shipped in next day or two
+   - Chambers shipping end of this week
+   - PEEK is in hand, working with Doug to figure that out
+   - Looked at the GEMs and focal points and whatnot, going to make a few modifications to allow the GEMs to sit right on top of the chambers
+   - Bellows we got isn’t going to work so going with an alternate design. 
+
+Reviews etc
+   - Optics review likely Thursday
+   - Stephi will check with Shaquille on getting the PMQ measurements done
+
+Stony Brook updates
+   - Nothing other than computers
+
+TRIUMF triggers
+   - A lot of problems we think we can’t fix ourselves, they are coming in on the TDC side. So going to try to extract info from Konstantin. 
+   - Weird peak shapes, calibrations don’t seem to be doing what they’re supposed to be doing. Gabby working on copper to non-copper and cable length comparisons, Karm and Angela working on wrapping to assemble the big paddles
+
+TRIUMF other
+   - E-linac still waiting for the motor, expected this week or next week. Then need electrical services to take a look, then install.
+   - Discussing diagnostic screens with Thomas. Can we estimate distance to camera from the model as we have it now?
+   - Gate 2 and 3 planning for 3rd week of September? Doug: that sounds good.
+
+GEMs
+   - Manju: working on optimising ADC threshold. Have taken cosmic runs with varying voltage. Now looking for what is optimal. 
+
+
 ## July 31, 2024
 
 Kate chairing
