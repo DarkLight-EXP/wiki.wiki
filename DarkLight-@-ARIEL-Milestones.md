@@ -3,8 +3,8 @@
 Links are to TRIUMF official records - need to have TRIUMF VPN activated to view.
 
 
-| Date  | Review | Document link |
-| ------------- | ------------- |
+| Date          | Review        | Document link |
+| ------------- | ------------- | ------------- |
 | Content Cell  | Conceptual design review  | None |
 | May 02, 2023  | DarkLight scattering and magnet chamber | [Document-242873](https://documents.triumf.ca/docushare/dsweb/Services/Document-242873) |
 | May 29, 2023  | DarkLight GEM detectors | [Document-242874](https://documents.triumf.ca/docushare/dsweb/Services/Document-242874) |
