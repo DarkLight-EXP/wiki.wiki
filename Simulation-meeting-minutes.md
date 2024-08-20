@@ -1,3 +1,51 @@
+## August 20, 2024
+
+FLUKA goals
+   - Ethan: maybe back from vacation
+   - Question about FLUKA viability - catch up afterwards
+
+Visa for Sid
+   - Going to want dates - blanket for November
+   - Needs letter of invitation with dates as whole month of November, and could add that it’s foreseen that he’ll come back from time to time throughout the experiment
+
+Questions from MIT
+   - Connections for BPM? -> Solved by photo
+   - Steerer model needed - extract in solidworks/step and send
+
+Discussion with MIT
+   - Putting regular PEEK in the positron arm and fancy PEEK in the 36 degree electron arm
+   - To send new design to Laura
+
+Win updates
+   - Want to look at events at edge of trigger
+   - Looks like the wrong momentum setting for the spectrometer
+   - Unclear what these are set for
+   - 10.6/30 and 18/30 should be nominal values
+   - Currently seeing 10.0 and 18.0 - adjust initial value to 10.6
+   - How many hits are at the edges? Not too many. Win showed bar 3 on the positron arm and the vast majority are fine.
+   - Request to Win: send us slides? Yes :) 
+   - Win and undergrad are working on adding plastic on edges. 
+
+Sid update
+   - Working on GEM tracking code with Jan
+
+David update
+   - Madgraph still not working well. Went up to 100 GeV in energy and went down in mass of target particle to electron mass, and neither of those gave us a result. Most events he’s gotten is 80 out of 100k. Took forever on the computer he’s doing the simulation on.
+   - On laptop, working on trying to figure out where exactly the problem is, separating out the different diagrams to see what happens. I.e. is it Bethe-Heitler that is the hard part?
+   - Last thing he can try would be do it as a collider experiment (not fixed target), but then we can’t generate something comparable.
+   - Is there something else we are just doing wrong? Maybe?
+   - Jan: make the cuts bigger? David: already very big.
+   - Jan: if there’s no cuts the full phase space should be allowed and everything should be accepted.
+   - Play with this more? David showed us cuts: 
+      - Play with theta definition? 0 to pi? Try 179. Could be calculating a cosine and going back to zero, or something
+
+Need to validate that we have correct energies etc between generators and simulation
+Win had to go up to 11.5 MeV to get the tracks properly entered
+Bishoy can think this through with Laura
+Validate energies
+   - TODO Laura, Bishoy, and Win when Laura gets back
+
+
 ## August 13, 2024
 
 GEANT updates
