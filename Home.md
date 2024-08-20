@@ -10,7 +10,7 @@ Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by t
 
 Link to current SolidWorks model of the experiment: [DropBox](https://www.dropbox.com/scl/fo/20mcd4xknkni5z7eaiurs/AJ6WerqBvkqZLg3yKBrmKuc?rlkey=ixi1gzrkpahnu9ye87z2bf4ex&dl=0)
 
-[[Milestones (needs updating)|DarkLight-@-ARIEL-Milestones]]
+[[Milestones and reviews|DarkLight-@-ARIEL-Milestones]]
 
 
 ## Meetings
