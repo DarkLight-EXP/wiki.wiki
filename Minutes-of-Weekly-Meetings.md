@@ -2,6 +2,58 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## August 21
+
+Kate chairing
+
+Jan update
+   - Computers still stuck
+
+MIT
+   - Ernie
+      - Magnet is so beautiful and smooth
+      - Coils in a separate box, they’ll put it together
+      - Lovely shade of blue
+      - Ernie is really happy with them
+   - Jim
+      - Vacuum chambers: dipole chambers are in and need leak checking
+      - Working on PEEK; will then pump down and leak check
+      - Scattering chamber: still going back and forth but it’s still really tricky. Hopefully this gets resolved in the next few days.
+      - Just sent the stands out for manufacture
+      - Steerer is the only thing still needed for the model
+   - Question to Doug P:
+      - Has to be a bellows in this beamline someplace; where does Doug want it?
+      - Might be worth a separate meeting with Doug involved
+   - Discussion about making the PMQ beam pipe sections
+      - Doug thinks there’s an advantage to having a single institution do all the beam pipes, rather than doing it here. Risk of there being a mismatch if two different institutions do them
+      - Jim says that their welder is busy and anyone that is a competent shop should be able to do them. And if we can put a bellows in there then so much the better.
+      - Clamps: Chris said they had clamps at Bates. Ernie’s design. 
+      - Doug’s worry is just having everything absolutely right.
+      - Doug will fill in Ernie and Jim on what this needs to be - with set screws etc
+      - Information to collect and send in advance of integration meeting
+         - ID and OD of magnet, along with drawings, beam pipe. Use non-magnetic vernier calipers to measure it
+         - Beam pipe - proper measurements, and example
+         - PMQ locations for the commissioning design to Jim - TODO Aveen
+         - Mike to ask machine shop at UBC - all they basically need to do is weld 2 flanges onto a stainless steel beam pipe. Ernie could call them if need be.
+         - Need Doug Preddy for the meeting.
+      - TODO Kate: measure things in real life
+
+GEMs update
+   - Michael is out of Argon
+   - By end of Sept, have to vacate user lab at LERF. No other space at JLab so have to relocate.
+   - Hopefully final two GEMs will be ready to ship at that time too, so they can send them then
+   - Planning to set something up on campus, have some space there
+   - Expect further cosmic ray tests, varying parameters and finding better working point for HV
+   - Want “quasi-efficiency” maps out of the GEMs they have
+   - Should coordinate coming to TRIUMF for setting things up
+   - Mike: what is the final decision on the cables? 90 degree connectors? Lighter cables? What do we have to install and support?
+      - Michael worried about adaptors messing up signals, would prefer cables with angles included
+      - Mike: can you buy and test some of these cables?
+      - Michael: yes could do that
+      - Doug: yes. There should be short cables on the order of 2 or 3 feet that connect to the detector in situ and then connect to longer cables outside the shielding box
+      - Michael might be persuaded to buy something and test this
+   - Doug: buying cables with a 90 degree bend reduces number of connections compared to adaptor or cable
+
 ## August 14
 
 Jan chairing
