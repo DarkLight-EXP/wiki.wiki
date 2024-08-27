@@ -1,3 +1,46 @@
+## August 27, 2024
+
+PMQ mounting discussion
+   - TODO Kate: figure out how circular this is
+   - Jim: how much movement do we need while aligning this?
+      - How well do we align our beam pipe? Doug P: usually try to get it to around 250 microns. But on just a straight beam pipe we don’t usually worry about it so much. On this one, because we’re trying to do the quads, we would really spend the time trying to get it right.
+      - What Doug’s worried about is if the flanges are off or the vacuum boxes are off
+      - As long as we have the triplet properly aligned we can compensate somewhat after that. 
+      - Fast to adjust not important; stable is important
+   - 10% smaller beam pipe? Maybe?
+      - TODO Kate ask Thomas
+      - Challenges: 
+      - TODO: test out how well we can align right now, with some shims on a piece of beam pipe. If we actually need more space, and we only need a mm or so, we can look into the smaller pipe
+         - Doug will talk to Marco
+   - Where are we at with the model?
+      - Jim’s working on it
+
+Mapping the magnetic field in the spectrometers
+   - Needs to be done at TRIUMF
+   - Ship in 3 weeks ish? Ernie: not sure
+   - Can we map them in vertical position or do we have to lie them flat?
+      - Doug P: difficult to get all the way through. Putting them flat is easier. 
+      - What are we measuring? B vs I, or map the entire surface?
+         - B vs I, MIT can do with a hall probe before they send it
+         - Then spend the time to do a 3d map of the whole thing. MIT has no capability to do that
+         - Doug P is a bit concerned about overall length, fringe fields, etc
+   - Can vacuum chamber go in without splitting the magnets? Should be OK.
+      - Ernie isn’t sure. Jim isn’t sure
+      - Jim to look at it tomorrow, and they can test it there. To be answered. Would have to feed in from the top, for sure.
+      - Tie bar on the magnet comes out, so should be fine.
+   - Map it when the magnet’s horizontal, and without the vacuum chamber in it. 
+   - Power to magnets while testing:
+      - 12 weeks from when they ordered the power supplies, which was around last month. So it’ll still be a while. So we need something else we can use. 
+      - Power supplies: interface bus changed but not voltage and current
+      - Less than 20 feet from power supply to magnet, when testing. So Ernie will tell us what we need. Can run local mode.
+      - Doug H: should be tested up to equivalent of 25 MeV. Ernie can give us equivalent for current to test at for 10, 15, 20, and 25 MeV. 
+      - Ernie to give Doug P the currents to test at. 
+      - Doug P thinks we can borrow a power supply without too much fuss
+   - Water: available in both the tents where we might use this. Should be set.
+
+TODO Kate:  add these various mappings to the integration checklist
+
+
 ## August 13, 2024
 
 Discussion of alignment and PMQs
