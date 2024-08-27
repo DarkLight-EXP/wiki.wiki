@@ -1,3 +1,46 @@
+## August 27, 2024
+
+Meeting schedule
+   - Kate TODO: send Newdle for both meetings for the new term. Be sure to start at 8 am Vancouver time in options
+
+Stony Brook update
+   - Issues with GEANT code - doing weird stuff on WSL where the field file doesn’t load or else uses 13 gigs of memory (??)
+   - Win is seeing memory issues on a Mac too
+   - Laura verifies re-downloading the file and checking it is correct
+   - This looks like the problem. Laura walking him through fixing it
+
+Jim
+   - Showing new horseshoe-shaped PEEK design
+   - To send file to Laura for testing - Jim would like to know if it could be less deep
+
+On the SAR
+   - First draft to go to Roxana, Roger, Jon today
+   - Still outstanding is table of maximum allowable current for 30 MeV on Ta, 10 MeV on C, etc so we can include it
+
+David updates
+   - After all these tests, still no solution moving forward.
+   - Concluding that MadGraph is not suitable for this job.
+   - Going to do now: write a doc with everything we’ve tried (thank you!); add comments and put on git
+   - Went over MainzGen again. Kinematics code is correct; problematic part is xsec code. So the thing we would need for a cross check is cross section code. Madgraph could do this; other options are few. 
+   - Waaaah
+   - (Kate still confused about why Ben’s had decent stats. Compare?)
+
+On the momenta selected for the GEMs
+   - Numbers-wise, what’s being selected peaks slightly higher than we have the arm set to. Tracks mostly in 11 to 12 MeV range
+   - However, after weights, the distribution does peak in the middle - so likely difference is that the visualisation of the tracks is unweighted but the averaged distribution that peaks at 10.6 is weighted
+   - Nonetheless, with this at 10.6, are the tracks inside acceptance? Win will show us
+   - TODO Laura and Win: need to be applying the weights in the Cooker outputs
+
+Magnets to be shipped to TRIUMF in the next ~3 weeks
+   - Can we map the magnets when they arrive?
+   - Yes, likely, but we need Thomas/Stephi/Marco/Shaquille to do it. Stan wants to help. Get Stan and Stephi to coordinate?
+   - When they ship the magnets, Ernie has volunteered to come out to the magnets to help with assembly. 
+   - Power supplies are not going to be the final ones. Not shipping power supplies. 200 Amp power supply, 20 V on short cable (yikes, need to find)
+   - Need hooked up to water for testing as well (yikes)
+   - Do we need the stands? I don’t know
+   - TODO entire TRIUMF team
+
+
 ## August 20, 2024
 
 FLUKA goals
