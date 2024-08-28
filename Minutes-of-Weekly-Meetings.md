@@ -775,6 +775,53 @@ TRIUMF trigger news
    - Two matching paddles and going to do a few runs with them to see if the data looks as expected.
    - Have a time of flight run going on now with 15 cm gap
 
+## March 20, 2024
+
+Doug/MIT
+   - Everything is fully ordered. Jim or Ernie can comment on delivery
+   - Magnet: Buckley has a design engineer assigned to it, they have the PO in hand, etc. Iterating to try to minimise machining time there.
+   - Jim, Joe, and Doug went over the shielding requirements. Related Ethan’s inch of lead and poly around the chamber. Leaves just a cm of lead around the GEMs, and it can be just L shaped. Seem OK with it.
+      - Joe is busy with another project now and won’t get to it til April
+      - Stands have to support scattering chamber plus lead. Rearranging.
+      - TODOs MIT: finish figuring out what you want the stands to look like
+      - TODO think about cutting away lead
+      - TODO Kate and Mike: Look into getting lead shielding made
+      - TODO Kate and Mike: Look into getting stands welded
+   - Stand design also pretty simple but we might need to get it done here
+   - Richard found 3 cavities at JLab. JLab would welcome scientific collaboration. 
+      - TODO Kate: follow up with OK next week to see his thoughts and if he replied to Andre
+
+Beam optics
+   - Laura and Aveen working on this last week. Found a bug in C code that they corrected but the improvement was minimal.
+   - What Aveen is waiting on now is that Stephi and her need to work out where the diagnostic elements are going to go
+   - Need to be sure everything fits and then they can send off the final optics
+   - Ethan: what’s going to be on the beamline?
+      - Aveen: before we started FLUKA there were diagnostic elements integrated.
+      - 2 BPMs, diagnostic box with fast wire scanner, steerers etc.
+   - Just got updated field along beam axis from Xiaxing and going to check that too, but should be OK
+   - Degree of focusing at 29: Thomas did not express an objection
+   - OK from 27 to 31. Aveen will add 32
+   - Massive over-focusing at 10 or 20 without target.
+      - Aveen has a list somewhere
+   - Doug: could do carbon targets first, with just thin windows on the exit ports and use sodium iodide detectors to start measuring elastic and inelastic scattering from carbon.
+   - Ernie has seen, and has in his files, adjustable PMQs. 
+      - TODO: can Sabr make one that’s variable? Bob Lown would know. Ernie’s never seen one in person
+      - https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=2295e15a6b739ed2687d77c497c93363d3b3dedb
+   - Aveen: 
+      - Finish study with high power.
+   - How do we commission this experiment? Order of what we do, targets, experiments?
+   - TODO Kate: give co-op student to Aveen
+
+GEMs
+   - Manju showing some diagrams of latching mechanism
+   - Needs discussion with Ryan et al
+
+Ben on the triggers
+   - Mylar looks better than Tedlar. Ben is making a third setup so we can compare mylar to mylar. Looking at switching around TDC cables to see whether behaviour follows cables or follows the physical setup.
+   - Know we get more pulse height from mylar, and the timing resolution is partly determined by rise time.
+   - Mike: why do we need a second one?
+
+
 ## March 13, 2024
 
 Chairing today: Kate
