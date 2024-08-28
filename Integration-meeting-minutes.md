@@ -194,3 +194,44 @@ Task for Angela
    - Needs to work for Thomas and Shaquille(?) Thomas will set up a time. 
 
 Wait and see what information comes of that first
+
+## April 17, 2024
+
+Doug: want to outline all the bits and pieces that need to be put in place and who is responsible for which parts.
+Doug says he will document a lot of this stuff.
+
+Target chamber
+   - Stick with the three openings on the ladder
+   - Want: 1 micron tantalum and 1 micron carbon. All at TRIUMF. So when assembly is dismounted those need to go in
+   - Two windows at beam height looking at the target in position. One is designed to be optical viewing port and the other is thermal. Question to Jim: are the ports on the target chamber we currently have the same size as the ones on the new chamber?
+      - Flange dimensions on new chamber: 2.75 inch OD. ID: 1.37 inch.
+      - Flange dimensions on old (currently installed) chamber: identical.
+   - Conclusion: Doug would like us to reuse these. We are not convinced that this is the most sensible way to do this, but he seems to be sure it is.
+      - Ernie and Jim agree with me that it is easier to just buy new windows and install at Bates. Will do.
+   - Do we need to take it out? Or can it actually be done in place? Follow up with controls guy.
+   - TODO Kate and Stephi: get hold of camera/box
+   - Controls: being handled by TRIUMF. 
+   - Camera: being handled by Stephi
+   - Thermal: would be handled by us. And has to go on the port that’s near the wall.
+   - We’ll put in the button monitors for the BPM when it arrives.
+   - Pipes to the dipoles will be blanked off just upstream of the bellows
+   - Doug wants a thin window on the ends of the arms until we get the magnets. Jim will take a look
+
+   - Question about gauges: can we borrow it from TRIUMF or do we have to buy one?
+      - Buy them, but email Dimo for part numbers first
+      - Assuming we can order these gauges, or TRIUMF sends a pair, do we need a controller? Jim: yes. TODO Stephi follow up and find out.
+   - TODO TRIUMF: figure out cables for gauge controllers as well as magnet power supplies
+   - They will make the stand
+   - TODO TRIUMF: make the shielding; need design from MIT first
+
+Integrating diagnostics etc into beamline
+   - Who should Stephi send things to? Joe.
+   - Joe and Jim will retry opening the step file; it’s very large and slow
+   - Stephi: considering that when we order the new PMQs 
+   - Ernie: won’t work to wrap in mu metal as a field shield. The mu metal will saturate really quick.
+      - Confirmed to Ernie that the stray field is problematic
+      - Ernie: could we add some steel to the yoke, maybe
+   - Jan: not necessarily linear if you have saturation effects; should we retry at the right field?
+   - Kate: we actually need to run at 30 sometimes though
+   - Ernie: if we make the matrix out of something magnetic then Sabr probably won’t be able to get the magnets into it. But ask them.
+
