@@ -2,7 +2,50 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-## August 21
+## August 28, 2024
+
+Jan chairing
+
+MIT
+   - Ernie shares his magnet slides
+   - Chamber can go in while magnet is assembled, with a little wiggle room on the order of 2 mm
+   - Have to look for a decent place to put the hall probe. Has reasonable place to get it in.
+      - Jim/Doug to comment on where these could go? Sticking down in the back somewhere?
+      - Jan: can’t we stick them in in the inside bend? Ernie: no, there’s not enough space
+      - Some debate about whether it’s actually needed or we can do adequately just by monitoring current - think that’ll do since they will be properly field mapped at TRIUMF
+   - Still need things that involve Joe/Jim
+      - Chamber modification
+      - Stands for GEMs
+      - Stands for shielding around the GEMs
+   - Discussion about the distribution board location
+      - Jan: why can’t you just glue it to the magnet
+      - Idea seems to be that we can just glue it on somewhere after the fact
+   - Brackets for the GEMs and triggers
+      - Ernie wants to decouple the questions of holes in the magnet vs stand design. Can Ernie just give some hole positions and Joe works from there? Yes.
+      - Doug back to the GEMs: make it slideable
+      - Jim and Joe to discuss directly
+      - Various discussions of the details, but it seems doable
+
+TRIUMF triggers
+   - Konstantin seeing weird things in the TDC data when studying dark noise
+   - Student co-op terms ending, so probably final assembly to be done by Gabby, Laura, Kate, Mike
+
+Other TRIUMF news
+   - Motor arrived from the company, but the interface is wrong and they don’t know why. Manufacturer seems confused about what they sold us the first time. Cryo working on it to see what can be done.
+   - Follow up on meeting with Oliver and JLab
+   - Comptuters: 9 boxes here, 1 appears to have been sent back.
+      - B&H seems to have selected different brokers for different packages, which is weird
+      - TRIUMF people to assemble with Jan on zoom
+
+Sim news
+   - Working on positioning for triggers and stuff
+   - David has determined we will give up on Madgraph
+   - Discussion of G4: does Mike need updated plots?
+      - Yes please if it’s not a big job. So that would be 10.6 and then applying the weights in the histograms. That should be correct.
+
+Close-out: goodbye to the summer co-ops!
+
+## August 21, 2024
 
 Kate chairing
 
