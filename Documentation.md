@@ -1,3 +1,13 @@
+## Formal TRIUMF documents
+
+Safety Analysis Report
+
+Commissioning plan
+
+Experiment top-level requirements
+
+Beam requirements
+
 ## Safety and shielding
 
 [ARIEL facility safety report](https://github.com/DarkLight-EXP/wiki/tree/main/reference_documents/ARIEL_facility_safety_report.pdf)
@@ -12,6 +22,8 @@ Aveen's optics design note - add public version once final edits reviewed
 Note that the optics model file does not seem to preview correctly in Git, but seems to be fine if you download it.
 
 ## Reviews
+
+For more, please see milestones page.
 
 [[DarkLight @ ARIEL Milestones|DarkLight @ ARIEL Milestones]] - 20220601 - Richard Milner
 
