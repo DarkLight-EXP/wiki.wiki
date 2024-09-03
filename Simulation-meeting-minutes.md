@@ -1,3 +1,19 @@
+## September 3, 2024
+
+Laura/TRIUMF
+   - Got the PEEK in
+
+SBU
+   - Some library path issues with Giant
+   - Bishoy anticipates an update next week
+
+MIT
+   - Bates engineers have assembled dipole 
+   - Going to have it up here “by November”
+   - Ethan ran FLUKA. Quick summary is that under all conditions in which DL plans to run (Carbon target a range of energies from 10 to 30, Ta from 27 to 30), there is no current that would cause a radiation hazard that wouldn’t also put more than 10 kW on the dump. Last thing to check is 27 MeV Ta but given that everything else has proven to be safe it should be too
+   - Goal: schedule safety review by end of this week
+
+
 ## August 27, 2024
 
 Meeting schedule
