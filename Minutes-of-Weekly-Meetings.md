@@ -2,6 +2,37 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## September 4, 2024
+
+Doug chairing
+
+- Large number of people currently attending meeting for collab with JLAB for 50 MeV upgrade
+
+MIT
+   - Have magnets at Bates, Ernie has powered them to low current to make sure they work. Will put more current on and measure field to verify that things are good. Need to properly connect current leads to magnets and get water cooling (only to 25 A so far).
+   - Scattering chamber: Waiting to get a quote from Ancorp for modification to upstream beamline going into scattering chamber. Needs to be shortened so we can put bellows in. Otherwise ready.
+   - Vacuum chambers are good to go besides some holes that still need to be drilled.
+   - Power supplies for magnets may be delievered at the beginning of September.
+
+Simulation
+   - See sim meeting notes. Laura gave brief PEEK update (new design has largely mediated the issue of the electrons entering the PEEK and then coming back out and into the GEM, are now seeing more exiting the back of the spectrometer like on the positron side. Adding some lead at the back of the spec arm in G4 to see of this helps).
+
+Hampton
+   - Got new gas bottle so will hook the GEMs back up to ArCO2.
+   - Michael is shopping for angle connectors.
+
+Thomas
+   - Rumour has it they got an adapter for the motor to the He compressor
+   - Doesn't have all the details, but may be able to cool down this week
+   - Installation plans: going to try to install as much as possible before breaking vacuum to give as much time to run beam as possible
+   - Doug: there is a meeting on Friday to review the electronics hut design
+
+Stonybrook
+   - See sim minutes
+   - Doug: did Jan figure out the missing box of computer parts? We’re not sure.
+
+- Discussion about power supply for magnets (Ritu and Doug): does it make sense to wait and send everything together? Probably not, but would be good to test the magnets with the power supply will actually use. Ernie is working on getting a more exact time frame from the company (but the current estimate is sometime this month). 
+
 ## August 28, 2024
 
 Jan chairing
