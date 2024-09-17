@@ -1,3 +1,21 @@
+## September 17
+
+Laura
+   - Worked on MainzGen throughout last week to get the updated sensitivities etc
+   - Found bugs with David’s implementation but seems fixed up now. Going to push changes and keep working on plots.
+   - PEEK in progress
+
+Bishoy
+   - Moving away from xml basis for cooker config
+
+Win
+   - Still working on resolution study but has some preliminary results to show
+   - Generated histogram looks weird - wide and peaked on the left hand side
+   - Still using the text file as input here, maybe there’s a bug in it?
+   - Need to generate delta-function style masses in the generator in order to get accurate assessments of resolution here
+      - For now not including detector resolution effects - requires e.g. progress in GEM sim, which can be done but needs more time
+
+
 ## September 3, 2024
 
 Laura/TRIUMF
