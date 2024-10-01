@@ -70,7 +70,7 @@ Win
    - Need to generate delta-function style masses in the generator in order to get accurate assessments of resolution here
       - For now not including detector resolution effects - requires e.g. progress in GEM sim, which can be done but needs more time
 
-## September 11, 2024
+## September 10, 2024
 
 Gate review
    - Discussion of to-dos before Friday
