@@ -2,6 +2,49 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## September 25, 2024
+
+MIT
+   - Magnets are almost ready to ship, are being crated. Should ship out Friday or early next week. Will send bill of lading when they have it
+   - Might have solution for bellows. Joe is looking into it. Will have update next week.
+   - Jim has beamline, would like to go through with Doug Preddy just to make sure we don’t need to add bellows or anything. Question on whether the table for the diagnostics box is fixed: yes. EMQs can slide in z, we just have to drill new bolt holes. 
+   - Doug P. will get the as-builts for the table and give to Jim. 
+   - EMQs may be hanging off table, will have to check.
+   - Mike: have changed to a t-channel on the trigger supports, instead of threaded rods. May require change to frame mount. Joe: will cut into space we have to mount support. Discussion follows, it should be fine? Also some discussion about the HDMI cable holders and frames, discussion being taken offline.
+
+SBU
+   - Jan shows the current model for the retention ring for the PMQs. Can start producing them now.
+   - Stephi asks about material: PLA plastic, insets are brass or stainless steel. 
+   - Jan will print a couple and send to TRIUMF so we can see if they work.
+
+TRIUMF
+   - Bad news: scintillators are aging much faster than we thought they would. A lot of crazing.
+   - Jan: saw the same thing in MUSE. From mechanical stress.
+   - Saw fingerprints as well as crazing. Only one end out of four scintillators were bad, but otherwise didn’t affect the timing too much. In the process of producing new paddles. 
+   - Temperature in the ehall? Room temp. not extra humid
+   - Polishing material? Possibly aluminum nitrate, but will check tomorrow
+   - Scratches go from left to right, Jan would expect mechanical stress to go other direction
+   - Jan: could try flame polishing them. Wouldn’t try it on something that is still working, but worth a try otherwise.
+
+Hampton
+   - Ryan and Manju at a conference
+   - Taking more cosmics data with existing cables, and are working on comparing with the longer cables
+   - Ryan had some initial results, but had some read out issues, working on getting a good baseline
+   - Should have by end of next week.
+   - Jan: do we really need to 90 degree connector? Haven’t found a long cable with the 90 degree connector on them. 
+   - Fans? There should be some airflow over the APV cards and heat sinks on the power regulator chips. JLAB operates with the heat sinks but with no fans. Since we’re building inside a box would maybe be a good idea?
+   - Mike: maybe share setup from JLAB? 
+   - Taking discussion offline
+
+## September 11, 2024
+
+TRIUMF
+   - Mike: KO rewritten FPGA code and is relatively happy with it. Using 2 registers in the same channel of the FPGA rather than measuring leading and trailing edge separately. Not sure it made a difference in the res. One end of one counter has wider distribution, took it apart and it looks fine, so not sure what’s happening. Getting ready to put together all eight paddles.
+   - Measured minimum length up on the roof blocks from rack through access hole down to detector is between 16 and 18 m of cable needed. A 20 m cable would work.
+   - 10% attenuation in signal along cable. Need efficiency loss per metre. Michael: GEMs have strips, charge blob is a few mm wide so hits a few strips, this introduces redundancy so signal amplitude will vary, efficiency should not be immediately affected. Jan: What goes over the line is the analog charge of the 128 channels, if signal cable is longer may have cross talk between channels. If there is cross talk then he recommends we don’t do it. Michael: will not effect neighbouring strips. Cross talk will pop up elsewhere, can be suppressed in analysis. Jan: Can we talk over 20m with the APVs? Depends on the room, won’t mean anything if we test it at LERF. Jan suggests we go away from the full size hut and then have a smaller hut with shorter cable. Michael: had a similar problem at LERF with the I2C, they had to outsource it. Could have a device closer by to do this that is radiation shielding. Thomas: can we just add shielding around the cable? Jan: more shielding won’t help with length, if there’s noise it depends. Mike: we could test this in the hall if we have beam. Thomas: should have high E beam by the end of the month. Three action items came out of the review, if we have responses to these then we can adjust strategy. These need to be communicated to collaboration once all answers have been collected. Need to understand what we lose if we double the cable length. Jan: Unquantifiable risk, and need something to say that if we go outside and we need something small then we can build it. Also not just the GEMs, hall probes too. Also need to think about grounding. Thomas: Electrical has different grounds on site, should be fine. Still could be a problem, and cannot have connection to beam pipe. Collaboration needs to write down special requests including the grounding and access, extra cable shielding. Michael: has 75m cable that they have run with before and it worked. Going to do some tests, attenuation and cross talk (could try with source). 
+   - Michael: got lab space extension. VME crate is defective, won’t turn on. Borrowing one. Do not have a running system right now. Working on it. Jan: priority right now is I2C test, wrap it around something with noise. Need to give minimal size for a small crate in the hall as a fallback. Should try to get upstairs, and if it’s not working we move it downstairs. Mike: would need new cables if we moved. More discussion follows, some offline discission will follow. 
+   - Hall probes cannot go in hut, will need a little hut beside the detector. Two sets, one for each spec.
+
 ## September 4, 2024
 
 Doug chairing
