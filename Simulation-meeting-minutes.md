@@ -1,4 +1,4 @@
-## September 17
+## September 17, 2024
 
 Laura
    - Worked on MainzGen throughout last week to get the updated sensitivities etc
@@ -15,6 +15,30 @@ Win
    - Need to generate delta-function style masses in the generator in order to get accurate assessments of resolution here
       - For now not including detector resolution effects - requires e.g. progress in GEM sim, which can be done but needs more time
 
+## September 11, 2024
+
+Gate review
+   - Discussion of to-dos before Friday
+   - Laura has added beam spot to G4
+   - Need by Friday, so will use current MainzGen samples and see how affects mass resolution
+   - Laura is having issues with MainzGen updates. Central momentum code is not returning the right value and unsure why.
+   - Jan is unconvinced the kinematic changes are correct, wants to run with old files for the gate review
+
+GDML updates to G4
+   - Helpful for translating hits to the global frame
+   - Example is in the trigger digi code
+   - Available geometries are in Geometry.h
+   - Win will add example of local to master to trigger code
+
+PEEK
+   - U channel works better if shielding can be applied or trigger can be moved a bit
+   - Jim is hesitant to say we can put lead on there, magnet will tip over
+   - On a time constraint, need to finalize
+   - Tables as designed will not let it tip, but can’t make tables bigger because of camera boxes
+   - Laura will run sim to see how little lead we can get away with
+
+Other
+   - Xiqing has new field map. 60 turns instead of previous, current now 200 not 225 A. Magnets are capable of higher field. Scaling factors will need to be updated.
 
 ## September 3, 2024
 
