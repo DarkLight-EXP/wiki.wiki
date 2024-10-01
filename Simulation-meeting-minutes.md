@@ -1,3 +1,33 @@
+## October 1, 2024
+
+Laura updates
+   - Has 13@30, looks like we need ~2000 hours at the moment
+   - But doesn’t have properly optimized central momenta, and this is 30 not 31
+   - Also not updated mass resolution
+   - Jan: used 125 keV as 2 sigma, not 1 sigma, when he was doing it
+
+Win updates
+   - Results similar to last week for mass resolution - looks small
+   - Need to check field modelling, GEM position
+   - Other than that, what we are seeing is a factor 4 improvement
+   - Studies of energy & beam spread impact on mass resolution:
+      - +/- 1% sensitivity in momentum has essentially no impact on mass resolution, but does change mean value by around 0.05 MeV
+      - +/- 0.4 mm in beamspot size has basically no impact in x; increases mass resolution by around 4 keV in y (still fine)
+   - Talking to Thomas about how much we expected it to fluctuate and he said 0.4 mm was a worst case scenario
+   - Impact of energy precision is only in calibration - if we get calibration right, the rest scales
+   - Happy with asking us to give the energy to 100 keV precision
+
+Ethan update
+   - Jim asked for extra FLUKA with varied GEM shielding, happening now. Trying front face but not sides at the moment
+   - Investigating lead wrapped beam pipe rather than box around GEMs which was an original Chris idea
+   - Haven’t heard anything from Roger since last week
+
+Bishoy update
+   - Just continuing along
+
+Sid update
+   - Tracking progress: made a plugin but having trouble setting up the header files. Going to talk with Win to get help after the meeting.
+
 ## September 24, 2024
 
 Ethan
