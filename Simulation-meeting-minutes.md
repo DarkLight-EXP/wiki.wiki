@@ -1,3 +1,28 @@
+## September 24, 2024
+
+Ethan
+   - SAR sent off to rad safety people and waiting to hear back from them
+   - Kester is anxious for us to be done, waiting on rad safety so hopefully that’s some pressure
+   - Beam profiles sent off to Aveen
+
+Sid/Tracking
+   - Do we need tracker?
+   - Need to know angles, probably don’t need MUSE tracker
+   - Keep same output class structure, don’t need all the minimization stuff.
+
+Win
+   - See slides on git
+   - Why x doesn’t make it worse, 2 angles and left right into the spectrometer, can’t do up down because of the optics. 
+   - Would this generally be true for any dipole? Yes.
+   - Conclusion: doesn’t really hurt us, only increases from 29 keV to 32 keV
+   - As long as we know what it is, we’re fine don’t want BPM to go away
+   - Laura todo: ask accelerator people what the expected fluctuation is
+   - Old fit was worse due to the bug in the previous code, the new fit is higher order, and the new field seems to be more concentrated
+
+GEM
+   - Currently outer layer in the simulation is aluminized mylar, think it is actually Kapton. Will verify and change.
+   - Doug: it is Kapton 50 microns.
+
 ## September 17, 2024
 
 Laura
