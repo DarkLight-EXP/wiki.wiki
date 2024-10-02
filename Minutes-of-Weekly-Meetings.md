@@ -2,7 +2,67 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## October 2
+
+Kate chairing
+
+Stony Brook
+   - Ring clamps printed and in the mail. Sending it to my apartment.
+   - Ethan: running some simulations for Jim regarding GEM detector shielding; takes a while though so it’s just puttering away
+   - Win: nothing beyond what we discussed last time
+
+TRIUMF - triggers
+   - Gabby: keep polishing, keep gluing, etc until they’re all done. Then the scintillator shop will give us old crazed scintillators that we can try to fix with fire etc to see if we can prepare better backups.
+   - Cable lengths: Konstantin away til tomorrow. Mike has a 20 m cable we can use to test i2c as well as 20m twist and flat, so we have the materials for testing (and actually enough shielded twist & flat to do the full distance) so we just need to actually try it out.
+      - Haven’t tested a 20m twist & flat, but no difference between short and 15m, so won’t be a big deal for that
+      - I2c is the bigger worry, but KO could put a raspberry pi down by the detector so we just move right away to ethernet. Needs to be shielded but should be easy cause it’s so tiny
+      - Jan posted overleaf link where we started writing text about the hut question: https://www.overleaf.com/1185154867tzfytwfmsgrq#661dbd 
+   - Still need to do 
+   - Ordered all the parts we need to assemble the plastic holder
+
+Hampton University
+   - Last week, reported clock phase had to be tuned for the new time delays. Done; Ryan took some cosmics runs and looked at them. Noisier and lower amplitudes than before, and latency also had to be adjusted because the cable length is significant for that. Had to be moved by ~ 50 to 75 nanoseconds. More data to be taken
+   - Also have long cable for i2c, yes? Yes: replaced all 6 long cables with 20m cables. Configuration and readout still works fine. Haven’t tested any gains with the oscilloscope yet; it takes some time.
+   - Also a question about low-voltage supply
+      - Really need a 4-wire power supply. Don’t have that now, but they are not that hard to get.
+      - Michael requests source from Jan; Jan will do
+      - How much current? Couple of amps. For full thing, say 20A total. Jan: that’s a lot.
+      - Laura: one GEM she has set up is drawing about 2A at 5V but spikes when you turn it on, since it depends on what it’s drawing at the moment
+   - Other caveat: running out of time with the availability of the lab space. This morning tried to ask for another spot they can use but not making a lot of headway. Can move things to Hampton but it’s harder.
+
+TRIUMF - e-linac
+   - Starting to cool down today! Everything seems to be fixed! Wheeeeeee
+   - Question is how the beam will look, but will be 1.5 weeks before we’ll know.
+   - Any update on PMQ studies? Can tell Laura how to do it if it’ll save time. 
+      - Have not done it yet. Laura will be around all day if Thomas wants to follow up with her.
+
+MIT
+   - Just about to ship the box of magnets
+      - Doug H wrote to Ann and said we are shipping these temporarily to TRIUMF, that MIT will remain the owners, and eventually it will be returned to MIT. Valued at $6500 total. Also told her to talk to MIT insurance and give their true value at about 10x that. 
+      - MIT will insure it. Do not accept insurance from Watchpoint. They are sorting it out.
+      - Shouldn’t be anything we need to do on our end to make import go smoothly.
+   - Mike shipped bellows - tried to do it on Friday but they were sent on Tuesday in the end thanks to TRIUMF bureaucracy. Seems to have gone by land … not sure why.
+   - Jim showing latest model
+      - Has camera box on the chamber in the model!! Just need to get distance from target to opening of box and we can pass that on to our diagnostics guy. If we can turn a corner we can get way closer but it seems diagnostics prefers straight line …
+         - In straight line, distance to target is about 55 cm. Could gain another 5 to 10 cm by trimming corner of the box.
+         - TODO: Stephi to check with Victor
+      - Downstream end: Doug P heading down to finalise measurements this morning right after meeting. Once everything is totally confirmed, Jim will finish connections and make drawings!! Wooooooooooooo
+   - Question about distribution of labour for spool piece making
+      - We are still deciding what needs to be done and by whom
+      - We need up to five spool pieces and need to figure out who is going to make them:
+         - Two pieces holding PMQs, otherwise identical
+         - Long piece with the BPMs
+         - Short simple piece connecting chamber to camera
+         - Short piece in between the two long pieces, with bellows - MAY BE REUSEABLE
+      - Doug P to check what we have already. Will make list of supplies available. 
+
+Simulations
+   - Laura running with lead in back of electron arm
+
+
 ## September 25, 2024
+
+Jan chairing
 
 MIT
    - Magnets are almost ready to ship, are being crated. Should ship out Friday or early next week. Will send bill of lading when they have it
