@@ -1,3 +1,114 @@
+
+## October 3, 2024
+Lead in back of spectrometer
+   - Laura sent updated file to Jim; Jim thinks it looks fine
+   - As long as it’s under 100 pounds it should be fine
+
+Jim update
+   - Bellows will arrive next Thursday
+   - Waiting on info from Doug Preddy
+
+Stephi update
+   - Get rid of BPM between EMQs and replace with isolation valve
+   - We do have a spool piece we can cut up that has a BPM and bellows in it
+      - Piece is 20 inches long
+   - Doug Preddy thinks we can use existing pipes as they are.
+   - Jim can try to reuse pieces we have. If it works great, if not we cut it up and reuse pieces
+   - TODO Kate: find soldworks for valve and get it to Jim - done, he has it
+   - TODO Doug P: send dimensions to Jim for table and location as soon as possible
+
+Ethan
+   - Might be able to reduce shielding around detectors!
+   - Steel itself of the magnets offers some non-negligible shielding
+   - Might need to stick some more shielding in in real life though. Front of spectrometer shielding won’t be as good as it is in the model, and there are some weird pieces in real life around the bottom of the detector shielding at the front. 
+      - We should try to increase shielding at front of detectors for safety. Make some inserts under the brass piece to increase frontal shielding
+   - However, can probably remove edge shielding. Concern about back scattering from wall into positron detector seems not likely to be an actual problem.
+   - Jim: work up a preliminary model and after we have some data we see what we have to do
+
+SAR shielding
+   - Remove detector shielding from SAR modelling and text. State that what we show is a worst case scenario and extra shielding will be added in practice based on commissioning results, but we will not include it here so that SAR shows worst possibilities
+   - TODO Ethan: rerun without detector shielding for updated doses. 
+   - TODO Ethan: also add new areas to SAR?
+   - TODO Kate: modify text and images to get rid of shielding around detectors and instead explain that it will be added later and is expected to make a negligible difference, but any difference will be in the direction of decreasing dose
+
+Discussion of frame/support between Mike and Jim
+   - I think they remember what they wanted, it is not clear to me
+
+
+## September 26, 2024
+
+Clamps
+   - Jan has done first print design
+   - Will send to Stephi
+   - Brass threads in insert
+
+Bellows
+   - Stephi will send to Jim
+   - Matches model from Doug
+   - Joe thinks he has a solution that works using them. He’ll be back on Tuesday and they’ll give it a try
+
+Beamline
+   - Jim will meet with Doug P next week to check over assembly of the beamline
+   - Drawings basically done
+   - What’s missing is Doug P’s information on as-built stands for diagnostics box. Should be incoming. 
+   - Then they will send us the drawings and we can proceed with ECO signoff
+
+PMQs
+   - Will be ready to order once Stephi has been able to take a day to do the analysis on this and get it done
+   - Mike wants a placeholder drawing for UBC for the pipe section so he can get in the queue at UBC
+   - Do we have BPMs? Yes.
+      - TODO Stephi: follow up with someone to make sure we have electronics for the BPMs
+   - TODO someone (Laura): go take photo of each end of a PMQ and send to Jan to confirm it looks like drawings
+   - Jan to send 6 clamps which will need to go onto the pipe along with the PMQs before the flanges are welded
+      - 0.265 inches to front of first PMQ - can indeed fit a tiny clamp in there
+   - We should buy ourselves a little 3d printer for making this kind of thing
+
+Support for GEM/trigger scintillator
+   - Jim: would prefer to talk about it next week
+   - Mike: asked Philip for a new drawing. Will send it as soon as we have it.
+   - Jan: would change the L bracket on the side to 80-20 (T channel frame). Have one run along the whole top …
+      - Jim: will consider it once he sees what Philip has.
+   - Jan: when we really go upstairs with all the electronics, we have a grounding issue. How do we have a separate ground here between the electronics and the magnet?
+      - If we were actually in the hall it might be OK because the grounds would be similar enough, but here they aren’t
+      - Does this allow that?
+         - GEMs are isolated by design
+         - What about Al bars on side of trigger scintillator? Only touching plastic
+   - Fans for cooling
+      - Absolute total is < 20 pounds and that’s in the noise as far as Jim is concerned. Can support them pretty easily
+      - Doug: would tend to put them on the supports for the lead shielding.
+      - Are we worried about them vibrating? Unclear. Michael doesn’t think they add a lot of vibration
+   - On Wednesday, discussed cutouts where the HDMI adaptors sit
+      - Cables will have rubber around them at 2 or 3 times the height of the socket, so better remove the yellow part in that area. Not on the GEMs that we have here. 
+
+Response about the hut
+   - Michael currently has six 20-m cables lent from SPS (yay!)
+   - Took a reference run with standard cables
+   - Working out reference info and will then swap. Ryan has replaced cables of top GEM and just finished tuning clock phase for that. 
+   - How real is timeline?
+      - Be as fast as we can
+      - Mike TODO: poke Konstantin about the same issue for the trigger
+   - See about 10% attenuation in reference so far; about as expected
+   - Other piece of information they need is about performance of angled cables 
+   - On the side will have angled cables that run along the side and go to the top corner
+   - On the short side, can get away with some straight ones.
+      - Doug agrees
+   - Lead is supported from the floor. Could add a bar that gives somewhere to support these.
+   - Joe’s got something - need to talk with him. 
+      - For next week’s meeting then
+
+Project management plan
+   - Stephi has made a wonderful spreadsheet currently running til end of Jan
+   - Will send to group managers and people with hats
+
+Doug
+-    Keeps getting messages from Pauline Della Zola - does he need to be able to access these?
+   - TRIUMF review process: need to make sure anyone on the distribution list has a computing account that is currently active
+
+Ethan
+   - Where are we at in the SAR discussion?
+   - Roger looking into it
+
+
 ## August 27, 2024
 
 PMQ mounting discussion
