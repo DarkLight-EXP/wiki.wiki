@@ -96,6 +96,76 @@ Hampton
    - Mike: maybe share setup from JLAB? 
    - Taking discussion offline
 
+## September 18, 2024
+
+Back to the bellows discussion
+   - Brief summary thus far: need to get a bellows between last dipole and target chamber
+   - MIT doesn’t have capability to do the welding?
+   - Jim: issue is space. Getting BPM and bellows in there with appropriate flange is proving difficult.
+      - 10 week lead time with the company they were talking to.
+   - Jan: proposal yesterday is that the ordering and absolute position of BPM and bellows is not important. Could put the bellows in the other order
+   - Also the issue with the bolts directionality. Not easy to drill out. Doug says fixable; Jim says less so.
+   - They were also having the internal weld issue
+      - Jim: thinks it’d be OK actually. Just do full penetration external weld.
+   - Doug Preddy: has an electron beam welder we could use for doing the fine toothed stuff
+   - Jim will get a drawing to Doug this afternoon and he can talk to his welder and they’ll see
+   - Thomas: 10 weeks is maybe not a big problem. Bear in mind how hard it is to get things done at TRIUMF. 
+
+Timeline
+   - Thomas: still not hitting 3 days nonstop. If they want to scale up next year to giving us hundreds of hours of beam time, not yet stable enough to do that. And don’t have enough trained operators. Need to train high energy operators, big chunk of beam time to do this. 
+   - Problem is winter shutdown. Shooting for before winter shutdown but we knew if we were to slip we are going to be in trouble there. And we are slipping. 
+      - Or install what we can in the e-hall ahead of time with some testing, and then do the rest as soon as we can.
+   - Haven’t fleshed this out. Need to discuss with beam lines etc. 
+   - How do we handle installation? 
+      - When hall is open, we can get cable trays up, pull cables, etc.
+      - Doug’s big concern is that as of Jan 3rd or whenever, Doug’s team will be mostly on the ISIS beamline install. Is a 6 month job they are trying to do in 4 months, and is the highest priority at the lab.
+      - If we become a shutdown job we have to have basically an additional gate review where we show status etc.
+   - Shutdowns at TRIUMF have always finished on time. Can we be accepted as a TRIUMF job?
+      - If we can’t come up with a plan where we can install early in 2025, maybe we should get priority from machine shop.
+      - Thomas proposes we come up with TRIUMF plan today, and come up with a plan that lets Doug go pester the shop to get us done before the shutdown.
+   - To Jim: does Ancorp have a firm schedule to do this? No, it’s contingent on getting the bellows made. 10 weeks is probably conservative. 90% confident we would have it in 10 weeks. 
+      - If we have one that’s appropriate that saves us 3 or 4 weeks right there.
+   - Argument over who should weld it
+      - Doug P will take a look for a bellows and we can sort out what happens when
+   - Richard: issue with this bellows & connection, is that all? Then what?
+      - Won’t install anything til the last minute. Installation will happen in a short amount of time.
+      - Magnets for sure need work, so pls send them up. 
+   - TODO Kate: send email to machine shop to poke about collimator. Can Oliver K help with that?
+   - Michael request: document with dependencies like a Gantt chart? Can do. 
+
+Detectors
+   - Thomas wants them really properly aligned before we turn anything on
+   - All detectors need to be electrically isolated from the magnets. To Jim: where we have the final bracket holding the GEMs onto these threaded rods or whatever, are they isolated? 
+   - On the distribution board: found a place beside the magnet contact point on the back side of the 36 degree magnet. Is it good? 
+   - Thomas: really wants GEMs perfectly aligned. What precision do we need? 
+      - Doug H: issue with GEMs is they need to be in the focal plane. Tolerance 1 mm.
+
+SAR chat
+   - Got results back from Roger & Roxana and they want us to add another region to the modelling. 
+   - Agree with Stephi, Ethan et al that the region by the proton beamline is an exclusion area and shouldn’t matter
+      - Doug P put in extra shielding in the tunnel such that people are in there now when we’re running. That might be why?
+      - TODO: clarify in text; check in FLUKA
+   - Should be pretty easy to do.
+   - Chat with Ethan this afternoon. 1:30 pm?
+
+Beamline downstream of detector
+   - Shaquille will work on alignment when done BL4N
+   - When we get the drawing from Jim we get it made at UBC
+   - Where does the shielding actually start?
+      - Aveen: should be in the document from Aveen
+      - Jim has 225 cm from dipole to shielding; Aveen has an extra 2 cm or so
+   - Doug P can measure crossover point to edges of shielding
+   - This looks really good. Shielding up to date an everything
+   - Add separate bellows with its own flanges? 
+   - Spool piece right in between. 
+   - TODO us: get 2D drawing for Jim and just move it into the 
+      - Aveen: has dump shielding start, actual dump entrance, actual dump ending. Where is the flange. 
+      - 3D model with the collimator in it
+      - 2D document number? TEL3054
+      - Could we get measurements of BPM-bellows assembly that we were looking at earlier? In the photo? EABD. Can Joe get a length measurement of that spool piece? Has 4 inches between 2 faces of conflats. Does that work? TODO check.
+   - 2 cm of distance is not enough to save us… maybe adjust stand?
+
+
 ## September 11, 2024
 
 TRIUMF
