@@ -1,3 +1,29 @@
+## October 8, 2024
+
+Jan and everyone at DNP
+
+Some discussion of layout of beamline model, which looks nice
+
+Mike trying to measure cable length from distribution board to trigger boards, got about 1.5 m and thinks we need 2 m or 2.5 m cables.
+   - Depending on how circuitous a route you have to take, 1.5 m should be fine. So 2 is safe it seems, and 2.5 could be tidied up appropriately.
+
+Laura finished central momentum optimization and has better numbers
+   - Will document as well as add to the rest of the MC
+   - Getting GEM files from Hampton into Cooker. Needs to integrate with Muse stuff.
+
+Konstantin thinks it’s soon time to move the computer to the lab in the MOB and try to read both trigger counter TDC and GEM data. How close are we to being able to read out the GEMs and compare tracking locations?
+   - Need to lean on Hampton to get us instructions that can get this running
+   - Getting a readout error that seems to be causing some issues that they don’t see
+   - Config thing? Physical NIM crate thing? Laura had gone back to using the pulser because she was getting readout errors with the trigger they had set up.
+Laura to focus on it this week and the week she’s back, and that should line up
+   - Same software as Hampton; they don’t see a problem but we do
+   - Timing is set somewhere else so that could be the issue
+
+[Missed stuff for a bit when my wifi failed and kicked me out]
+
+Bishoy: has a working-ish cooker that is not xml based at this point (yay)
+
+
 ## October 1, 2024
 
 Laura updates
