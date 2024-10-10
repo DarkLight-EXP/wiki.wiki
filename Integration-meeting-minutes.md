@@ -1,3 +1,23 @@
+## October 10, 2024
+
+Discussion of energy measurement issue in integration meeting
+   - Need to know the beam energy!
+   - Doug is curious why we can’t get something better from the machine
+   - Time of flight? Can we take a pickup just downstream of the RF and then at our target or whatever? 
+      - Mike asked a while ago and heard not much enthusiasm
+      - At 90% duty factor we could probably resolve which bunches we’re picking up
+How accurately do we need to know this at lowest energies?
+   - At 10 MeV, +/- 20% is 2 MeV
+   - Don’t trust magnets to better than 10^-3 in the first place
+   - Put some toroid pickups at various points along the beam and do a time of flight over 10 m and see what we get
+      - Do we have capacity to do ns level measurements? Would need sub ns timing for this to work, which they almost certainly don’t have.
+   - Conclusion: time of flight is out
+
+MIT update
+   - Joe got the bellows in the mail
+   - Will be a solution it will just be expensive
+   - To call Doug P over the holes
+
 
 ## October 3, 2024
 Lead in back of spectrometer
