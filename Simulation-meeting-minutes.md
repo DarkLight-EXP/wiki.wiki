@@ -1,3 +1,26 @@
+## October 15, 2024
+
+Central momentum optimisation done
+   - Changed central momenta slightly but limited impact on exclusion plots
+
+Working on GEM code update so that it actually works
+
+Beam centering impact: +/- 2 mm?
+   - 0.2% impact in mean from shift of this size. We can handle that.
+   - Jan asks: how accurate is the collimator in the model? Is it drawn correctly?
+   - Doug: thinks yes
+   - Should change collimator material to Tungsten
+   - Reminder that acceptance is +/- 1.35 in angle
+   - 358.85 mm from target centre to front face of collimator; collimator is an inch thick
+
+SAR 
+   - No dose in Area A
+   - Out of 2e8 primaries, 4 or 5 made it into the tunnel under the dogleg and nothing made it to Area A. Would probably have to do 1000x stats to get a single thing coming through that wall 
+   - Mike: might need to add small hut just for power supplies into the hall? Still doing calculations for this. 
+
+Bishoy needs to submit a ticket to Cedar
+
+
 ## October 8, 2024
 
 Jan and everyone at DNP
