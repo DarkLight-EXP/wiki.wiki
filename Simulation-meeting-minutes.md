@@ -1,3 +1,28 @@
+## October 22, 2024
+
+K joined at 9:07, missed earlier discussions
+
+Laura update
+   - Showing updated limit setting plots
+   - Discussion/commentary on peak shifted to the left
+      - Central momenta optimized for 17 MeV
+      - Could be a question of acceptance interplaying with boost
+   - Advantage at 17 from either lower beam energy or optimizing for higher energy? Laura can investigate
+
+Computers?
+   - Needs a few days to install stuff. Next week at a conference in Japan so that would be ideal
+   - If we could get them together this week it might be ideal, and get them connected so he can log in
+   - Jan account
+      - TODO add jan as a visitor again
+   - To get the computers on the network, need to assemble, then submit ticket to IT.
+   - Kate and Laura to build computers tomorrow!
+
+Magnet status?
+   - Reach out to Stores and see if we can figure it out. Mike TODO
+
+Chamber status?
+   - Weld needs to be contracted out
+
 ## October 15, 2024
 
 Central momentum optimisation done
