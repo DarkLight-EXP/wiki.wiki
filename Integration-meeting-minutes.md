@@ -1,3 +1,22 @@
+## October 24, 2024
+
+Doug H: news from welders?
+   - Guy is out sick so not clear
+   - Went down to MIT central shop and spoke to the manager. Found the PEEK and he’s going to start on that in the next few days. Doug told him he wanted it as soon as possible and that we need it before pumping down
+   - Also need flange for the exit window to clamp the material in place, but he didn’t know anything about that
+   - Joe to clarify drawings/communication with them and make sure it gets done.
+   - Spoke with Jim about who they would send to TRIUMF for installation, Chris might be interested. Or Jim if it’s in the new year
+   - Vacuum components should take about a week to install 
+   - Ethan will probably come when detectors need to go in
+   - TODO Kate: talk to Thomas about order of operations for controls/electrical
+   - GEMs locked in place? Threaded rods give us some wiggle room but not enough
+
+Beam pipes here at UBC
+   - Need to discuss clamps with Doug and see if he is happy or if we need to make modifications
+   - We need to get the flanges for the pipes and give them to UBC. Need to confirm which needs to be rotating. 
+   - Ask for deadline end of November. Need time for alignment.
+
+
 ## October 10, 2024
 
 Discussion of energy measurement issue in integration meeting
