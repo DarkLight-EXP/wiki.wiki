@@ -2,6 +2,65 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## October 23
+
+Kate chairing
+
+MIT update
+   - Magnets expected at TRIUMF today
+   - Have a design for the bellows on the scattering chamber!
+      - Jim and Joe doing on site meeting at Ramsey Welding tomorrow to discuss whether or not they can do what the design has. Incorporating both bellows that were shipped to them, one on each side of BPM, and modifying conflate.
+      - With both bellows compressed they have 1/4 inch gap to get the conflat gasket in
+      - Joe in the process of assembling stands for each component, so far looks good. Should have dipole stands ready shortly; target chamber stand is in process of being welded
+   - Jim put everything in DropBox so it should be ready
+   - Doesn’t include connection to the dump
+   - Need Doug P to look at everything downstream from the bellows and upstream from the dump. Figure out what’s there, does it work? Do the steering coils fit? Etc etc
+      - TODO Doug P: take a look and get back to Jim
+   - Pack & go includes CAD files for the spool piece with the PMQs on it and Mike can get it into the UBC queue
+      - TODO Kate: dig out those files for Mike
+      - TODO Kate: complete order for new PMQs to Sabr, after discussion with Doug
+   - Support stand for GEMs and trigger scintillator: looking good
+      - What size holes should there be in the T-channel? TODO Joe: check and let us know
+   - Power supplies for the magnets will be delivered this week. Ernie will test at Bates and then ship them.
+   - Do we want everything in a big shipment or piecemeal? Stands, power supplies, PEEK, etc
+      - Inclined to wait and put it all in one package for less fussing with customs
+   - Power supply specs: do I have them?? Unclear
+   - Installation timeline: need to push ahead with controls, cabling, etc if we want any chance of doing this before Christmas
+   - Doug suspects they are still 4 weeks away from shipping
+      - Conclusion: this is going to be a shutdown job
+      - We are not installing this calendar year
+   - SAR update: TRIUMF safety review Nov 4. Most things in good shape
+
+Stony Brook
+   - Very cute 3D printed model DarkLight
+   - If we run Cooker code with Geant loader library it didn’t produce any histograms. Something to do with the multithreading. Need to figure that part out.
+      - Ethan adds a caveat: this is the first thing he’s found that appears to be wrong, but that’s not a guarantee it’s what the problem is. If we can fix it so we can still run with multithreading that would be best.
+
+Hampton
+   - Almost done with the move, a few heavier things to go tomorrow
+   - Confirmed 10% attenuation in ADC counts relative to 15m cables.
+   - Updated clock phase
+   - More noise, but using longer cables isn’t necessarily a problem
+      - In clustering, you look for peaks, correct for common mode and pedestal. Look for local maximum to identify possible cluster candidates. So some areas get dark areas …
+   - Mike gives the heads up: might have to put the 2 low voltage power supplies downstairs and just shield with a little bit of local concrete. If we have to do that, could probably put the mini VME crate downstairs still
+   - Jan’s suggestion: 2 wires carrying power. There is voltage drop across them because there’s a lot of current through them. So then you add another 2 wires that go back from your device to the power supply, where the power supply can do remote sensing of the voltage that’s being received, and adjust accordingly
+      - Mike: the issue is really that we have to put in like 13 V to supply this. Unclear if it can survive this? 
+      - Jan: also just use thicker wires? How much current do we need? Mike: 5A at each of + and -. Jan thinks that should be manageable but needs a power supply that isn’t grounding the negative side (?) Otherwise ground at the detector side will be 6V up
+
+TRIUMF update
+   - Trigger building well on its way. Gabby building the first half of the first arm right now, should be done by tomorrow morning as long as silicone cures.
+   - With the crazing, haven’t found any way to reverse it, but we do have some new scintillators that look really nice. Five really good scintillators; need 16 lol but let’s see
+   - Once this arm is done, Gabby will hook up in good pair vs bad pair and see if we can see tangible difference. And then decide where to go from there.
+   - First two had been in the setup before, could show some crazing from stress? 
+   - No change in procedures, just being followed more carefully now
+
+AOB
+   - Joint March & April APS meeting coming up; deadline for abstracts is this week. Consensus was Canadians are not interested but Americans should sort it out. Thinking overview talk from Ryan, sim talk from Win (?)
+      - Just submit an abstract
+      - Manju not interested in going, so don’t necessarily have someone to discuss GEMs
+      - Win to do overview then, Ryan to do GEMs talk?
+
+
 ## October 2
 
 Kate chairing
