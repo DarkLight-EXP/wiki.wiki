@@ -1,3 +1,24 @@
+## October 29, 2024
+
+Laura update
+   - Updated exclusion plots look good
+   - But with post-swap fix to MainzGen, we are looking at 21/21 not 20/20 for arm angles
+
+Ethan update
+   - When doing comparisons between TransOptr and FLUKA, there is beautiful agreement between the two in x coordinate but only OK agreement in y axis. Had some memory about discussing in the past but couldn’t really remember the cause so wanted to dig into that
+   - Possible sign issue in one of the quads, one dimension only?
+   - Maybe a useful test is turn off scattering but leave all the magnets on?
+   - Aveen to send paper draft to Ethan for comments/input
+
+Win update
+   - Has some undergrads working on G4 model and improving it
+   - Also updates on GEM readout software
+   - Students will be encouraged to attend
+
+Bishoy update
+   - Submitted MR
+   - Laura trying to test it but it’s taking forever
+
 ## October 22, 2024
 
 K joined at 9:07, missed earlier discussions
