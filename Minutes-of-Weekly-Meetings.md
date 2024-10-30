@@ -2,6 +2,51 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## October 30
+
+Kate chairing
+
+Pipe making
+   - Doug has enough beam pipe, just might need to cut it
+   - Spectrometers: Shaquille was mentioning we have to make up cables
+   - Ernie mentioned headers were at MIT, but we thought they were here? Mike says they were on the magnet when he saw them on Monday … Doug will go take a look
+   - Discussed field map with Ernie: do we do for a current setting, or do we do VI measurement by field we want? Assume we want different field maps at different currents, which is easier to do now … but yes, either set a current and tell field, or set field in the centre of the magnet and check current.
+   - Doug H says it’s up to you on some level what is easiest 
+   - Doug P would rather do a full field map
+   - Thomas: thinks we need both. What we want to do is make sure we can align the spectrometers properly without having to realign detectors later, ideally
+      - Thomas wants to try to minimize chance of having to move GEMs by having a really good measurement of magnet map first. 
+      - So question is what is more important for setting that coordinate to the outside of the magnet. 
+      - Hall probes will be there in the long run but aren’t there now. Which means need B vs I now etc. Knowing BI and mid plane field measurements both would give us what we need
+   - Doug H: what granularity/step size can you take with the mapping? Thomas: couple of steps every gap height (?) Doug P: 1 cm would be fine
+   - Doug H: will send some field values assuming nominal operation at 30 MeV and Doug P will do something with that
+   - 250 A is max of power supply; is that what we need in the cables? Ernie said 220 A for the thing he tested. Difference between 200 and 250 A is the next step anyway, so we need to do that. At least 220 in real life too.
+   - Can mysterious cable stash support 250A? Doug P: will look around and see. We had some for M9 and he had some spare when they did the front end of 4North. Might have ends left on a spool. Doug will look.
+   - Will the power supplies fit in the rack we would be adding? Probably 19 inch rack mount.
+   - Thomas would be able to say where we have space, and then we just have to ask Mel if it’s acceptable. Easier to put with other power supplies
+
+Scheduling update
+   - Running beam at the moment, at 30 MeV
+   - Seeing that we will need a month to resolve some of the issues we are having, and some of them are concerning us directly. One is we don’t know the beam energy very precisely. Disagreement up to half an MeV in ways of measuring the beam energy. Need to fix that.
+   - Tested the low energy collimator to get the peak current down for our commissioning. Tested attenuation and it was fine. But only tested it at low energy. At high energy we have to engage license enforcement system and it’s in the same box as the collimator. So can’t currently send high energy and low current. To make that possible, need to complete the implementation and commissioning of the new licensing condition thing. So need to do that. 
+   - Bottom line: need to continue running beam at e-linac to the end of December at the very least. 
+   - In the new year, cyclotron has to happen first. But we can be put into the schedule. 
+   - Doug to discuss with leadership on Friday about shutdown jobs and what we need to do
+   - Still need a final word from Hampton on hut
+   - Aim for decision next week so that we can reschedule gate reviews
+   - Joe update: cutting vacuum pipe; very reasonable quote from welder who can do what they need 
+
+TODOs:
+   - Magnet power supplies are 19” rack mount, 24” deep. Should fit in our existing racks
+   - Go identify a location and send Mel a yes/no question
+
+Doug H:
+   - One spot we can position the Hall probe such that it’s between the pole faces. Joe had a way to reach that but he hasn’t designed a bracket that can accomplish that yet. It’s farther down the to do list. 
+   - Hall probes are at MIT, just need an attachment. But they haven’t made that.
+   - Have to wait.
+
+Measuring the GEM dimensions: Joe to send request and we will send measurements
+
+
 ## October 23
 
 Kate chairing
