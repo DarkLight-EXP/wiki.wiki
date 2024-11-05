@@ -1,3 +1,41 @@
+## November 5, 2024
+
+Laura
+   - Working on getting the computers on the network
+   - Returning the dead motherboard today
+   - Wobbles mitigated in the exclusion plots
+
+Win update
+[My wifi disappeared]
+   - Talking about the field map - hard to identify the point we want
+   - There’s a transformation of coordinates in the code that could be used to interpret this
+   - Could pull field file from G4 and use it to make a text map basically
+Doug’s files cover this info
+   - We just need diagram of what his unit system correspond to and then we should have what Doug P needs
+   - Doug H to send diagram of the coordinate system
+
+TransOptr vs FLUKA
+   - Beam sizes + angular spread in x and y is tricky - difference in emittance implementation
+   - FLUKA also swapping some coordinates?
+   - With scattering, comparison looks a lot better now
+   - If you look at GEANT distribution without cutting any particles it would look more like FLUKA. If you trim escaping particles the match looks better. FLUKA can’t really do that
+   - Ethan: G4 does full multiple scattering all the way out to non-Gaussian tails. Transoptr doesn’t do any multiple scattering, you just give 2 sigma to Transoptr. For which 6 sigma = 3 x 2 sigma. 
+   - Aveen: you expect a discrepancy at large beam sizes because of the difference in description of the magnetic field
+   - 6 sigma in plots is just a visual aid?
+   - Conversation got very confused. Jan insists we need to fit this with a series of Gaussians and can’t use RMS (why?) 
+   - We decided to call the conversation here and come back to it later
+
+Sid update
+   - Showed a hit map for trigger plane I think?
+
+Doug update for tomorrow
+   - Welding starts tomorrow
+   - Downstream bellows too
+   - PEEK in MIT shop but will vacuum test on the chamber as soon as it’s in
+   - Should be able to ship in next 2 weeks
+   - Collaboration meeting in January? 2 days? 3?
+   - TODO Kate: send email to propose Jan 15 date
+
 ## October 29, 2024
 
 Laura update
