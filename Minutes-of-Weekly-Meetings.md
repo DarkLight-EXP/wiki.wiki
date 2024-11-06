@@ -2,6 +2,71 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## November 6
+
+Jan chairing
+
+Joe update:
+   - Received all the parts for the target chamber modifications and all the parts for the downstream beamline bellows. Dropped off at Ramsey Welding this afternoon.
+   - 2 to 3 week lead time to finish all the welding. 
+   - Dipole stands now complete
+      - Thomas: should check the electromagnetic stray field when the stands come. Doug P: can check
+   - Drawing status: Doug to ask Dan again for a name
+   - Trying to get drawings to shop for GEM/trigger supports 
+
+My updates
+   - SAR update
+      - Need drawings
+   - Thoughts on collaboration meeting dates?
+      - Those are the best we’re going to get. Let’s do it
+   - Installation dates
+      - Have to look at gate reviews for a number of other projects and see when things will happen
+      - Put DL in for end of January as a placeholder but it’s very tentative, and is still a placeholder
+      - Be ready by end of January 
+      - Gate review for the shutdown - needs to get done
+      - Talked to Peter Bayliss about project management gates
+         - Doug can just add his shutdown gate review template into that agenda and we can do it all at once.
+      - Job status review in December, and then it can go into the schedule
+   - JLab meeting: looks like 11th is best, can Mike ping the thread to try to get Oliver to converge on this
+
+Have EB meeting soon to plan strategy and set up for meeting
+   - TODO Kate
+
+TRIUMF other
+   - Trigger team: where do we stand on the hut question?
+   - Did a bunch of measurements for cable lengths yesterday. Depending on exactly where we can put a rack, there are 3 chases we could use. C was the shortest, and with a diagonal down to the experiment location was 12.some meters.
+      - Might not be able to do exactly that, likely need to go about halfway across at ceiling level and then diagonal down. Saves about a meter
+      - Worst case scenario still around 15 m
+      - AWG 12 or 14 would likely work. There’s a spool here and we can maybe get hold of it? Otherwise 12 week timeline
+         - If we wanted home hardware cable it would be not shielded correctly
+   - I2c and the other cables of Konstantin’s: not too worried about it, can put a raspberry pi downstairs
+   - Hall probes: Doug H bought short cables so power supply/controller whatever has to be downstairs. According to Jim it’s a “small box”. 
+      - Joe hasn’t seen hall probe controllers
+      - T1-Sys-6 Hall probe system with T1 control system, 6 feet of cable.
+      - TODO Kate: Confirm cable length with Doug H. Draw size of footprint of box that would shelter this and can we get it anywhere were we can actually connect it with six foot cables?
+      - Doug checked Hall probe manual: should be easy to extend cable length
+      - 9.2 Cable lengthThe HP-1 probe includes active electronics that boost the signal from the Hall element and send it to the T-1 in differential form. This permits a relatively long connection which may be helpful for some installations.The standard probe cable is 6 foot (1.8 m) long. To increase the cable length, simply add a good quality 9-way screened cable terminated in a 9-pin DSub male at one end and 9-pin DSub female at the other. The cable should have all nine ways connected pin to pin. This type of cable is readily available pre-made in various lengths. The connection from the extension cable to the probe cable can be secured using 4-40 UNC threaded spacers
+      - TODO could Doug H look at cables he has and do something with them? Can we get 2x20m cables? Jan says they’re all shorter than that. Email to manufacturer saying what is the ultimate length. Jan will take a look. [Add drawing] TODO Jan: send cable on Amazon to me and Laura 
+   - Five ethernet cables from downstairs: one per hall probe, one for the rPi, . Real ethernet cable not fiber. Can also put switch downstairs and run fiber upstairs but it’s another thing that could fail in radiation.
+   - Mike and Joe need to figure out the right part size for the stands
+
+Update on GEMs
+   - No evidence that 15m doesn’t work
+   - They had to move, so work paused.
+   - Cable quality is important. Fancy expensive cables will make a big difference. We should maybe make sure we have new ones
+   - Need low voltage power supplies for the GEMs - do the same thing (4 wire power supply) as for the triggers
+   - TODO Michael and us: figure that out
+   - What voltage do we need? Different from the GEMs so they def need different power supplies
+   - Jan still suggesting 4 wire supplies for everyone
+   - TODO Michael: order new power supplies and cables, test at lab, send up
+
+Concrete hut
+   - Statement would be: experience from JLab and previous experience from Olympus, and tests from Ryan, show we can probably get away with this. 
+   - However we can’t guarantee it - what we see in running may not reflect 
+   - Doug P: add caveat that we need to put rack on the north side where the cables can be short. That is a demand as part of this
+   - TODO Kate: draft and send around a statement on the hut, resolving the issue as above.
+
+
 ## October 30
 
 Kate chairing
