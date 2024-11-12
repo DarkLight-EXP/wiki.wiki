@@ -1,3 +1,19 @@
+## November 12, 2024
+
+Laura
+   - Pull request letting Midas work with the Hampton GEMs
+
+Win updates
+   - Daniel updated collimator from steel to tungsten in the simulation
+   - Tested to see if it changes anything
+
+Ethan
+   - Greg’s email about what radioisotopes are we producing - CNSC might ask. He may look into this.
+
+Bishoy
+   - Rewrote the config in yaml
+   - Working on making everything work nicely
+
 ## November 5, 2024
 
 Laura
