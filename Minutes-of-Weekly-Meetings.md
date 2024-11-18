@@ -2,6 +2,57 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## November 13 
+
+Kate chairing
+
+MEG results
+   - “Proton radius all over again”
+   - Doesn’t change anything for us immediately
+
+PRAD X17 folks: had some blinding discussion also a few days ago
+   - They have large acceptance setup where both arms are in same readout
+   - Just held collaboration meeting. Combined experiment for proton radius as well as DP search. Plan is set up everything and stage in course of next year and get ready for data taking at end of next year (Nov 2025) and could run for as long as a year
+   - Jan: clearly need more people, need to run 1200 hours or so. Need people to take shifts. Jan said no. Would be in conflict with himself on all fronts.
+
+Status updates, MIT
+   - Met with Joe and Ernie yesterday. Most things in production. Downstream bellows and upstream bellows/BPM at the contractor company being welded. Prognosis is 2 weeks.
+   - PEEK has been machined, installed, fits. Couldn’t get it out again lol
+   - Received tungsten collimators. Still waiting for exit flange from central machine shop. Once they can get the PEEK out and clean    everything, can do a vacuum test. And then would be in a position to ship.
+   - Magnet power supplies passed on to person for shipping
+   - Last thing that needs to be done is Joe needs to finish design of shielding support (around scattering chamber and around GEMs). But both are just doing the design and we are supposed to build this
+   - TODO Doug: get us design as soon as possible so we can figure out where we can get this done
+   - TODO Kate: get this on our todo list
+
+Michael/Hampton
+   - Ryan is at PSI
+   - Lab equipment packed and in storage. Just need to finish some training to get set up.
+   - Have exchanged some thoughts on power supplies, just need to do it now.
+   - Bishoy: can we clarify real dimensions? In Solidworks models the area is bigger…
+      - Michael thinks Solidworks should be consistent with the DXF (?) files from CERN
+      - Yesterday they corresponded with Win and sent them the tarball of this. To resend with attachment fixed
+      - So bigger size is “most accurate and reliable information we have”.
+      - Difference might be a 1 cm frame/canvas around the foil? Something like that? Could have opening bigger than the active area and that’s what went into the model …
+      - Joe asked Doug about dimensions of GEMs: not active area but thickness. Doug looked at drawing Michael sent around quite a long time ago, where total thickness of the GEMs is 15 mm including the frame. Michael thinks reality might be 2 mm thicker for 17 mm total.
+      - That’s going to move the focal plane.
+      - TODO us: measure and confirm
+
+TRIUMF
+   - Shaquille has started on dipole mapping. Has done pressure tests on them and is set up for actual mapping. 
+   - New PMQs: good? Yes. Go ahead.
+   - Trigger updates: Gabby focusing on midterm. Gabby trying out without extra silicone layer and she’ll let us know if we’re continuing with that
+   - Mike gave KO all our cables; went through it yesterday to check everything we need. He’s going to make a TDC cable. Showed him the position of the rack. 
+   - Mike moving the cable over to measure the next hole, and we are thinking of putting a detector downstairs
+   - Gabby planning measurement of crazed vs good scintillator, just needs a fully assembled paddle to do that
+
+Gate 2/3 rescheduled review
+   - Jan in Japan first week of December
+
+Collaboration meeting? TODOs:
+   - [Kate] Set up registration site
+   - [Somebody at Stony Brook] Make an Indico with dates on it and email everyone about it
+
+
 ## November 6
 
 Jan chairing
