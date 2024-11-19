@@ -1,3 +1,35 @@
+## November 19, 2024
+
+Welcome Xavier
+
+Laura
+   - No general updates
+   - Revived studies into GEM digi/reco
+   - Will look at Win’s pull request shortly
+
+Kate
+   - Status update on SAR
+   - All that’s left is gas monitor question and getting number for Angela’s doc
+
+Ethan/Win
+   - Win showed some slides on her pull request which should enable plotting with event weights in Cooker (yay!)
+   - Separate update on effects of displacing GEMs from the focal plane:
+      - Changing in Y (at least downwards) has not much effect until you’re off by around 4 mm. At that point the mass resolution is significantly worse.
+      - Will check upwards movement next
+
+Sid
+   - Working on tracking. 99% finished with creating plugin “GEMTrack”
+   - Electron off center
+   - TODO: Need to update magnet settings to center electron arm
+   - Next: investigate disparity in number of projected and real hits
+      - Energy threshold for what makes a hit in the trigger
+      - Hits that hit edge of paddles don’t make enough light to make a hit, or hit at an angle on the edge
+      - Multiple scattering in last layer of GEM
+      - GEM and trigger simulations are not exactly tuned, but this seems plausible
+   - How does the actual algorithm work?
+      - Function that takes all the hits
+[Kate had to leave for another meeting.]
+
 ## November 12, 2024
 
 Laura
