@@ -1,3 +1,18 @@
+## November 21, 2024
+
+   - Joe making a list of bits and pieces. Going to send us spare copper conflat rings, windows, etc
+   - Doug will assemble list of things they will ship
+      - Including identifying which long cables he has. Thinks it’s for the convectron but not sure. That’s one of vacuum gauges but there’s another one also.
+   - Other thing that will need long cables is Hall probe. 
+      - Already bought them - done
+   - Ion gauge: Doug will send it, and should have a controller, but we don’t have long cables for it. Need those
+   - Power supplies arrived
+   - Drawings
+      - TODO Kate: follow up with Stephi re location of camera box
+      - TODO Kate: follow up with Bill Richert re engineering sign off
+   - Mike will email Doug P asking if he has the beam pipe. 
+
+
 ## October 24, 2024
 
 Doug H: news from welders?
