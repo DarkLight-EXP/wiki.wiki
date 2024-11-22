@@ -2,6 +2,51 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## November 20
+
+Jan chairing
+
+TRIUMF
+   - Results from first spectrometer mapping and passed them to Laura
+   - First glance looks reasonable
+   - Resolution: 0.5 cm grid
+   - E-linac news?
+      - Thought we might have a reason for the discrepancy in the energy measurement between the different dipoles. Got to the bottom of it and it wasn’t that. So still have a discrepancy of about half an MeV depending on how we measure the energy. Don’t yet have an energy more precise than 500 MeV
+      - Systematic discrepancy; always the same ratio? Maybe
+      - Have an idea what next to try. 
+      - Mike: anything we could use as a standard candle to calibrate there?
+      - Richard: if you know the field and the angles we could do it from the magnet settings
+      - Jan: we could maybe compare elastic with first inelastic? Carbon lines could work?
+      - But we can try to essentially constrain via experiment
+      - When we are installing DL the dipole part of the beamline will be open and Thomas could pop a Hall probe in there and re-measure
+      - Next plan is let the e-linac sit at a few kW for four days. Around 27.5 MeV. Currently testing reliability rather than pushing energy. Have to run for days to check that RF instability stuff is really gone.
+      - THz radiation working now; scales with charge density in bunches and therefore gives metric on bunch length. Mike: could be useful as a clock? Thomas: might not be usable for that. But we can talk about that offline
+   - Trigger news
+      - Gabby: on Friday evening there was some kind of power trip on the triggers. No one was touching them. When she got them back online they wouldn’t maintain it. KO diagnosed problem with the distribution board (fixed) and another with the i2c (promised this is being fixed). So less worrying now than it was the last few days
+      - Problem with lack of discussion/clarity is that if this happens during running we need access to Konstantin, which can be tricky
+      - Konstantin did promise to train Gabby on some of the Midas stuff though so we can maybe get halfway to supporting ourselves (well, Gabby supporting us!)
+      - New power supply to come in
+   - Collaboration meeting
+      - Should anyone stay? Could be some work to do integrating triggers/GEMs/DAQ. Hampton, Ethan, Doug?
+       - Ryan: Michael might go in January. Ryan won’t. 
+      - Jan could stay and come in Sat/Sun to work on the computers
+      - Doug volunteers Ethan to deal with GEM readout/DAQ. Ethan can come for the full week and do this for a couple days.
+      - Did Jan and KO decide on an event numbering scheme? 
+      - Need to get clock from TDC to MPD and use that? FPGA has to provide 40 MHz. Jan thinks it should hopefully work. Mike advises Jan coordinate this with KO (TODO)
+
+MIT update
+   - Going to leak check everything together
+   - Target chamber stand is coming together early next week
+   - Making list of flanges, parts, etc that we need
+   - Still looking to ship before Christmas.
+   - Reminder that we need design for shielding stands so we can try to make it here.
+      - AD-20 aluminum extrusions. 25 kg of lead can be supported from the yoke. Latticework of aluminum extrusion can support the lead sheets directly
+
+SBU
+   - Win working on simulation; gave brief summary from yesterday
+   - Get the last two documents signed off today - Jan is happy to go ahead
+
+
 ## November 13 
 
 Kate chairing
