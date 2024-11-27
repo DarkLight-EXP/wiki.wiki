@@ -2,6 +2,60 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## November 27
+
+Kate chairing
+
+Collaboration meeting
+   - Agenda: really concentrate on installation and planning.
+      - Outline all the steps and make sure everything is in place and whatnot.
+      - For Jan’s group, important that everyone present something in order to make travel reimbursement easier. Put it on Friday maybe?
+      - Really have to focus on installation and discussion.
+   - Start with integration discussion on Wednesday to give time for discussion and coming back
+   - Attendees:
+      - SBU: Sid, Win, Jan
+      - MIT: Doug, Ethan, Richard
+      - Hampton: Manju, Ryan, Michael
+   - Doug to make suggested schedule we can build off of
+   - Richard proposes: try to schedule meeting with management while we are here.
+      - Ritu, Nigel, Oliver K
+      - TODO Kate: Propose it to Oliver K and see if he picks it up.
+
+MIT status update
+   - Jim: converging on the last few items that need design work: probe holder and the shielding/supports. Had some issues with the device for holding the PEEK in place.
+   - Technician working on leak checking the dipole chambers.
+   - Scattering chamber getting welded; should receive next week
+   - Stands all done
+   - In pretty good shape!
+   - Put the PEEK in; can’t get it out. Need to be careful about that when cleaning. 
+   - Will ship before Christmas, on order of 2-3 weeks from now.
+
+TRIUMF status update
+   - Magnet field mapping update: 
+      - Thomas: finds it worrying
+      - Doug: wants to put beam through it and see what happens
+      - We would like to see simulation result at least to get an idea of what’s going on
+      - Looks like axes might be warped?
+      - Missing some parts of the pole tip in the measurement. See if Shaquille can get in there to get a more complete map.
+         - Thomas: would like that we understand where this disagreement is coming from
+      - Richard: can you check divergence, if we have 3D components? 
+         - Thomas: we should have the data for that, just need to track it down
+      - Ross: you could use three parameters (delta x, delta y, and a rotation) and see if you can essentially match these with the right axes/stretch
+      - Setup we’re using is relatively recent and could definitely have problems
+      - Thomas: shouldn’t treat this as unimportant. Should treat it as important and make sure we understand it accurately.
+      - Doug H: Laura, send raw data? He can also look at it from his end.
+   - Triggers
+      - Last week mentioned we lost communication with triggers. Not resolved but KO knows what he needs to do to resolve it. 
+      - Right now, can work with it as long as we keep getting just this one specific error
+      - Calibrations are just wrong. KO will be helping with that. 
+      - Depressing week for the triggers but there is a plan for fixing it.
+      - Repeated silicone problems where the silicone wasn’t curing. Looks like we might be able to use optical grease instead, but need to fix the calibrations to confirm it’s OK. 
+
+SBU
+   - Mostly working on software/sim so updates mostly in yesterday’s meeting
+   - Win found bug in simulation with single thread mode. Investigating.
+
+
 ## November 20
 
 Jan chairing
