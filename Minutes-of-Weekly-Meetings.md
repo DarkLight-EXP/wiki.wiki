@@ -2,6 +2,47 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## December 4
+
+Kate chairing
+
+Magnetic field mapping
+   - Shaquille was going to go check if the coordinates were correct
+   - Hall probe could have been on an angle
+   - 10cm could be 10.5 cm offset which is half a tooling ball. Shaquille could have used center of the fiducial point but edge of the tooling ball.
+   - Doug shows results
+
+MIT other updates
+   - Continuing to work on chambers in preparation for leak checking; should start in next few days
+   - Joe’s working on drawings for magnetic probe holder and shielding
+   - Central machine shop dropping all the parts off for GEM supports today
+   - Want to mount the Hall probes on the front of the spreader bar
+      - Huge argument amongst MIT people about it
+      - Decided not to change it
+   - TODO TRIUMF: take spreader bars off and put two new holes in them.
+      - NOTE: the two spreaders are different so mark them so they go back on the right ones!!!
+      - Kate received drawings Dec 4. TODO forward to Doug P
+   - Shipping still expected at end of this month but might drag into January
+
+Hampton
+   - No updates
+   - Have not yet ordered new cables
+
+TRIUMF
+   - Mike picked up radiation monitors from downstairs and have given to Clauzi to check data. Did we have any high current runs in the last week? No. Will we in the next week? No. But the week after that probably we will
+   - No other news from e-linac side. Might shoot for 3 days continuous beam delivery next week or the week after
+   - Trigger updates: had mentioned we were having problems with distribution board communication. KO working on it; seems improved. Now waiting on him to finish improving stuff with the calibrations
+
+Collaboration meeting
+   - Kate reminded everyone to register
+   - Doug intending to start at 1 pm on Wednesday and finish by noon on Friday
+   - Concentrating just on issues for installation
+
+Shipping dates and TRIUMF resources:
+   - Ritu and Doug: need really precise timeline in order to prioritise TRIUMF resource usage
+   - Richard: wants everyone to acknowledge that MIT is also short of resources
+
+
 ## November 27
 
 Kate chairing
