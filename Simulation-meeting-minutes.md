@@ -1,3 +1,71 @@
+## December 3, 2024
+
+Field mapping
+   - Doug H thinks miscommunication/uncertainty about coordinate systems?
+   - Laura following up with Doug P today
+   - Doug H thinks ~ 100 mm shift in x: could show tomorrow. Thinks everything looks fine but with a shift (and bit of amplitude change, ~5% or something). 
+      - Looks like Doug P used 200 A, about 5% more current than Doug H used, so that could do it. 
+
+Laura updates
+   - Did update central momentum in Geant for newly optimized values. 
+      - 11.0 MeV electron arm
+      - 17.2 MeV for positron arm
+   - Work on GEM digi/reco
+      - Bias in x mostly solved by dropping first hit in GEM
+      - Win: does this change how we define the track centre?
+      - Would indeed work if you saved first hit and last hit, but G4 doesn’t save the exit hit
+      - [My internet dropped out]
+      - Doug: should have energy because of number of electrons. Us: G4 isn’t simulating shower, it just propagates a single charged particle.
+      - Doug suggests we could exclude points with no deposited energy from calculation, but not clear how this interplays with the point above
+
+Bishoy updates
+   - Updated config structure
+   - Ethan: asking about plugin configuration naming etc
+      - Bishoy: in either old or new scheme, when you have a tag looking for library, tells is that’s what it should be
+      - To add: sensible error message if lib file doesn’t exist
+   - Ethan: used to just call init files in cooker source directory. Is that being changed? 
+      - Bishoy: I think so - because in principle you can run cooker from anywhere. So should be able to do with whatever is installed. So this should solve that problem
+   - Default is to not use XML
+   - Cedar problems persist
+   - Ethan: speed test for a similar config? To do.
+
+Does anyone know how to use Ansys?
+   - Xiaxing does, and is at MIT this week. She has not got experience with heat stuff specifically though, she works on magnetic fields
+   - Doug suggests COMSOL is a better fit. They used to have people who knew how to use it but not anymore
+   - Jim does thermal modelling but has been told to ignore us
+   - Mike might be able to find someone at UBC but doubts it
+   - Software: Laura thinks we get ANSYS but not COMSOL through UBC
+   - Mike: can we just do this experimentally? Maybe - to bother Thomas about it
+
+Magnet stuff
+   - Some discussion; I had to leave. Seems conclusive that shift looks likely, though
+
+
+## November 26, 2024
+
+   - Cancel the integration meeting due to American Thanksgiving
+
+Win update
+   - Added documentation on coordinate system to the sim doc (yay!!)
+   - Updating histogram type for 2D hosts?
+      - What about naming scheme? 
+      - We seem to be talking about a fast TH1 wrapper that Jan wrote and whether it’s still recommended or not
+   - Do we want histos for floats or just for doubles?
+      - We want double as default for sure
+      - Floats can be needed for higher dimensional histograms where we otherwise eat vast amounts of memory, but should be used with careful consideration
+
+Bishoy & Sid both no updates today
+   - Request that Bishoy actually present the new structure at some point
+   - Daniel wants to know if we have done a study on particles bouncing on the collimators
+      - We haven’t; he could if he would like. 
+      - Conclusion: worth a study
+
+Quick look at the magnet results
+   - Laura to possibly follow up with Doug to just extract other coordinates
+   - Otherwise need interpolation - she’ll try that first
+   - Once we are happy, can get back to Shaquille to do the rest
+
+
 ## November 19, 2024
 
 Welcome Xavier
