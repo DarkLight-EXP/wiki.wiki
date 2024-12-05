@@ -1,5 +1,9 @@
 Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by topic below. Individual wiki pages can also be accessed via the menu at right.
 
+## Shared to-do list
+
+[To-do list link](https://docs.google.com/spreadsheets/d/1YiLYLN5g1c7RISd76wt4eBIAec4sF3-1vEQXfN1U0O4/edit?usp=sharing)
+
 ## Collaboration organisation
 [[Membership list|Collaboration-List-(2022)]]
 
