@@ -1,16 +1,15 @@
 Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by topic below. Individual wiki pages can also be accessed via the menu at right.
 
-## Shared to-do lists
+## Task organisation
 
-[To-do list link](https://docs.google.com/spreadsheets/d/1YiLYLN5g1c7RISd76wt4eBIAec4sF3-1vEQXfN1U0O4/edit?usp=sharing)
+[[Shared to-do and responsibilities list|Shared-responsibilities-list]]
 
 [Stephi's timeline](https://triumfoffice365-my.sharepoint.com/:x:/g/personal/sradel_triumf_ca/EfxckGVG1dxLs_6bwfNH4esBqTt8pbMifGaOfacHv5usYQ?e=W0PH5q&nav=MTVfezRBNkFFMzdGLTRFMjQtNEJERi05QkIzLUNGMDZGRjkzNzFEOH0)
 
+
+
 ## Collaboration organisation
 [[Membership list|Collaboration-List-(2022)]]
-
-[[Shared responsibilities list|Shared-responsibilities-list]]
-
 
 ## Experiment status and design
 
