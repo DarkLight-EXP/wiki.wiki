@@ -1,3 +1,19 @@
+## December 10, 2024
+
+Thermal properties of collimator
+   - Maybe having to change the materials anyway? Outstanding point, email thread ongoing. Need Philip’s input
+   - COMSOL available at Stony Brook but not UBC or MIT. Looks hard to use. Preference from SBU to not do this
+   - Circle back to Thomas on back of the envelope estimate: can we do something easier
+
+Magnet mapping
+   - Doug thinks something is still off
+   - Laura will send photos of measurement setup
+
+Ethan updates:
+   - Q to Laura: status of the GEMs?
+      - Haven’t been successfully triggered & read out.
+Bishoy waiting on an MR to go in.
+
 ## December 3, 2024
 
 Field mapping
