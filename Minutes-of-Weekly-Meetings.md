@@ -4,6 +4,24 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ## December 4
 
+Win chairing
+
+SBU
+   - No analysis update today, but there will be some student presentations soon
+   - Ethan is traveling to Bates
+MIT
+   - James: Checking out the chambers and pumping. No shipment until the New Year, but it will be done at the beginning of January, possibly before the collaboration meeting.
+   - Joe: Finishing up the lead shielding (for GEM and Trigger) design. New drawing file will be set out soon!
+TRIUMF
+   - Gabby: No news about trigger, working on getting coincident hits.
+   - Laura: Computer is working, can be accessed through ssh now.
+   - Kate: Wrapping up on the reviews. Drafted timeline for 30 MeV (requested by the gate review committee). Will send out this soon. Also getting James and Joe's drawing signed off. Collimator is set back because the cooling system is not compatible with copper piping. The central material of the collimator needs to be changed. Laura and Ethan are looking at using COMSOL to do some simulation and modeling. Also, register for collaboration meeting! Reservation will be made soon! Invitation letter will also be made soon!
+   - Stephanie: Beam is up but had some stability issue last week. Beam will be off Monday next week.
+
+No updates on the magnetic field map. 
+
+## December 4
+
 Kate chairing
 
 Magnetic field mapping
