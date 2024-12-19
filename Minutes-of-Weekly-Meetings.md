@@ -8,8 +8,8 @@ Win chairing
 
 SBU
    - No analysis update today, but there will be some student presentations soon
-   - Ethan is traveling to Bates
 MIT
+   - Ethan is traveling to Bates
    - James: Checking out the chambers and pumping. No shipment until the New Year, but it will be done at the beginning of January, possibly before the collaboration meeting.
    - Joe: Finishing up the lead shielding (for GEM and Trigger) design. New drawing file will be set out soon!
 TRIUMF
