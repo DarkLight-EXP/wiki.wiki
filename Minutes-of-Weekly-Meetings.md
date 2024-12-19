@@ -2,7 +2,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
-## December 4
+## December 18
 
 Win chairing
 
