@@ -4,7 +4,7 @@ Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by t
 
 [[Shared to-do and responsibilities list|Shared-responsibilities-list]]
 
-[Stephi's timeline](https://triumfoffice365-my.sharepoint.com/:x:/g/personal/sradel_triumf_ca/EfxckGVG1dxLs_6bwfNH4esBqTt8pbMifGaOfacHv5usYQ?e=W0PH5q&nav=MTVfezRBNkFFMzdGLTRFMjQtNEJERi05QkIzLUNGMDZGRjkzNzFEOH0)
+[Integration timeline and checklist](https://triumfoffice365-my.sharepoint.com/:x:/g/personal/sradel_triumf_ca/EfxckGVG1dxLs_6bwfNH4esBqTt8pbMifGaOfacHv5usYQ?e=W0PH5q&nav=MTVfezRBNkFFMzdGLTRFMjQtNEJERi05QkIzLUNGMDZGRjkzNzFEOH0)
 
 
 
