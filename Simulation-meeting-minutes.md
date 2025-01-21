@@ -1,3 +1,16 @@
+## December 17, 2024
+
+General
+   - No meeting for the next two weeks, will reconvene on January 7th
+
+Ethan
+   - Passed some high statistics FLUKA results to Roger at TRIUMF so they can put them in the vault.
+
+SBU
+   - Sid added GEM track tree, will do pull request
+   - Daniel added trigger supports, seeing some hits from the lower bar but Win has moved trigger along the GEMs. She will move it back to match with was is in the SolidWorks.
+   - Other students are starting work on GEM position with pass resolution and the GEM board. Possibly adding readout strips to GEMs.
+
 ## December 10, 2024
 
 Thermal properties of collimator
