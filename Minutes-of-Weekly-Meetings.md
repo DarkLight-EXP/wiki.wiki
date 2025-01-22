@@ -37,7 +37,7 @@ TRIUMF (2)
    - Counting room secured, but eLinac control room backup will still be in there. May be used during the summer, but we have preference. 
    - Debating desk configurations, going with straight desk as opposed to L-shape
 
-## December 18
+## December 18, 2024
 
 Win chairing
 
@@ -57,7 +57,7 @@ TRIUMF
 
 No updates on the magnetic field map. 
 
-## December 4
+## December 4, 2024
 
 Kate chairing
 
@@ -98,7 +98,7 @@ Shipping dates and TRIUMF resources:
    - Richard: wants everyone to acknowledge that MIT is also short of resources
 
 
-## November 27
+## November 27, 2024
 
 Kate chairing
 
@@ -152,7 +152,7 @@ SBU
    - Win found bug in simulation with single thread mode. Investigating.
 
 
-## November 20
+## November 20, 2024
 
 Jan chairing
 
@@ -197,7 +197,7 @@ SBU
    - Get the last two documents signed off today - Jan is happy to go ahead
 
 
-## November 13 
+## November 13, 2024 
 
 Kate chairing
 
@@ -248,7 +248,7 @@ Collaboration meeting? TODOs:
    - [Somebody at Stony Brook] Make an Indico with dates on it and email everyone about it
 
 
-## November 6
+## November 6, 2024
 
 Jan chairing
 
@@ -313,7 +313,7 @@ Concrete hut
    - TODO Kate: draft and send around a statement on the hut, resolving the issue as above.
 
 
-## October 30
+## October 30, 2024
 
 Kate chairing
 
@@ -358,7 +358,7 @@ Doug H:
 Measuring the GEM dimensions: Joe to send request and we will send measurements
 
 
-## October 23
+## October 23, 2024
 
 Kate chairing
 
@@ -417,7 +417,7 @@ AOB
       - Win to do overview then, Ryan to do GEMs talk?
 
 
-## October 2
+## October 2, 2024
 
 Kate chairing
 
