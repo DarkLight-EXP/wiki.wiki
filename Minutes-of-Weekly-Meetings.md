@@ -2,6 +2,41 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 22, 2025
+
+Jan chairing
+
+MIT
+   - Joe is sick, which impacts the shipping coordination. Expect delays but Jim is going to help out.
+   - Jim found a company that can do the collimator weld, but TRIUMF found someone who can hopefully do it in house. This will be the backup if the TRIUMF option doesn't work out.
+
+TRIUMF
+   - Need to make a decision about JLab and the MOU. Should incorporate some JLab people in the ammended version of it to be released at a later date. Mike will follow up with Oliver K.
+   - Server position: Stephi: Mike from controls says the servers need to be locked so we need to confirm with Steve that our setup is ok. Mike thinks Steve approved this for us last summer.
+
+GEMs
+   - Got GEM readout working at TRIUMF at the end of the collaboration meeting by setting the latency much higher (using 9 vs. 5 or 6). Turned HV up to 3800 V as well.
+   - Using a trigger scintillator above and below the GEMs so they can look at tracks straight through. Took a run with the triggers covering along one short edge and then sliding it down to cover a different region, observed pedestal mapping across the GEM.
+   - Jan: cleaned up some of the GEM software with Laura
+   - Mike H: why aren't we collecting data overnight? Answer: DAQ does not stay stable for that long.
+   - Latching integrated into the GEM DAQ
+   - Jan: cleaning up MUSE code for use in the GEMs
+   - Laura: getting at error that kills the frontend, am investigating. 
+   - Jan believes this is due to an incomplete event being read out, advises to add a check that we have enough words in the readout routine before continuing
+   - Michael: has heard from Rui, 3 of the 4 had black electrical tape on them which was causing issues, cleaned up the soldering residue and replaced electrical tape with Kapton, no further issues found
+   - Only one has a short and needs the foils replaced
+   - Hoping to get the 3 GEMs back within a few weeks and ideally test them at Hampton and them send them to TRIUMF.
+   - Everyone is almost done JLab training, should be done by end of January.
+   - Ryan and Laura are going to start having weekly meetings Thursday at noon EST.
+   - Jan: does it make sense to send the ones from CERN direct to TRIUMF? Probably not. Should have a setup at Hampton.
+
+TRIUMF (2)
+   - Laura: cooling tube for the collimator acquired, were missing it last week, will deliver to welders
+   - Stephi: Met with controls and vacuum group, determining what we need to integrate with the elinac. Controls can’t do much in advance because it will interrupt the running system.
+   - Target ladder is not an issue, but other stuff. Changing anything else will interrupt the running of the eLinac.
+   - Counting room secured, but eLinac control room backup will still be in there. May be used during the summer, but we have preference. 
+   - Debating desk configurations, going with straight desk as opposed to L-shape
+
 ## December 18
 
 Win chairing
