@@ -2,11 +2,7 @@ Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by t
 
 ## Task organisation
 
-[[Shared to-do and responsibilities list|Shared-responsibilities-list]]
-
-[Integration timeline and checklist](https://triumfoffice365-my.sharepoint.com/:x:/g/personal/sradel_triumf_ca/EfxckGVG1dxLs_6bwfNH4esBqTt8pbMifGaOfacHv5usYQ?e=W0PH5q&nav=MTVfezRBNkFFMzdGLTRFMjQtNEJERi05QkIzLUNGMDZGRjkzNzFEOH0)
-
-
+[Shared to-do list](https://docs.google.com/spreadsheets/d/17ZQipk7hrhHMKIkH7NgX8mNZbqcx0eAG6KceL1h046g/edit?gid=0#gid=0)
 
 ## Collaboration organisation
 [[Membership list|Collaboration-List-(2022)]]
