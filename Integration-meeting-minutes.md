@@ -1,3 +1,22 @@
+## January 23, 2025
+   - Stephi had meeting with vacuum group, re integrating into EPICS. And met with controls. Needs a few things. Vacuum group, do we have plans for diagonostics around the chamber. Jim: we are using eLinac gauges. Have a free space where the IR camera. Jim: doesn’t think we need gauge on the chamber.
+   - Combo ion and neg pump: do we need two tables and readouts? Jim will get info on how to activate integrated neg. Jim is checking if we have an extra neg module for extra. Pump is underneath.
+   - Organizing a meeting between Jim and vacuum guys so they can talk directly
+   - Mesh between chamber and ion pump? Jim will check but he is pretty sure it doesn’t but that it is not needed.
+   - Doug P: usually don’t do on ion pump. Just on turbo.
+   - One’s a convectron gauge and one’s a hot filament.
+   - BPM body is now in front of the chamber
+   - Who is installing foils? Either Doug P or another group that is used to foil installation. The thin one will be fussy.
+   - Target ladder: has BeO on bottom. 
+   - Camera is not completely in focus anymore, Stephi was hoping we could maybe use it for beam size measurement, but may not be possible
+   - Doug P can maybe add the visual alignment thing to the target ladder frame at the same time as the target is changed.
+   - Crosshairs on the screen would screw up beam size measurements.
+   - On ladder instead of frame? Probably better.
+   - Make sure we check what position the targets are at. Doug P has the order somewhere
+   - Signals from spec magnets and Hall probe will be on DL system. No cross talk with eLinac? Jan: why? It is in EPICS. Stephi: limitation from controls group. Controls Mike doesn’t want cross talk. 
+   - Stephi will setup meeting with Mike (controls), and others to talk about setting this up.
+   - Flowmeter for water for magnets? Doug P: we will need that. We are providing it as far as Doug knows. Will have to go through Proteus. We would need to be responsible for the flow meter on the controls side. Will talk about in meeting. 
+
 ## November 21, 2024
 
    - Joe making a list of bits and pieces. Going to send us spare copper conflat rings, windows, etc
