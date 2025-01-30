@@ -1,3 +1,11 @@
+## January 30, 2025
+   - Joe is back, was helping out with getting the crates packed up.
+   - eLinac: swapped amplifier last week, the old one was dead. In the process of getting a new one ready. Working on running with the spare. Just broke due to old age. Something was going on with the electronics, were getting frequencies that were not expecting. Beam current is relatively stable, trying to do some longer runs before ramping up the energy. Stephi is pleased :)
+   - All CNSC docs are on Roxana’s desk. She’s working on getting them out.
+   - Filled in remaining to-do list items 
+   - Laura: checked up with SABR, second set of PMQs should be shipped next week. Collimator is in progress still, cooling tube needs to be bent into shape. Dropped off at the machine shop and then will bring it back to ATG.
+   - Power supply cable follow up: Doug P chatted with Marco and he has used most of what he had, will have to buy more through electrical services. Tim, Stephi, and Laura will chase down electrical services.
+
 ## January 23, 2025
    - Stephi had meeting with vacuum group, re integrating into EPICS. And met with controls. Needs a few things. Vacuum group, do we have plans for diagonostics around the chamber. Jim: we are using eLinac gauges. Have a free space where the IR camera. Jim: doesn’t think we need gauge on the chamber.
    - Combo ion and neg pump: do we need two tables and readouts? Jim will get info on how to activate integrated neg. Jim is checking if we have an extra neg module for extra. Pump is underneath.
