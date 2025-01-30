@@ -2,6 +2,31 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 30, 2025
+
+Laura chairing
+
+MIT
+   - Crates arrived yesterday, and are in the process of packing, need to hunt down a few things. Will be packing the next couple days, should go out next week.
+   - Discussion about import taxes
+   - New magnetic field map from ANSYS with the updated yoke design. New coordinate system, the MC will need to be adjusted accordingly. Ethan will add to G4.
+
+TRIUMF
+   - Server location discussion is moving forward
+   - Triggers: coincidence module is all fixed up can do final assembly next week.
+   - Mike: Peter (electronics) did measurement of cable heating 12 gauge with 4 wires, put in series put 5.1 A through it. 20 m long. Hottest part was at 31.8 deg, 8 deg temp increase from room temp. Going to pass it along to Mel and make sure he’s happy with it. What’s the voltage drop? Around a volt, for two lengths (40 m). Regulated on the distribution board. Found a coil at TRIUMF, might be enough for 80 m.
+   - Laura: cable question with the GEMs. What number of left angle vs right angle HDMI connectors to GEMs? 
+
+Hampton
+   - Rui opened the final GEM that actually had issues, shocked it and now it’s all good.
+   - So all four GEMs are good now. He’s going to do some more tests this week but if everything is good all four GEMs will be sent back in working order.
+   - Will setup on the bench at Hampton once they are received, then will select best 2 plus one spare and send to TRIUMF. Keep 3 at JLab for duplicate setup and for DAQ R&D.
+   - Michael’s training is finished, and Dulitha is also finishing his training. Ryan is done.
+   - GEM meeting with TRIUMF now on Thursdays.
+   - Ordered QSFP payload boards for optical readout upgrade. Collecting APV signal before readout.
+   - Requested PO updated for VTP order for Xilinx FPGA price increase.
+
+
 ## January 22, 2025
 
 Jan chairing
