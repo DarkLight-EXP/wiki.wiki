@@ -1,15 +1,28 @@
-## December 17, 2024
+## January 30, 2025
 
-General
-   - No meeting for the next two weeks, will reconvene on January 7th
+Daniel: Trigger acceptance with and without frame
+- Using random gun mode (flat distribution of momenta and angles within acceptance) to test acceptance. No big difference is seen between new and old set up.
+- Suggestion for next step:
+   - Try wider range of momenta
+   - More events at the edges. Trigger on edge events to understand them better.
+   - Threshold in simulation should match detector setup.
 
-Ethan
-   - Passed some high statistics FLUKA results to Roger at TRIUMF so they can put them in the vault.
+Magnetic field map
+- Redoing field map. Previously fiducial mark on magnet is not aligned with the design. 
+- Ethan is working on the plotting code to check the latest field map (will be uploaded soon).
 
-SBU
-   - Sid added GEM track tree, will do pull request
-   - Daniel added trigger supports, seeing some hits from the lower bar but Win has moved trigger along the GEMs. She will move it back to match with was is in the SolidWorks.
-   - Other students are starting work on GEM position with pass resolution and the GEM board. Possibly adding readout strips to GEMs.
+Sid:
+- Fixing GEMtrack.xml issue for the pull request. 
+
+Bishoy:
+- Talking to cedar maintenance people to get libraries we need to get cooker working. 
+
+Win and Gabby:
+- Doing source test and source test simulation.
+
+Laura:
+- GEM frontend up to date? Jan and Ethan will copy the latest version from MUSE when their computers are on.
+- Taking long runs with GEM, stable mostly but eventually crashed.
 
 ## December 10, 2024
 
