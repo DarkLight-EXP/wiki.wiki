@@ -1,3 +1,27 @@
+## February 06, 2025
+
+Magnetic field map: 
+- New field calculation from Xiaqing (pull request from Ethan created)
+- New field map from TRIUMF
+
+Xavier: simulation GEM readout plane update
+- Hit distribution has no difference
+- suggestion: Should compare resolution before and after update
+
+Win: mass recon problems/update
+- Bug in real vertex text file output
+- Fit predicted ip and oop distributions are narrower than real values
+  - Plotting issue?
+  - suggestion: Try without multiple scattering
+
+Sid: pull request updated for GEMtrack.xml 
+
+Laura: GEM digit and recon?
+- Save hits if energy dep is larger than average ionization energy for ar/co2
+- Truth matching: find the closest gem hit that is 1mm within recon hit
+
+Most importantly: Kate’s baby arrived!
+
 ## January 30, 2025
 
 Daniel: Trigger acceptance with and without frame
