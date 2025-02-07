@@ -2,6 +2,27 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 5, 2025
+
+Jan chairing
+
+MIT
+   - Packing things up. Going a bit slow as photos need to be taken as pieces go into the crate. Hope to ship by end of week.
+   - Drawing package: some discussion yesterday. Joe is working on making an all-inclusive package, but dealing with computer crashes. Jim was going to try to make a package without the TRIUMF parts, working on it. All coordinates relative to the cross over point.
+   - Should be all in the dropbox now.
+   - Ethan: magnetic field comparison. Taking over this from Laura. Doug emphasizes that need to use mag field calculation from Jan 9. Laura: the 25. deg angle is correct. Maximum is slightly off between simulation and measured. Still seeing differences. One difference: dropoff in the measurement, a single step around x = -55 mm, maybe a probe error? Need to clarify whether it is a 3D probe or not.
+
+TRIUMF
+   - No updates on the trigger this week
+
+Hampton
+   - Four GEMs have arrived back at Hampton from CERN. 
+   - Two VXS crates were delivered as well. Need to get them tagged and moved to JLab
+   - Working on work permits for continued GEM work. 
+   - Working on HDMI cables.
+   - LV power supplies and cables: estimating 300 m of 12 AWG. Can probably use 24 AWG for the sensing. Jan: can buy cable with two thick ones and one thin one in it.
+   - Can TRIUMF send Hampton 2-3 of the latching modules?
+
 ## January 30, 2025
 
 Laura chairing
