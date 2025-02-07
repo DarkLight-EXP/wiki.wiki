@@ -1,3 +1,10 @@
+## February 6, 2025
+   - Went through todo list, some notes and updates added there
+   - eLinac: cold box tripped so warmed up. Now cooling back down, nothing broken
+   - Had 18 h continuous beam before having a small trip (yay!).
+   - Hoping for three days of continuous beam next week with 27 MeV
+   - Then 30 MeV for three days post that
+
 ## January 30, 2025
    - Joe is back, was helping out with getting the crates packed up.
    - eLinac: swapped amplifier last week, the old one was dead. In the process of getting a new one ready. Working on running with the spare. Just broke due to old age. Something was going on with the electronics, were getting frequencies that were not expecting. Beam current is relatively stable, trying to do some longer runs before ramping up the energy. Stephi is pleased :)
