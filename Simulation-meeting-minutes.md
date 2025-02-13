@@ -1,3 +1,30 @@
+## February 13, 2025
+
+Bishoy: Cedar, problem of new branch reading xml 
+- Cooker is working on Cedar again
+- Found error in reading init files, it is taking longer than it should to run cookers for the new branch
+- New SBU undergrad will help testing new branch
+
+Ethan: Magnetic field map
+- Strong disagreement at the fringe field area
+- Alright agreement at the center
+- Jumps at ~ x = 130 mm, z = 80 mm (caused by nearby magnets?)
+- Other layers (different y) also have jumps (will check old maps to see if jumps are also there)
+- Background field?
+- Created question list for Shaquille
+
+Sid: Machine learning on mass reconstruction
+- Tried NN and XGboost
+- With smearing from physics effect, edge of distribution are harder to fit
+- Fit p, dispersive angle vs out of plane angle, with physics and no physics 
+- Take out part of the setup to widen data range
+- Chi2 vs tree structure 
+- Train on signals (with different masses)?
+
+Win: source simulation
+- added Sr90 gun, will compare result with data to tune simulation and digitization
+- Win and Laura will add more feature to messenger class to be allow change of geometry, trigger type, run number, output file name etc.
+
 ## February 06, 2025
 
 Magnetic field map: 
