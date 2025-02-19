@@ -2,6 +2,36 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 12, 2025
+
+Laura chairing
+
+TRIUMF
+   - Midas was down last week, now back up and running. Working on getting everything powered, should be able to take tests next week.
+   - eLinac: setting up for 3 days of continuous beam delivery at 27 MeV. Had some trouble with coldbox, now resolved.
+   - Everything was submitted to CNSC, waiting.
+   - Laura will send out doodle poll for integration
+
+MIT
+   - Finishing putting the packing, everything is loaded. Then need weight and then it will ship out hopefully by Friday
+   - Continuing to work on putting together the analysis
+   - Ethan, magnetic field: difference between mapped field and calculated field is now sub 1 cm. Scaled up calculation to account for the 200A measurement vs the 190A calculation. Things look better but still some open questions.
+   - Good to ask Shaquielle for another map, but want to agree on what the request should be so we don’t bombard him.
+   - Would like 3D mapping, think we can get 2D but probably not 3D.
+   - Doug H: verifies magnets are working, verifies shape, verifies magnitude. We’ll never use these anywhere. Won’t put it into the MC or the reconstruction. Jan disagrees, if we have a nice map we can put it into the simulation. Doug: would need 3D map. Probably another 15 or so measurements. Jan: C-slit, so don’t know the angles and they play a big role in the reconstruction. Doug: should get that from the calculated field. Jan: only if we trust it. Depends on how much work we can get, the rate of work we can do is limited. Time wise it might not be possible. Richard: completely independent calculation by Holger in COMSOL, worth comparing with Xiqing’s calculation.
+
+SBU
+   - Win: no updates, sim meeting last week: a couple new pull requests. See minutes there.
+
+Hampton
+   - Four GEMs have been moved to JLAB, package had been squeezed on one corner, but hopefully interior is all fine.
+   - Work permits are nearly final
+   - Organizing workspace
+   - Have been shopping for cables, adapters, and power supplies.
+   - 90 degree, angled cables only available from Amazon, adapters are available from more official places. Delivery to Canada from digikey Canada is maybe not possible.
+   - Timeline: Hooking up the 6 GEMs to N2 for a week. JLAB approval needed, so have started that. Hopefully will have sometime next week. Set up DAQ and prepare trigger next week. Week of the 24th, test everything and then ship stuff to TRIUMF in the first week of March.
+   - Have been some discussions about loaning some PPG32 modules from TRIUMF. Lending one module to HU until end of 2025 if possible. Jan is pretty sure LV TTL is what the MPD needs. Configurable for the trigger input but not the clock. Think the lack of NIM is hardware issue not firmware. Schedule a meeting with relevant parties for sometime next week. 
+
 ## February 5, 2025
 
 Jan chairing
