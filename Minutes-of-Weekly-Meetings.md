@@ -2,6 +2,35 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 19, 2025
+
+Laura chairing
+
+MIT
+   - Crate is due to be picked up later today by the shipper. Should ship either tonight or tomorrow. May arrive at TRIUMF on Monday or later that week.
+   - Doug will come out to TRIUMF in mid-March, Ethan will come in at end of March.
+   - Technical package: no updates. Engineering approval may be a bit more complex than we were originally assuming, need shortly.
+   - Magnetic field: Holger sent along Comsol sim, will compare.
+
+TRIUMF
+   - Trigger: can now hook up all 16 scintillators at once, KO made new analysis module.
+   - High strength PMQs arrived yesterday, passed to Tony.
+   - GEMs: working on latency scans and getting second GEM up and running.
+
+SBU
+   - See simulation meeting minutes
+
+Hampton
+   - Work permits now active and have workspace.
+   - Have unpacked the GEMs, are working on getting gas supply. Need to get cleared by safety. Should have by end of week.
+   - Working on getting Sr-90 source.
+   - Still shopping for cables and adapters, but should be soon
+   - VXS setup: need controllers. 
+   - Schedule has slid somewhat due to delay with gas, shipping will now be at end of March.
+
+
+
+
 ## February 12, 2025
 
 Laura chairing
