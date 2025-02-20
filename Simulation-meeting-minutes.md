@@ -1,3 +1,18 @@
+## February 20, 2025
+
+Win 
+- Had issue pulling latest COOKER update because of the case sensitivity issue of MAC. Problem is solved by moving cooker to a case sensitive volume.
+- Will merge all pull quest today
+- Will add documentation for COOKER installation
+
+Ethan, Douglass 
+- Looking at COMSOL field file, but format is strange, will ask to change to something more readable
+- Will compare Xiaqing’s field calculation with field from this file
+- Crate of equipments left MIT half hours ago
+
+Gabby 
+- Still having problems reading trigger data after switching power supply
+
 ## February 13, 2025
 
 Bishoy: Cedar, problem of new branch reading xml 
