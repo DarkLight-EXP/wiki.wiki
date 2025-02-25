@@ -1,3 +1,18 @@
+## February 20, 2025
+   - Tony: Additional PMQs received, Shaquielle is continuing magnet measurements and working on figuring out what’s going on with the interference and the power supply resolution. The frame designs did not include grouting, might be a bit tight to accommodate for uneven floor. 
+   - Doug P: looked at floor data, added enough room for feet and stuff. If floor is too high we can trim leg, if too low we can add grout.
+   - Stephi: during the installation, we have to have an account to pay for stuff. Can we use the regular grant account or do we need something separate? Can just use the PRJ account. 
+   - Doug H: crate left this morning from MIT. Should arrive next week.
+   - Doug P: can put crate in the proton hall extension. May have to put some stuff on the ehall roof. 
+   - Doug H: may come out when he gets back from Germany (around the 15th to the 23rdish). 
+   - Should we get timelapse camera for installation. Laura can ask Jesse, Doug P also has one from ARIEL target we could perhaps use for a while.
+   - Laura: we really need the technical package for gate review approval and engineering approval. This is becoming a bottleneck
+   - Magnetic field mapping: 3D would be quite long as would have to sweep twice. If we really wanted this, would require someone at TRIUMF to learn how to use the machine to run these.
+   - Probably the HAICU magnet causing the interference, still need to confirm.
+   - Really need to confirm what we actually want. Still want a good fringe field measurement. Need to decide on exact step size and how many planes we want. Might be able to get both fringe fields off one map, Doug P will check.
+   - Got the field map from Holger from Comsol. Format is a bit weird, will get Holger to read it out in the same coordinate system as the current map.
+   - Laura: Do we have a spare piece of beam pipe for the new PMQs? Doug P will check, otherwise we will need to order.
+
 ## February 6, 2025
    - Went through todo list, some notes and updates added there
    - eLinac: cold box tripped so warmed up. Now cooling back down, nothing broken
