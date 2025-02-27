@@ -2,6 +2,33 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 26, 2025
+
+Laura chairing
+
+MIT
+   - Shipment is hopefully progressing. Some questions about payment and the packing list.
+
+TRIUMF
+   - No trigger news. Haven’t heard back from KO about the ethernet cables.
+
+SBU
+   - Merged 2 PRs that were in progress. Most updated field calculation is now in G4. Trigger frame is now in as well. Most up-to-date solidworks model is in the process of being implemented.
+
+Hampton
+   - Started to set up trigger scintillator and trigger logic and the DAQ chain.
+   - No internet yet
+   - Still working on gas supply, then have to run nitrogen for some time before voltage can be applied.
+   - Sr-90 source acquired.
+   - Still shopping for cables and power supplies
+   - Shipping now scheduled for end of March
+   - Latching module: Laura needs to finish up latency scan and then link up with KO regarding testing rev 2 instead of rev 1. 
+
+AOB
+   - Doug H will be coming out to TRIUMF on the 16th of March. Ethan will come a couple weeks later.
+   - Need to hammer out dates for installing/commissioning for budgeting purposes.
+   - Laura will need to send out email to collect who needs invitation letters and who needs visitor status for installation.
+
 ## February 19, 2025
 
 Laura chairing
