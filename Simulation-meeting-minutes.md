@@ -1,3 +1,14 @@
+## February 27, 2025
+
+Win
+- Merged pull requests. Trigger frame is in. New field is in.
+- Mylar should wrap every two paddles, to be changed.
+- Xavier submitted GEM readout board update. Two modes (detailed strip mode, less memory intensive plane mode) available.
+
+Daniel
+- Will submit pull request for new solidwork model.
+
+
 ## February 20, 2025
 
 Win 
