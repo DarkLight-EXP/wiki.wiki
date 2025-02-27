@@ -1,3 +1,9 @@
+## February 25, 2024
+   - Ethernet cables: may need some for the trigger, Mike passed to KO
+   - Stephi: had a chat with Mike from controls. For this QRPP cycle we will not get any help from electrical services. Will have to fight for this next cycle.
+   - Questions about the B field: more than one file will need to be stitched together to get full map with the fringe field. A measurement takes around 26 hours. Need measurements on the inlet side or the GEM side? The GEM side is more interesting. Doug H still thinks it isn’t useful to do the full field map for tracking. The step: HAICU’s work permit has expired, so can’t test if that was the size of the step. Vertical step is a bit weird if it is another magnet, power supply resolution may not be sufficient? COMSOL simulation? It looks fine, but doesn’t map easily. Ethan has asked Holger to calculate with a 1mm grid instead of voxels. If Shaquielle has time, redo measurement and see if it was indeed the HAICU magnet causing the jump. 
+   - Technical package: seismic analysis has been running for the last week. Vacuum results can be up tomorrow. Laura will set up a meeting with Jim, Joe and Josh. 
+
 ## February 20, 2025
    - Tony: Additional PMQs received, Shaquielle is continuing magnet measurements and working on figuring out what’s going on with the interference and the power supply resolution. The frame designs did not include grouting, might be a bit tight to accommodate for uneven floor. 
    - Doug P: looked at floor data, added enough room for feet and stuff. If floor is too high we can trim leg, if too low we can add grout.
