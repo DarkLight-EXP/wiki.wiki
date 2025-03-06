@@ -1,3 +1,30 @@
+## March 06, 2025
+
+Win:
+- Xavier’s pull request (GEM readout board update) is merged. Will merged Daniel’s (STL files update) soon.
+
+Xavier:
+- updating documentation and is going to look at mass recon as well
+
+Bishoy:
+- will work on g4DL messenger class
+
+Laura:
+- adding “save” mode to save first hit in text file for gem hits.
+
+Sid:
+- mass recon, use XGBoost instead, LNN seems to be difficult to tune for us
+- Edge events are more difficult to fit. So used data that has wider range than acceptance to train, so that signal range is within the well fitted region
+- Working on COOKER plugins for this analysis
+
+Ethan:
+- How do we deal with the uncertainties in the field which can potentially change the mass reconstruction? Add uncertainties in GEM dx and dy and see change of mass resolution? 
+- New field map is obtained, no jumps. Problem was from power supply, it was not stabilized before data taking. 
+- We can’t get the full mapping for the magnets, because it will take a long time. Measurement will be done for the other magnet now. 
+- COMSOL calculation match with Xiaqing’s field calculation. 
+- Calculation still has some disagreement with measurements . Agreement at pole tip is better than sub percent, at the fringe field is worse, and not uniform. Maybe hall probe only measures 1 coordinate, and so it is not aligned with the axis (not perfectly horizontal for example). Maybe put this in simulation and see what happen to field?
+
+
 ## February 27, 2025
 
 Win
