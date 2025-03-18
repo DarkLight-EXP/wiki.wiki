@@ -2,6 +2,55 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## March 12, 2025
+
+Jan chairing
+
+TRIUMF
+   - Gabby: Crazing not a problem, finishing assembly and finalizing frame designs
+   - Laura: see integration meeting minutes
+
+MIT
+   - Jim uploaded some updated analysis for vacuum studies and seismic analysis
+   - Ethan: Laura requested some cable dose measurements for electrical services, think this is just a sanity check for them was Laura’s impression. If it is not too taxing to do, think we should just provide this for them.
+   - Ethan summarizes magnetic field status from the last couple weeks (see previous mintues)
+
+Hampton
+   - Have GEMs on N2, if HV goes well can take data with ArCO2 starting next week
+
+SBU
+   - Working on some simulation documentation
+   - Win will send around APS slides later today
+
+## March 5, 2025
+
+Laura chairing
+
+MIT
+   - Good agreement between Ansys and COMSOL calculations for the B field. Agrees with the bulk of the field map values between the pole tips. Still 30-50 G difference off the pole tips in the area where the coils are. What’s the difference? Ernie has a slightly different BH curve from Buckley can see if that changes anything. Don’t believe that will change anything, but worth checking.
+   - Shaquielle did some debugging on the TRIUMF side. 
+   - MIT will be having a separate meeting to hammer this out.
+   - Energizing magnets: ramp them up to 225 A and then ramp them back down to 200 A to allow everything to stabalize. Laura will check with Shaquielle about what he’s doing.
+   - Doug is here the 16th to 21st
+
+SBU
+   - Simulation: looks like some pull requests that got merged recently. Daniel is busy fixing a strange bug seen with Mac. We need to clean up the messenger class, work in progress.
+
+Hampton
+   - Trigger setup finished. DAQ is good as well.
+   - Now have access to Sr source. 
+   - 2 GEMs are now in nitrogen. ArCO2 in prep for second gas line.
+   - Still working on cable/power supply acquisition
+   - Two VTP boards were delivered this week. Looking for controllers. Will focus on this once GEMs are sent to TRIUMF.
+   - Ship via Fedex Express in early April, VXS setup sent later in the summer
+
+TRIUMF
+   - Waiting for new calibration from KO
+   - Crazing seems to have minimal effect on the timing resolution, some other issue but this seems unrelated
+   - 32 channel readout is up and running, DAQ is up and running as expected.
+   - Some high temperatures, but table is quite disorgainzed, but will start working on fan configurations. Will work on fan design to go on MIT frame.
+
+
 ## February 26, 2025
 
 Laura chairing
