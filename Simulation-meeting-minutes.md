@@ -1,3 +1,20 @@
+## March 13, 2025
+
+Daniel:
+- pull request for stl update is merged
+- electron PEEK is updated
+- simulation geometry is up to date with the latest solid work drawing (date of file?)
+
+Bishoy: 
+- added switch for GEM readout board (simplified design for visual vs detailed design with readout strips).
+- update is on new branch for testing the removal of using .xml
+- Cyrus tested the branch. branch will be merged soon after APS meeting.
+
+Gabby:
+- trigger setup is working again, will take source data tomorrow, 
+- will ask for ARIEL logo
+- Win will update logo/image/figure git repo
+
 ## March 06, 2025
 
 Win:
