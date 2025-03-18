@@ -3,7 +3,7 @@
 Daniel:
 - pull request for stl update is merged
 - electron PEEK is updated
-- simulation geometry is up to date with the latest solid work drawing (date of file?)
+- simulation geometry is up to date with the latest solid work drawing ([02/26/2025](https://www.dropbox.com/scl/fo/20mcd4xknkni5z7eaiurs/AO05ouFJAmR8CM_QXx-w9Bw/DARKLIGHT%20PROJECT%20PACKAGE%20FOR%20ARIEL/DARKLIGHT%20ARIEL%20-%20SOLIDWORKS%20MASTER%20MODEL_02_19_2025?rlkey=ixi1gzrkpahnu9ye87z2bf4ex&e=1&subfolder_nav_tracking=1&dl=0))
 
 Bishoy: 
 - added switch for GEM readout board (simplified design for visual vs detailed design with readout strips).
