@@ -1,3 +1,14 @@
+## March 18, 2025
+   - Tony: informal conversation with vacuum group, they seemed optimistic about getting the cleaning done in time. Won’t happen in the next two weeks, but should happen after that.
+   - Jim: How does moving it down into the hall work? Do the cleaning, cover ports with UHV foil, then move down into the hall. Alignment: we can help out. The more the merrier in terms of hands-on help.
+   - Stephi: should we have the hall cleaned in advance? Tony: maybe, not sure whether we have/need a tent and stuff. 
+   - Doug P: might be a big tent from the RFQ repair. Quasi clean room, only keeping dust out. 
+   - Shaquielle is pretty overloaded so probably can’t do much with the magnet mapping right now.
+   - Doug H is at TRIUMF. 
+   - Stephi: had 3 days of continuous beam delivery last week at 30 MeV, a few trips but 98% up time.
+   - Ethan: magnetic field, had done shift by eye but can now do a fit since we have resolved the jump in the field. After doing the fit the agreement is generally much better, in the pole tip have to 1% agreement. In the fringe fields still see some differences. Fit thinks we are off by 3 mm in the y direction. Think the probe may be at a slight angle going into the dipoles. The scale is also a bit off. The measured is at 200 A and the calc is at 192. Around 6% difference, should only be about 4%. Tony will check with Shaquielle about what the exact procedure was for when he checked the current. Ramp up may be part of the issue, will check with Shaquielle.
+   - Can just do one measurement between the pole tips with the MIT hall probe and power supplies. If it’s still off by the same amount we know this is not the issue.
+
 ## March 11, 2025
    - Laura updates: vacuum parts from the crate are being inventoried and then passed off to vacuum group to clean, productive meeting with electrical services, should be able to do what we need.
    - Jim: updated talk uploaded and window test video
