@@ -1,4 +1,20 @@
-## February 25, 2024
+## March 11, 2025
+   - Laura updates: vacuum parts from the crate are being inventoried and then passed off to vacuum group to clean, productive meeting with electrical services, should be able to do what we need.
+   - Jim: updated talk uploaded and window test video
+   - Josh: ANCOR well-established manufacturer, may need some weld information but not sure this is really that important. We’ll see what Josh actually wants before pursuring this further
+   - Discussion of upcoming QRPP.
+   - Laura will discuss with Ritu once she gets back from vacation
+   - eLinac: running at 30 MeV, everything looks really good. 3 kW power.
+   - Working towards running longer term. License enforcement system, needed to run with the collimator.
+   - Discussion about commissioning plans. Decision to run as expected as we can do target out runs with the 30 MeV beam and the low energy configuration
+
+## March 4, 2025
+   - Crate is in the process of being unpacked, Laura is inventorying everything for vacuum group that needs to be cleaned. Tony is checking with vacuums to see what their load is and whether we can get a clean room.
+   - Collimators for arms -> Jim has concerns because it’s tungsten and maybe shouldn’t go in the ultrasonic cleaner.
+   - Jim also would like to talk to whoever is taking out the PEEK. 
+   - Laura has various updates: haven’t heard back about power cables, mu metal has been located from Thomas, will follow up with Shaquielle about getting it cut to size. Have sourced all parts for the 2nd PMQ spool piece so that will be good to send to UBC to be welded once the PMQs have been mapped.
+
+## February 25, 2025
    - Ethernet cables: may need some for the trigger, Mike passed to KO
    - Stephi: had a chat with Mike from controls. For this QRPP cycle we will not get any help from electrical services. Will have to fight for this next cycle.
    - Questions about the B field: more than one file will need to be stitched together to get full map with the fringe field. A measurement takes around 26 hours. Need measurements on the inlet side or the GEM side? The GEM side is more interesting. Doug H still thinks it isn’t useful to do the full field map for tracking. The step: HAICU’s work permit has expired, so can’t test if that was the size of the step. Vertical step is a bit weird if it is another magnet, power supply resolution may not be sufficient? COMSOL simulation? It looks fine, but doesn’t map easily. Ethan has asked Holger to calculate with a 1mm grid instead of voxels. If Shaquielle has time, redo measurement and see if it was indeed the HAICU magnet causing the jump. 
