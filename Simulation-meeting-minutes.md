@@ -1,3 +1,9 @@
+## March 20, 2025
+
+- Ethan: magnetic field mapping. Holger and Xiaqing both have a calculation, Ethan noticed that there is a scale difference upon closer inspection. Ethan emailed Holger, waiting on answer. Xiaqing did ANSYS calculation with 192 A, we think Holger did 200 A but are double checking what he used for the number of turns and current.
+- Laura: put in pull request with the updated GEM hit procedure, and fix of write out mode for the mass reco code. 
+- Sid: no updates this week, work continues on the mass resolution code. 
+
 ## March 13, 2025
 
 Daniel:
