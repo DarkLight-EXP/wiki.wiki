@@ -2,6 +2,22 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## March 19, 2025
+
+Laura chairing
+
+MIT
+   - Shipping o-rings soon
+   - Ethan (magnetic field): see power supply issues from integration meeting, think it makes sense to switch over to the other dipole. Ernie: we don’t think there’s anything actually wrong with the magnets? No, power supply issue. Think we should change to the MIT power supply. After fit, we see better agreement. See discussion from integration meeting.
+   - Doug to Ernie: did we test the hall probes at MIT? No.
+
+TRIUMF
+   - Gabby: efficiency studies ongoing, working on the frame design with Philip.
+   - Laura: new frontend for the GEM code is making progress, but still debugging
+
+Hampton
+   - Dulitha: testing 2 GEMs that returned from CERN, done latency scan and now running cosmics. Will look at data tomorrow.
+
 ## March 12, 2025
 
 Jan chairing
