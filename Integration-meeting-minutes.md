@@ -1,3 +1,15 @@
+## March 25, 2025
+   - Laura received windows yesterday, also met with electrical services last week to get the ball rolling on that
+   - Jim: analysis and vacuum items? Vacuum cleaning should be fine, working on seeing about resources. 
+   - Timeline: don’t see any problem with beginning of May. PMOG QRPP only possible bottleneck.
+   - Doug H: how long is disassembly? Under a week.
+   - Target ladder: microswitches put in? Fair amount of work, should figure something out for this in advance. Include switches to the controls group. 
+   - Hot filament cable: need a long cable for hot filament gauge. Talk to Nagma and Dimo to see if they have a solution. Doug H sourced it from the company and it was $3000, will try to find another solution
+   - Stephi: planning to talk to Holger to get cables for collimator, and working on controls for collimator. Laura will follow up with Yetvart about collimator welding. 
+   - Doug H: Ethan will be here first week of April. Do we need people before May?
+   - Magnet mapping: don’t have the rated plug for the MIT power supply. Existing power supply will work that’s already on the rack. 
+
+
 ## March 18, 2025
    - Tony: informal conversation with vacuum group, they seemed optimistic about getting the cleaning done in time. Won’t happen in the next two weeks, but should happen after that.
    - Jim: How does moving it down into the hall work? Do the cleaning, cover ports with UHV foil, then move down into the hall. Alignment: we can help out. The more the merrier in terms of hands-on help.
