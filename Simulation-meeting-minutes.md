@@ -1,5 +1,5 @@
 ## March 27, 2025
-Bishoy, messenger class and test branch update
+Bishoy
 - Will merge the branch with new parser soon, it will default to use the old xml, but can be set to use new custom parser with -DUSE_XML=OFF when compiling code
 - For new parser, space before and after “,” is fine, around “=“ is not ok (will check if code allow more flexibilities)
 - Code has been tested on Cedar
@@ -7,10 +7,11 @@ Bishoy, messenger class and test branch update
 - g4DL messenger update: now can set what gem readout board mode to use in .Mac (gemviz vs gem batch)
 - Add movable target ladder (or switcher)?
 
-Win, new pull request for python scripts
+Win
+- new pull request for python scripts
 - All scripts are in python_scripts dir under g4darklight now
 
-Sid: mass recon update 
+Sid 
 - Updated python code for xgboost training to be easier to use
 - Edit .json for data file, then run one python command to run xgboost training 
 - Will submit pull request and update readme
