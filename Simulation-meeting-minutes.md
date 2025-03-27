@@ -1,3 +1,25 @@
+## March 27, 2025
+Bishoy, messenger class and test branch update
+- Will merge the branch with new parser soon, it will default to use the old xml, but can be set to use new custom parser with -DUSE_XML=OFF when compiling code
+- For new parser, space before and after “,” is fine, around “=“ is not ok (will check if code allow more flexibilities)
+- Code has been tested on Cedar
+- Maybe change $HOME to $COOKERHOME for more flexibility in the init path
+- g4DL messenger update: now can set what gem readout board mode to use in .Mac (gemviz vs gem batch)
+- Add movable target ladder (or switcher)?
+
+Win, new pull request for python scripts
+- All scripts are in python_scripts dir under g4darklight now
+
+Sid: mass recon update 
+- Updated python code for xgboost training to be easier to use
+- Edit .json for data file, then run one python command to run xgboost training 
+- Will submit pull request and update readme
+- Tested reading model using c++. It works and will implement this to COOOKER
+
+Daniel
+- Presentation next week
+- Studying trigger hits and gem hits affected by frame and support structure
+
 ## March 20, 2025
 
 - Ethan: magnetic field mapping. Holger and Xiaqing both have a calculation, Ethan noticed that there is a scale difference upon closer inspection. Ethan emailed Holger, waiting on answer. Xiaqing did ANSYS calculation with 192 A, we think Holger did 200 A but are double checking what he used for the number of turns and current.
