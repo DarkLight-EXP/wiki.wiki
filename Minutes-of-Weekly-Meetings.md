@@ -2,6 +2,32 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## March 26, 2025
+
+Jan chairing
+
+MIT
+   - Doug will make a list of people coming to TRIUMF so that Laura can add as visitors
+   - Magnet: mostly resolved. Ethan will do some fine-tuning. Absolute scale is still an issue. Shaquielle will do new power supply and proper ramping procedure. Hopefully that should solve the scale issue.
+   - Windows sent to TRIUMF were a spare set. 
+
+TRIUMF
+   - Laura has meeting with Steve re:computers on Friday
+   - Had meeting with electrical services last week, ball is rolling there
+   - Tube is still missing
+   - Will send numbers from Ethan regarding dose on the cables to electrical services
+   - Stephi: new operator is trained
+   - Gabby: triggers are almost ready to fuse with the GEMs once Laura is ready and a couple things have been ironed out
+
+Hampton
+   - Had a power outage, so had to restart run. Everything booted back up and taking cosmics again.
+   - Timeline still on track for shipping to TRIUMF
+   - Doug H: do we have spare APV cards? Laura has a couple at TRIUMF, should check on if we can find some more.
+
+SBU
+   - Win: working on mass reconstruction code still with SBU crew, Bishoy will also have update for simulation meeting.
+   - Doug H: how’s the slow control? Jan: waiting on computers to be plugged in. Laura will hopefully have this resolved on Friday, otherwise she will find an interim solution.
+
 ## March 19, 2025
 
 Laura chairing
