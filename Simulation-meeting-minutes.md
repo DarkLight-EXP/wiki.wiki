@@ -1,3 +1,29 @@
+## April 03, 2025
+Win
+- testing latest root with c++20 on Mac
+- Please send root/geant4/cooker compilation notes if you have any
+- Xavier is able to create vertex plugin to read gem track output tree and reconstruct mass 
+
+Sid
+- How to load trained xgboost model? 
+- Use tools to convert model then we don't need to link python lib 
+- Talk to Laura (Onnx) and Kyle and Jan (function in TMVA in latest ROOT) about available methods
+
+Ethan & Laura
+- both GEMs are reading out 
+- Next week will talk about absolution field scale. New field is measured with new power supply, difference between measured and calculated is larger now (7% difference in total)… we could scale this away in data but why is probably there?
+- Did they turn current to higher than bring it down to target current? Current measured field is too high compared to calculated.
+- All calculations agree within a percent
+- Can use scattering elastic peak to define field and current
+- Coil has more turns than we think? (We expect 60 turns.. not likely this is wrong, but it is hard to check. Cannot see coil but can measure resistance.)
+- Going to measure another dipole and see if difference is consistent
+- Use another probe?
+- Power supply is not the one we have
+
+Bishoy
+- Everyone please test new branch. Will merge code next week.
+
+
 ## March 27, 2025
 Bishoy
 - Will merge the branch with new parser soon, it will default to use the old xml, but can be set to use new custom parser with -DUSE_XML=OFF when compiling code
