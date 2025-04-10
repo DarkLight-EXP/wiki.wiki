@@ -1,3 +1,7 @@
+## April 10, 2025
+- Xavier tested new branch, the old stuff is still working
+- SBU DL workfest tomorrow
+
 ## April 03, 2025
 Win
 - testing latest root with c++20 on Mac
