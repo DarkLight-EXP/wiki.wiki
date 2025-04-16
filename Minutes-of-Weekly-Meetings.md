@@ -2,6 +2,60 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 16, 2025
+
+1. NSERC Review Comments
+    1. Mike is sending around the NSERC review comments to the non-Canadians for their reference
+2. Friday and Monday are days off for UBC/TRIUMF
+3. Jan needs to write DOE progress report
+    1. Needs to explain why we are late
+    2. Plan is still to leverage JLab to help fund 50 MeV
+        1. Ongoing details TBD
+        2. Bob is in contact with JLab and it looks like TRIUMF can afford to make some necessary changes
+        3. Still need to bring it to TRIUMF and install it
+        4. Michael Kohl’s carryover is in an unclear state
+            1. Need’s some follow-up with JLab people
+            2. Might be able to involve a student on design work
+    3. Jan has some money from last year, but was encouraged not to spend it
+        1. Is encouraged to come up with obligations for this money and include this in yearly update
+    4. Run toward end-ish 2027
+    5. TRIUMF is shutdown all of 2026
+4. Doug met with Joe about APV backplane supports
+    1. Encourages a meeting between Bates and TRIUMF to confirm dimensions and what needs to be modified
+    2. Joe shows the design and confirms a few details with Laura
+    3. Reconfirm that the only issue is the slots that connect the APV support to the GEM
+    4. Laura will communicate with Joe
+5. Laura is coordinating with service groups to get things ready for installation
+    1. Took apart target chamber yesterday and will hopefully start cleaning later today
+    2. Will meet with Jim to discuss cleaning spectrometer
+    3. Steffie mentions TRIUMF would like a plate on the magnets with nominal operating parameters, wondering how to attach them
+    4. Ethan asks about mapping the other magnet
+6. Michael has submitted all his requisitions, and they are being processed by Hampton
+    1. Jan asks to see Michael’s DOE progress report so they can coordinate
+    2. Manju may go out on May 5? Might change dates depending on shipping dates
+    3. TRIUMF electrical services needs to inspect power supplies before they can be installed, so should be sent soon
+    4. Might have some spare APV cards from Hall A to be sent ASAP, and maybe further spares later
+    5. MPDs, might have three extra at JLab in his group. Others are being repaired, should receive 5 back at some point
+    6. Ryan is looking at GEMs at Hampton to identify best 3 to see which to send
+    7. Michael plans on arriving on May 19
+    8. Everyone should book TRIUMF House sooner rather than later
+7. Konstantin wants to update OS on VME crate computer before the PPG32 clock can be tested
+    1. Unclear when this will happen or what OS to use
+8. Gabby
+    1. Needs to talk to Konstantin about trigger data format
+    2. On track to have things ready for installation
+9. MOU
+    1. Need signature from TRIUMF
+    2. Laura in talks with Anne about signing
+10. Win and Bishoy
+    1. Had a hackathon last week to develop code at SBU
+    2. Some strange bugs in Sid’s computer running cooking
+    3. Overall quite productive
+11. PADME Results
+    1. Obviously not convincing, but not ruling anything out
+    2. Keep going!
+
+
 ## March 26, 2025
 
 Jan chairing
