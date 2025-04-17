@@ -1,3 +1,28 @@
+## April 17, 2025
+Bishoy
+- Will merge branch this Friday
+- Will present next Wednesday
+
+Xavier
+- Working on mass recon and vertex recon with polynomial, helping sid debug gemTrack
+- Will create mass recon plugin (the calculation code in currently in his vertex recon code)
+
+Sid
+- Rewriting gem track plugin
+- Vertex recon with xgboost, everyone will need to install xgboost
+- Creating vertex tree
+
+Daniel
+- Working on trigger frame study (need result for Gabby soon)
+
+Ethan
+- Magnetic field, no new mapping yet, Shaquille is on vacation until next Thursday
+- Investigating shift schedule software, probably need to write something custom (Jan will do this). 
+- Using excel sheet to collect people’s availability
+
+Laura
+- GEM updates coming soon
+
 ## April 10, 2025
 - Xavier tested new branch, the old stuff is still working
 - SBU DL workfest tomorrow
