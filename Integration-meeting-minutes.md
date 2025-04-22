@@ -1,4 +1,4 @@
-## 4/22/25
+## April 22, 2025
 1. Laura has collimator in COMSOL
 2. Making progress in cleaning DL chamber/spectrometer/etc.
 3. Sending off work permit requests in the next day or two
