@@ -1,3 +1,11 @@
+## 4/22/25
+1. Laura has collimator in COMSOL
+2. Making progress in cleaning DL chamber/spectrometer/etc.
+3. Sending off work permit requests in the next day or two
+4. Still on schedule for disassembly in first week of May
+5. Shaquielle should be back on Thursday to map the next magnet
+
+
 ## March 25, 2025
    - Laura received windows yesterday, also met with electrical services last week to get the ball rolling on that
    - Jim: analysis and vacuum items? Vacuum cleaning should be fine, working on seeing about resources. 
