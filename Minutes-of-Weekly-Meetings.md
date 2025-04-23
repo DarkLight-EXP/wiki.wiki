@@ -2,6 +2,41 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 23, 2025
+
+1. MIT
+    1. Have a plan for the APV supports
+    2. Jim wants to hear from Joe about what Joe has done before moving forward
+    3. Joe is on vacation for the next week and a half, so unclear when this will actually get done
+    4. Still on schedule for deconstruction of beam line in first week of May
+    5. Collimator may take a little longer than anticipated, may interfere with deconstruction as shielding blocks need to be craned out 
+2. Collaboration Meeting
+    1. Set for July 2-4, maybe cut the 4th depending on agenda
+3. Maybe a mini-post installation meeting on May 29? 
+    1. Laura will send around a poll
+4. Cleaning chamber progressing
+    1. Needed to order a conflation for the top of the chamber
+5. Ernie is putting together a magnet data sheet
+6. Trigger paddles
+    1. Tomorrow Gabby and Mike are putting trigger paddles into the frame
+    2. Is the TDC understood?
+        1. Not completely, Konstatin feels it is well understood so things can be installed and maybe moved to above GEMs
+7. Jim appears and wants all emails between Laura and Joe
+    1. Seems to want to wait for Joe
+8. Ross is wondering about travel dates for him
+    1. Suggested first or second week of June
+9. Michael Kohl
+    1. Shipment hoping to get in before May 13
+    2. Hoping to get it out within the next week
+    3. Orders have not all been placed yet
+        1. Waiting for paperwork
+    4. Still need to select which 3 GEMs to ship
+10. Ethan
+    1. Needs to send around the TRIUMF Presence sheet
+11. Work permits/computing accounts
+    1. Jim and Brian are mostly setup, will need to do in person training when they arrive
+    2. Work permits otherwise are in progress, radio silence from HR at this point
+
 ## April 16, 2025
 
 1. NSERC Review Comments
