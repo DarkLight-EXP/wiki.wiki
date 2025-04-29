@@ -1,3 +1,21 @@
+## April 29, 2025
+
+1. APV Supports
+    1. Doug has redesigned and sent drawings to Jim
+    2. Jim will find out if MIT can make it today/tomorrow
+2. Rad Safety
+    1. Steffie wants hard numbers on residual dose near target after beam off and target activation
+    2. Ethan will provide those numbers. Everything will be safe
+3. EHall
+    1. Is now open, can begin moving things down into the hall once cleaned and tested
+    2. Keep in mind it is dusty
+    3. Can’t bring down final dipole until it is mapped, others are good to go
+4. Bates
+    1. Will bring some of the 14 inch conflats for the vacuum chamber
+    2. Tools will be provided by TRIUMF.
+    3. Bring safety boots!
+
+
 ## April 22, 2025
 1. Laura has collimator in COMSOL
 2. Making progress in cleaning DL chamber/spectrometer/etc.
