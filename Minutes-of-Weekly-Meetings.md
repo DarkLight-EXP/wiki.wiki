@@ -2,6 +2,45 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 30, 2025
+
+1. TRIUMF
+    1. Mostly done with cleaning
+    2. Ehall is essentially ready for us to move into
+    3. The hatch will need to be opened to access collimator area
+        1. Schedule for Monday
+        2. Collimator still being welded. Needed to wait for jogs that should have arrived today
+        3. Beam pipe section needs to be welded at UBC
+2. Bates
+    1. New APV support is going to be machined at Central Machining ordering stock now
+    2. Jim will bring it out with him, not shipping
+    3. 
+3. TRIUMF again
+    1. Delay testing out Konstantin’s module
+        1. Needs to be updated to produce LVTTL clock out
+    2. Unclear why delay, do we need to actually install a new OS on VME computer? Maybe need to network boot, but servers are on separate network from DAQ at this point, might be connected by end of week
+    3. Should be that a spare module can be updated at Konstantin’s desk and inserted. Seems Konstantin wants to use VME scripts to reprogram the one sitting in the crate.
+    4. Need drivers for new OS, unclear where they are
+    5. Jan believes VME computer is 64 bit architecture even though it is booting 32 bit OS
+4. Person power
+    1. Do we have enough people to actually run?
+        1. We hope so
+        2. Hopefully have enough operators to run 24/7
+            1. 2 for June for commissioning
+            2. 3/4 fully trained in principle
+        3. Summertime will be hard for operators
+        4. Fall will be hard for DL shifters
+5. GEM Group
+    1. Orders are being made now, just approved yesterday
+    2. Preparing to select items for shipment, hopefully happening next week
+    3. Shipment should still arrive when Manju does
+6. Funding
+    1. How much carryover exists?
+        1. Jan has maybe 30k
+        2. Michael has maybe 40k from two years ago, 60k from this year. Maybe 100k
+        3. Totally unclear what the true status is
+
+
 ## April 23, 2025
 
 1. MIT
