@@ -1,3 +1,36 @@
+## May 01, 2025
+Win
+- most updated version of Xcode, geant4, root should work with cooker
+
+Xavier
+- separated mass recon and vertex recon
+
+Ethan
+- pull request is merged
+- Added find xgboost in cmakelist
+- Will check code compatibility with recent version of cmake and boost (done for muse but will do the same for darklight)
+- FLUKA, sent numbers to Stephanie
+
+Sid
+- Flying to TRIUMF
+
+Daniel
+- Trigger frame study update
+- Frame does not affect active region
+- Small effect on nonactive region, but more statistic is needed to confirm the efficiency change
+- Will check GEM next
+- Will add more trigger option in Geant4
+
+Bishoy
+- New parser and XML are both available, change to what you want in build option. Default is xml’
+- New config take advantage of multi-map to pair stuff
+- Code works on Cedar
+- Function order in startup tag etc. are not preserved, will update
+- “Empty space” is fine (ie A = B is the same as A=B)
+- Load init with @include. If error is made, message will be printed to tell you which line is wrong
+- See slides for examples
+- Init for loading parameters are very similar to before. Parameters for the most recent run will be kept. It is ok to not have the “id”, just - leave it empty. Example in gemini.xml.
+
 ## April 17, 2025
 Bishoy
 - Will merge branch this Friday
