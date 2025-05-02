@@ -2448,7 +2448,48 @@ E-linac:
 
 [Gap without minutes taking system.]
 
-**January 10, 2023** - General Meeting: [https://indico.mit.edu/event/672/](https://indico.mit.edu/event/672/)
+## November 22, 2023
+
+GEMs:
+   - Controller is working
+   - Want to talk about APV support design. 
+   - If we’re gonna 3D print them, can probably do Solidworks native files. 
+   - Length is 500 mm at longest edge 
+      - Doug can do 256 mm so if we can do two halves and glue them together, we’d be good.
+   - Or easy to G10. Could do it in the scintillator shop. 
+
+Trigger
+   - 2 new boards installed on the top counter. One is on the bottom counter. Konstantin reading out all 8 counters.
+   - Solved the problem with wiggles in the spectrum. Slightly better than 400 ps right now and took some data yesterday. 
+   - Next is test the distribution card and look at the temperature sensors on the boards, and check that we can do the fine control of the bias voltage. 
+   - Order has been placed but have to give them the go ahead in case there’s any other changes.
+
+Chambers
+   - Jim in process of transferring files and getting data vault up to date. Meeting Monday to confirm. 
+   - For magnets, Ernie writing up a bid package to send out by Friday. Designs complete at this point.
+   - No news yet on delivery date from manufacturers
+   - Will send a copy to us when it’s done. Will also send FEA report when available.
+
+Simulation
+   - Let’s check in on Monday.
+
+Other
+   - Richard has been looking at electron scattering from carbon
+   - Various papers on elastic, Moller, and multiple scattering from carbon from Illinois in 1951.
+   - Richard will look into this and let us know
+
+Kate to track down BBN results
+
+E-linac
+   - No news from e-linac
+   - Still a bit of a water pressure struggle but people are looking at it
+   - Started cooldown and moving towards a running system
+
+Me and Jan can take turns chairing.
+
+
+## January 10, 2023
+General Meeting: [https://indico.mit.edu/event/672/](https://indico.mit.edu/event/672/)
 1. Chris updates about the additional hardware on the target chamber (see sample [image](https://indico.mit.edu/event/672/attachments/697/1172/darklight%20model%20update.png)
 ) uploaded to indico).  Doug Preddy asks how hard it is to access the neg pump for service.  Chris clarifies that there's no moving parts or likely reason to access it for service, save to bake it out.  Can be removed without affecting the alignment.  Thermal cycling won't affect alignment either.
    1. Ross asks what the desired alignment precision is.  Not clear what our requirements are.
@@ -2460,7 +2501,9 @@ E-linac:
 6.  Kate reminds that the simulation meeting will happen on Thursday.  There are two different angular distributions, both heavily documented, and now we need to decide which version to believe in.
 7.  More design discussion.  Among other things, target ladder control box will be designed to interface with TRIUMF EPICS system.
 
-**January 03, 2023** - General Meeting: [https://indico.mit.edu/event/671/](https://indico.mit.edu/event/671/)
+## January 03, 2023
+
+General Meeting: [https://indico.mit.edu/event/671/](https://indico.mit.edu/event/671/)
 1. Chris (in absentia) noted addition of a positioning system (of all detectors), instrumentation (gauges, gas analyzer, etc).  Modified target ladder, chamber modified to allow bellow and BPM upstream, as requested by TRIUMF. 
    1. Doug still wants to see the changes to the target ladder -- intended to have the ability to rotate in addition to going up and down?  Doug will talk with Bob Abruzzio so that the target can be controlled by EPICS.
 2. Ernie and Jim have solved the problem of the pole tip design.  Ernie has found a company who will machine the tips and wrap the coils.  We do not have the finished design from Ernie about the coils yet.  Once we have a hole to bring out the leads in the design, we can pass that to Xiaqing and onward.  
@@ -2471,7 +2514,9 @@ Notably, we *can* proceed, though we need the angles fixed before we finish buil
 5. Mike points out a ~2-3 year postdoc (or research associate) position at TRIUMF, and encourages applicants.
 6. Next Collaboration Meeting?  May24-26, May31-June2?  (notes May 22 and May 29 are Victoria Day (CA) and Memorial Day (US), respectively)
 
-**12/Sept/22** - General Meeting: [https://indico.mit.edu/event/518/](https://indico.mit.edu/event/518/)
+## 12/Sept/22
+
+General Meeting: [https://indico.mit.edu/event/518/](https://indico.mit.edu/event/518/)
 1. Welcome Julia from UBC and Story from MIT!
 2. Should we change the date and time of this meeting?
     1. Doodle poll has been circulated - 11 responses so far
@@ -2509,7 +2554,9 @@ Notably, we *can* proceed, though we need the angles fixed before we finish buil
     6. Should likely also show commitments from universities and individuals and present to committee
         1. DarkLight should also internally discuss this
 
-**29/08/22** - General Meeting: [https://indico.mit.edu/event/516/](https://indico.mit.edu/event/516/)
+## 29/08/22
+
+General Meeting: [https://indico.mit.edu/event/516/](https://indico.mit.edu/event/516/)
 
 Video recordings: people who want to view recordings need guest accounts. Send info to Doug. 
 
@@ -2561,7 +2608,9 @@ AOB
    - Aveen and Thomas in favour of a half-micron Ta target. Jan: shouldn’t be a problem. Mounting could be a challenge though! Aveen: plan around 1 micron and then it’ll just be easier if we get 0.5.
    - Mentioned a fabrication account out of which to e.g. hire Chris. Is there an automatically stored clear paper trail? We will use all of this.
 
-**22/08/22** - General Meeting: [https://indico.mit.edu/event/515/](https://indico.mit.edu/event/515/)
+## 22/08/22
+
+General Meeting: [https://indico.mit.edu/event/515/](https://indico.mit.edu/event/515/)
 
 - Workshop
    - Paying $2000 for 25 papers now.
@@ -2586,7 +2635,9 @@ AOB
    - Field emission reduction? Big deal, not in the near future
    - Richard: shielding the experiment should be key part of plan. Figure out what that looks like.
 
-**15/08/22** - General Meeting: [https://indico.mit.edu/event/514/](https://indico.mit.edu/event/514/)
+## 15/08/22
+
+General Meeting: [https://indico.mit.edu/event/514/](https://indico.mit.edu/event/514/)
 
 1. Beam tests. 
    * Bottom line: very high radiation. Getting 300 kHz where the scintillators were behind the lead blocks + cement 2 m from target.
@@ -2621,7 +2672,9 @@ AOB
    * Michael: grad student has done leak checking on existing GEMs. All tested and good.
 
 
-**8/08/22** - General Meeting: [https://indico.mit.edu/event/513/](https://indico.mit.edu/event/513/)
+## 8/08/22
+
+General Meeting: [https://indico.mit.edu/event/513/](https://indico.mit.edu/event/513/)
 
 1. TRIUMF beam tests: Examination of the beam spot - Stan
 
@@ -2672,7 +2725,9 @@ AOB
 - Doug - reminder that the TDR is on overleaf - please read and make comments and edit
 - Would like to have finished by mid-august to send around as an initial report at TRIUMF
 
-**7/25/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/511/)
+## 7/25/22
+
+General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/511/)
 1. Workshop - Ross
     - money appears to be all sorted, if there are outstanding expenses let Ross know
     - remind people to submit for publication, extend deadline to August 7
@@ -2717,7 +2772,9 @@ AOB
 11. Next meeting is August 1 which is a Canadian holiday so we will cancel that meeting
 
 
-**7/18/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/510/)
+## 7/18/22
+
+General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/510/)
 1. Richard made some changes to the TDR.  So far Richard and Doug are the only ones adding things.  Others need to step up.
 2. Doug will go to Vancouver Aug 1-16 but still needs to take the safety training
 3. Simulation - Kate said the meeting was short.  Trying to setup angles for studies, etc.  Need to understand the background generator better.
@@ -2740,7 +2797,9 @@ AOB
 8. Richard has added DarkLight@ARIEL into the Snowmass report
 
 
-**7/11/22** - General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/509/)
+## 7/11/22
+
+General Meeting: [https://indico.mit.edu/event/509/](https://indico.mit.edu/event/509/)
 1. Doug presented the outline for the TDR available of OverLeaf link to outline on Indico page
     1. Basically a copy of the old TDR broken into separate files
     2. Added a section on Simulation
@@ -2782,7 +2841,9 @@ AOB
     6. Looking at time over threshold rather than an amplitude measurement
 
 
-**6/27/22** - General Meeting: [https://indico.mit.edu/event/507/](https://indico.mit.edu/event/507/)
+## 6/27/22
+
+General Meeting: [https://indico.mit.edu/event/507/](https://indico.mit.edu/event/507/)
 1. Beginning the meeting with discussion about the wiki location.
     1. Doug does not like the UX of the Github wiki, but the MIT wiki requires an MIT account to access
     2. Ross volunteers to look into smoothly integrating images into the GitHub wiki
@@ -2826,7 +2887,9 @@ AOB
     4. Same scintillator as MUSE, so should have same signal rise time, likely board is not fast enough
 
 
-**June 16, 2022** - General Meeting: [https://indico.mit.edu/event/446/](https://indico.mit.edu/event/446/)
+## June 16, 2022
+
+General Meeting: [https://indico.mit.edu/event/446/](https://indico.mit.edu/event/446/)
 1. Doug created an agenda for the meeting, but have a lack of attached presentations
 2. Ross is still working on payment mechanisms at SBU for the workshop. Has identified a single person to approve the process
     1. IOP has set up a link to submit conference proceedings
@@ -2890,7 +2953,9 @@ AOB
     1. Hosted on MIT wikis
 13. Jan and Ross will show how to upload images to GitHub
 
-**June 9, 2022** - General Meeting: [https://indico.mit.edu/event/425/](https://indico.mit.edu/event/425/)
+## June 9, 2022
+
+General Meeting: [https://indico.mit.edu/event/425/](https://indico.mit.edu/event/425/)
 - Discussed restarting the minutes.  We will rotate responsibilities monthly, per vote of the attending folks.  SBU will have the remainder of the month of June.  Then it will move to MIT (and they can nominate the next victim, for now.  We should move to something more formal afterward).
 - Yesterday, Richard led a discussion of the white paper we would like to add as a preface to the proceedings.  Ross reports they will extend the paper lengths to 10 pages.
 - [x] Ross will post Richard's [slides](https://indico.mit.edu/event/425/contributions/757/attachments/380/694/Screen%20Shot%202022-06-08%20at%205.17.06%20PM.png) from the editors meeting yesterday.
@@ -2903,24 +2968,28 @@ AOB
 - [ ] Doug will resubmit the poll for a new meeting time, since many could not respond before many of the times were grayed out.  
 - There was a request from Kate and Mike to fill in some info for the CFI process.  
 
-**June 2, 2022** - Resurrecting this...
+## June 2, 2022 
+- Resurrecting this...
 
-**September 30, 2021** - General Meeting: [https://indico.mit.edu/event/197/](https://indico.mit.edu/event/197/)
+## September 30, 2021
+
+General Meeting: [https://indico.mit.edu/event/197/](https://indico.mit.edu/event/197/)
 - Discussed the cabling needed to put some basic radiation monitors near the test chamber.  18.6 m shv cables are the longest folks in Canada have found.  Doug believes we have a supply of 5m cables, but these are minimally helpful.  Conservatively, we'd like a 50m cable.
 - The chamber and associated parts are in Washington state, waiting to cross the border (red tape).
 - Mike et al. couldn't get access to the area yet last week (linac group still running), but now there's the 1 month shutdown, so should have access next week sometime -- will be able to look at the cable routing.  Richard asks for a video of the area.
 - Due to the Canadian holiday today, TRIUMF and SBU folks will push off their meeting on the administrative details of the workshop to next week, pending Jana's availability (vacation?)
 
-**August 19, 2021** - General Meeting: [https://indico.mit.edu/event/149/](https://indico.mit.edu/event/149/)
+## August 19, 2021
+
+General Meeting: [https://indico.mit.edu/event/149/](https://indico.mit.edu/event/149/)
 - [x] Ross will email the organizing committee to begin a separate discussion.
 - Discussed the CFI grant strategy -- some discussion of how Darklight enables ARIEL upgrade and vice versa, funding-wise.
 - The SBU side of the Moore grant has been resolved save waiting for a final signature.  Original budget is expect to be accepted per the grant specifications.  Now we need to start convening the actual Organizing Committee.
 - Harald Merkel discussed the NINO readout board as it could be used to generate a high-resolution TDC.  Readout through SoC FPGA/hybrid board, ~150$ per board.
 
+## August 12, 2021
 
-
-**August 12, 2021** - General Meeting: [https://indico.mit.edu/event/148/](https://indico.mit.edu/event/148/)
-
+General Meeting: [https://indico.mit.edu/event/148/](https://indico.mit.edu/event/148/)
 
 - [ ] Ernie will talk with Chris to get the changes to the magnet to match expectations.
 - [ ] Jim, Ernie, Thomas, and Ben will discuss offline (and before the next meeting )the details of what the target chamber needs to mate with.
@@ -2935,7 +3004,9 @@ They'll assume 18" plug in length and 4" up-stream and down-stream flanging.  Th
 -regarding using a quartz window, Thomas mentioned they'd had a window shatter due to radiation damage.  Ernie points out that pyrex glass is not vulnerable to that same failure mode, and fiber optic is also possible.  
 -Stan presented on magnetic field monitoring.
 
-**August 5, 2021** - General Meeting: [https://indico.mit.edu/event/147/](https://indico.mit.edu/event/147/)
+## August 5, 2021
+
+General Meeting: [https://indico.mit.edu/event/147/](https://indico.mit.edu/event/147/)
 
 ACTION ITEMS:
 
@@ -2948,7 +3019,9 @@ ACTION ITEMS:
 - Postdoc sharing between an US and a Canadian institution is probably not practical. 
 - The NSF meeting takes place at 3pm Eastern Time on Monday, Aug 9.  The applications we make will depend on the outcome of that meeting (normal NSF deadline is December.  These MRI grants are similar to a Canadian CFI )
 
-**July 29, 2021** - General Meeting: [https://indico.mit.edu/event/146/](https://indico.mit.edu/event/146/)
+## July 29, 2021
+
+General Meeting: [https://indico.mit.edu/event/146/](https://indico.mit.edu/event/146/)
 
 ACTION ITEMS:
 - [x] Jim Kelsey will put together a pack-and-go and send it to Bob Laxdal cc some other useful folks, to show the scattering chamber and target ladder  
@@ -2962,7 +3035,9 @@ ACTION ITEMS:
 - Xiaqing gave an update on the differences between Opera and Maxwell.
 - Discussion of the readout devices.  Are we talking SiPMs or PMTs?  Jan suggests amplifiers can come from MUSE, and TDC can be done on an FPGA.  The particular readout/detector design should wait for the magnet design and dispersion to be closer to final.
 
-**July 22, 2021** - General Meeting: [https://indico.mit.edu/event/145/](https://indico.mit.edu/event/145/)
+## July 22, 2021
+
+General Meeting: [https://indico.mit.edu/event/145/](https://indico.mit.edu/event/145/)
 
 ACTION ITEMS:
 1. Bob Laxdal and Ernie Ihloff will discuss offline how to integrate the target:  Who will provide the initial drawings, and who will return drawings with the interface specified.  
@@ -2982,7 +3057,9 @@ ACTION ITEMS:
 
 - Note that we need cables from detectors/controls to the 'counting house', in addition to having a counting house area defined.
 
-**July 8, 2021** - General Meeting: [https://indico.mit.edu/event/143/](https://indico.mit.edu/event/143/)
+## July 8, 2021
+
+General Meeting: [https://indico.mit.edu/event/143/](https://indico.mit.edu/event/143/)
 
 - Discussed stability and measurement of the magnetic field: Wwhat magnetic field stability do we need?  How can we measure that?
 Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up something about how to measure field directly, at least from time to time, and about what we need in precision for our physics measurement, and what we can do to achieve that.
@@ -2994,7 +3071,9 @@ Ernie points out ~100ppm is very easy, current-wise. Stan Yen will write up some
 - Ross gave a brief tour of the wiki, which you are reading here.
 
 
-**July 1, 2021** - General Meeting: [https://indico.mit.edu/event/142/](https://indico.mit.edu/event/142/)
+## July 1, 2021
+
+General Meeting: [https://indico.mit.edu/event/142/](https://indico.mit.edu/event/142/)
 It is Canada Day, so some folks were not in attendance on the Canadian side.
 
 - From last week, Mike Hasinoff has been nominated/put forward as the lead investigator on the Canadian side, with kate as the second-in-command.
@@ -3005,7 +3084,9 @@ We reiterated wanting to involve TRIUMF in the magnet design.  Rituparna suggest
 - There was more discussion of the rotating target, the danger that might pose, and hence a question of how much current we can have without a rotating target.  Jim Kelsey suggests using a magnetic coupling to the rotating target, so there is no issue of a coupling.  a high-vacuum rated motor is also possible, though Jim points out these are generally low torque.
 - We can put temperature sensors on the foil in the test experiment, to quantify the heating as we go.  We might be able to defocus the beam., or raster/wobble in a known pattern that we can correlate to the bunches.
 
-June 10, 2021 - General Meeting: [https://indico.mit.edu/event/121/](https://indico.mit.edu/event/121/)
+## June 10, 2021
+
+General Meeting: [https://indico.mit.edu/event/121/](https://indico.mit.edu/event/121/)
 - Jan discussed talks at a Heraeus conference: 8Be measurements being planned at INFN and elsewhere, and a recent Atomki carbon bump observation that might rule out axial vector coupling as a mechanism, though details are not yet available.
 - A discussion will take place on Monday, June 21, at 1pm to discuss responsibilities and next steps for the canadian side of funding.
 - Canadian travel still not clear, but should change/update on July 1.
