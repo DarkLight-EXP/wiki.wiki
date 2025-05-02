@@ -2804,6 +2804,42 @@ Tests TODO:
    - Check other possible foil materials [Jan]
    - Send radgen setup to Bishoy [Kate]
 
+## Dec 7, 2022 (not standard simulation meeting, I think)
+
+What we have
+   - Everything input to sensitivity looks good now. RadGen is good, NOE is good, reducible background peaks at zero as it should. This is true for both swapped and not swapped
+   - We have draft of dependence of sensitivity on various factors
+What we need
+   - Confidence that the sensitivity calculation is right. Why does it look different post swap when the inputs look basically identical?
+   - Confidence that nothing else was affected by e+/e- swap (I don’t think it was)
+   - Remaining plots to demonstrate that we can make a call about the angles.
+
+Tasks:
+   - Story: debug sensitivity calculation. Why does almost identical input give such different output? Make post swap plots look good.
+   - Julia: make script(s) to produce the histograms listed below. Make slides with plots and bullet points describing them; conclusions to be drawn from them.
+   - Kate: help students, make radgen faster, validate that e+/e- swap
+
+Plots that we want to show to make decision:
+   - First, relevant energies are: (30, 31, 32 MeV) @ 13 MeV mass; (50, 52, 55 MeV) @ 17 MeV mass. Let’s pick 31 and 52 (?) as “nominal”
+   - Plot 1: standard sensitivity 2D swoopy plot at each of the above to illustrate that the difference with angle is not massive.
+   - Plot(s) 2: 1D slice through a few bins below and a few bins above optimal sensitivity. X axis: angle of e+ or e- spectrometer; y axis, sensitivity. So just pull directly from Plot 1 but make it easier to assess y axis variation. Point of plot: show that the dependence on angle isn’t huge.
+   - Plot(s) 3: Sensitivity versus beam energy for an “as built” system. So: pick angles that are best at 31 or 52 MeV and don’t change them at other energies. DO change central momenta to be best fit at that energy (so basically just running the optimisation at those angles). X axis is beam energy, y axis is sensitivity. Point of this plot: if we build a system with angles optimised at 31 MeV, but run at a different energy, what is the effect?
+   - Plot(s) 4: Same as 3 but this time use the best angle for each beam energy. Point of plot: if we actually get the scenario we plan, how much do we benefit by turning up energy?
+   - Plot(s) 5: Effects of acceptance in theta. At each of 30, 31, 32 MeV, pick best angle and plot x axis = theta acceptance between 1.2 to 2 degrees. Y axis, sensitivity. Point of plot: how much do we lose; how much does it vary depending on our beam energy choice (probably not much).
+
+Validation procedure for the decision plots:
+   - Spot check that sensitivities match what they look like they should be from the appropriate 2D plot they were pulled from. Especially if sensitivity calculation fix goes in separately from whatever these plots use
+Validation procedure for the sensitivity calculation fix:
+   - Should not be very different from original (pre-swap) result: we know logically what angles we want, roughly.
+   - Should match opening angle we can approximate with some rough kinematics
+
+Discussion in the meeting
+   - Change to 45, 50, 55 —> optimise for 50 
+   - Jan made the good point that run time is more expensive than a new chamber
+   - Decision to defer 50 MeV decision to later date. Study several energies in that range and put off a final call on 50 MeV with the idea that we could make a new chamber
+   - Reminder that Chenxi is going to work on checking the hit locations in the scintillator plane. 
+      - We can also do this for a restricted acceptance (actually 20%) to see how that changes distribution
+   - Number of channels: would rather have 48. Jan could design a board without FPGA
 
 ## Nov 17, 2022
 
