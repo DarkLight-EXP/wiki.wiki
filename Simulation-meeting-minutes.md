@@ -2186,7 +2186,6 @@ Doug's scattering studies
       - TODO Kate: figure out visualisation of interesting events in Cameron’s code
       - TODO Doug: send code and slides to Jan and Kate
 
-
 FLUKA stuff
    - Discuss power on collimator in nominal tune
       - Plot shows energy deposited in GeV per cubic cm per primary: each bin entry is energy density.
@@ -2307,6 +2306,30 @@ Scattering
    - TODO K&S next week: go find existing collimator and understand what it can do. Email Thomas?
    - TODO all of us: examine impacts of changing current and/or changing foil material on everything
 
+## May 24, 2023
+
+Collaboration meeting
+   - Confirmed talk materials with Story and Cameron 
+   - Cameron could use old model with boxes as sensitive detectors and get some scattering studies that way too
+
+Getting graphics working in Geant on WSL
+   - What operating system? Windows 11. Just WSL with no separate window manager.
+   - Ross sends a link that may not be necessary with Windows 11, but does the Windows side server for WSL https://mobaxterm.mobatek.net/
+
+FLUKA discussion
+   - Explanation of the distances
+   - Ethan to tell Stephanie exactly what needs to be measured
+   - Ethan’s dump: 150 cm. Grey part goes from zero to 150. Then 150 to 263.5 is shielding. So Aveen has around 15 cm more in shielding. We should figure out what is reality there.
+   - How FLUKA was handling transport wasn’t quite appropriate. Fixed multiple scattering.
+   - Aveen’s instinct on the current status: saw this kind of shape before when trying to optimise spacing, so it could well be that a distance is still a bit off. Not super concerned.
+   - Down to the point of worrying about cm level effects.
+   - Can start making human safety dose plots and drop in concrete shielding
+   - Looks good towards collaboration meeting
+
+TODO us:
+   - Go downstairs and measure:
+      - Position of everything along the beamline, from shielding out to dipole. We are double checking the schematic. Basically we are validating schematic. Nothing upstream of the dipole matters.
+   - Kate: send phone number to Doug
 
 ## May 17, 2023
 
