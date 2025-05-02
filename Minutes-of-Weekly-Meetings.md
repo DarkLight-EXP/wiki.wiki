@@ -2185,7 +2185,7 @@ Simulation/beam optics update
    - Need to get model from Aveen
 
 
-## January 24
+## January 24, 2024
 
 General news
    - Coordination meeting tomorrow, 2:15
@@ -2220,7 +2220,7 @@ GEMs:
    - Plan to move TRIUMF GEMs back to real gas next week. Mike: still ominous rumours of a bus strike.
 
 
-## January 17
+## January 17, 2024
 
 Updates on simulation
    - Regular meeting on Monday
