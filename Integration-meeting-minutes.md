@@ -1,3 +1,22 @@
+## May 6, 2025
+
+1. Laura’s update, not attending given to Ethan as text
+    1. Hatch opened yesterday, dump shielding is being removed today so we can access the eLinac collimator location
+    2. Vacuum leak checking is underway for the arms, assembly yesterday, will get to leak checking today
+    3. Various issues with the integration were found and are being resolved. This included the eLinac collimator not fitting in the dump shielding with the current design for that section of beamline, the spool pieces downstream of the DL DS bellows not existing, and an issue with the configuration of the vacuum diagnostics box.
+        1. For the collimator: Tony is redesigning the beamline section, will have to get some adapters machined and the piece welded together. Collimator itself should be in hand by end of the week.
+        2. Beam spool pieces: resolved. They will be welded soon
+    4. Vacuum issue: in talks with vacuum group, have workable solution just need to update drawings
+2. Ethan
+    1. Roger at Rad Safety reached out to me about a CNSC question regarding dose on beam components and experimental equipment.
+    2. We have thought about dose on detectors, hence our shielding. Have NOT thought about dose on beam line equipment
+    3. Roger cc’ed Brad and they will get back to Ethan about what they need
+    4. Ethan is concerned that we are still technically not approved by CNSC, can we run? Suggested to email Kate and ask to get a straight answer
+3. Tony
+    1. Shows new spool pieces due to collimator being inserted in dump shielding
+    2. Some discussion about getting an ion pump near the dump. Ernie mention that NEG pumps don’t pump noble gasses well, so an ion pump might be helpful
+
+
 ## April 29, 2025
 
 1. APV Supports
