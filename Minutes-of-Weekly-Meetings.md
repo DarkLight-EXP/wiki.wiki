@@ -2,6 +2,49 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## May 7, 2025
+
+1. Bates
+    1. APV support is fabricated and at Bates
+    2. Tony is going to take of steering magnets
+    3. Sent a bunch of o-ring and window spares already
+        1. Waiting to see if Doug found them at TRIUMF, should be there
+2. Trigger update
+    1. Doing light leak checks
+    2. Going to move over to GEMs when Laura is ready
+    3. Welcome to Sidney, summer student!
+    4. Is masking tape light tight? Likely not. Need something to seal the scintillators
+        1. Likely not masking tape, find something else. Ask optics people
+3. Jan’s work permit
+    1. Some progress, waiting to hear if new passport causes an issue
+4. Bishoy
+    1. Test out the new cooker updates with new .ini files
+5. GEM Group
+    1. Michael has most orders in
+    2. GEMs should be shipped by the end of the week (nope, see below)
+6. Laura
+    1. Beam line being disassembled
+    2. Bottleneck on mechanical services, details being sent by Laura now to move things along.
+    3. Leak checking ongoing
+    4. Arms being moved down to the hall
+    5. Doug and Sid working on bellows supports
+    6. Next week is reassembly of beam line for DL
+    7. Collimator will arrive later in the week - then will be reinstalled
+    8. Was wondering if there are spare o-rings available. Not needed for installation, just as spares
+7. MIT
+    1. Ernie sent a big package of info on magnet designs this morning
+    2. Helping with mechanical services
+8. Stan
+    1. Are hall probes at TRIUMF? Yes, and they can be mounted
+9. Doug
+    1. Should move the magnets down
+    2. Yes and they will be there
+10. Michael
+    1. Confirms that shipment being prepared, won’t be shipped until next week
+    2. Some things will be brought with Manju in luggage
+
+
+
 ## April 30, 2025
 
 1. TRIUMF
