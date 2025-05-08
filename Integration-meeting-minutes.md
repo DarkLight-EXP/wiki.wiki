@@ -137,6 +137,55 @@
    - Stephi will setup meeting with Mike (controls), and others to talk about setting this up.
    - Flowmeter for water for magnets? Doug P: we will need that. We are providing it as far as Doug knows. Will have to go through Proteus. We would need to be responsible for the flow meter on the controls side. Will talk about in meeting. 
 
+## January 9, 2025
+
+- Joe & Doug discussion
+   - Asked about numbers for installation drawings, Doug is following up with alignment guys that what we have is fine
+   - Also commented on PEEK and how it can work with cleaning: Doug properly forewarned
+   - Each dipole chamber has two “PEEK pushers” - rod welded to conflat that pushes PEEK into position. Needs aluminum conflat gaskets
+- On the magnetic field mapping
+   - Doug to bug Shaquille next week, he’s busy with ISIS
+
+## December 19, 2024
+
+- Installation or assembly drawings: have to create these
+- What are they looking for? X Y and Z views from given point? Is the crossover point good or do they need the other point?
+- Questions to Doug P:
+   - Typically for installation drawings we look at all of fiducial points back to cyclotron center and ask for their locations relative to that
+   - Plan view for fiducial points and we do x, y, and z locations of each fiducial point back to cyclotron center?
+      - Doug:yes. Because there’s a lot of ambiguity when we pull those points out of a model
+   - Asked for signed drawings for installation. Before, people have said “oh it’s 20 inches from the center of the device” but nobody defines what the center of the device is
+   - Joe: if you have the fiducials from the 2 dipoles and the ones for the scattering chamber we have all of them
+   - Doug wants to talk to our alignment guy Mike and see if we can set up the crossover point as an origin for this
+   - Joe: if we get the origin we could also scale from that
+   - Doug: but we do know where the crossover point is with regard to the cyclotron center, so that’s good enough
+   - So installation drawings referencing the crossover point is fine
+   - Summary: that’s like 12 points, not so bad …… if Doug can confirm this with Mike the Alignment Guy, Jim and Joe can take a look at it and see how much work it is and go from there
+      - Mike confirms that crossover point is fine!
+   - Joe: CAD model would be accurate past that
+   - Time estimate to do this: on the order of a day. Doug H: manageable!
+- Doug P will join the chat this afternoon
+- Doug explains to the MIT guys why we are so careful about this! 
+
+Who’s going to make the frame for supporting the GEM shielding?
+- It has welds, so probably not SciTech
+- UBC shop?
+- Doug H: rather than weld it, why not put a plate with screws at the right points?
+- Some discussion
+- Jim thinks it could be replaced with plates & bolts
+- Doug: typically these extrusions are anodised, and then you have to take all the anodising off to weld it
+- Jim: that’s not bad actually
+
+TRIUMF to make cut shielding
+- Make sure TODO list item is there for getting the stands made
+- Negotiate between SciTech vs UBC shop to get it done
+- Doug will do the lead cutting and shaping and painting - has to do a ton of it shortly anyway
+
+MOU
+- MIT happy to loan stuff and insure it while it is in transit and here
+- Can’t insure against damage to TRIUMF if something bursts into flames
+- Deal with it at the collaboration meeting
+
 ## November 21, 2024
 
    - Joe making a list of bits and pieces. Going to send us spare copper conflat rings, windows, etc
