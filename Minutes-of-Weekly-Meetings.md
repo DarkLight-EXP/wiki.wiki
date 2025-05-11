@@ -496,6 +496,39 @@ TRIUMF
 
 No updates on the magnetic field map. 
 
+## December 11, 2024
+
+MIT updates:
+- New person: Holger Witte, new associate director of Bates taking over from Jim. Jim’s still around.
+- Scattering chamber being pumped on.
+- One of spectrometer chambers successfully vacuum tested to 10^-7. Second now being tested.
+- Hall probe holder design being manufactured at central shop. Accidentally only asked for one, now getting 2nd done.
+- Joe should be back to do radiation shielding around GEMs shortly
+- Spoke with Jim about when they would ship. In principle if all goes well with vacuum, could start crating it up next week. Jim skeptical about sending it before Christmas. Kate and Mike think we should if we can.
+
+TRIUMF
+- Spool piece done for the PMQs! Doug has it for alignment
+- Might move a trigger counter down to the hall and see that we can read it out upstairs. They’re running beam there
+- Got yelled at for import/export paperwork. We need to understand this. I do not understand it. Insurance and ownership remain questions. We never got responses on IIA and need to
+   - Going to be in trouble for compliance if we don’t
+   - For shipping, insurance is covered until it arrives but not afterwards
+   - Question is what we have to do: statement that they are happy to have stuff uninsured? 
+   - Richard taking ownership of MOU
+- Need list of names people want to send here so we can clear them. May as well give most extensive list and downscaling is easy
+- Update todo list and institutional responsibilities
+- UBC can’t do welding; no one in Vancouver can do it. Risky thing to do to send it to California or Toronto. We should do it here. 
+
+GEMs/Hampton
+- Ryan finished training and can write work permits, but otherwise no work
+
+SBU
+- Roger asked for FLUKA data files so we can keep in our repo for future reference. Some level or archaeology but he’ll figure it out
+- No conclusion on COMSOL or whatever
+
+Agenda for collaboration meeting
+- Mike asked to add Konstantin to computing/DAQ
+- Likely 8 am Wednesday meeting with director
+
 ## December 4, 2024
 
 Kate chairing
