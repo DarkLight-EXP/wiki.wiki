@@ -431,6 +431,51 @@ TRIUMF (2)
    - Counting room secured, but eLinac control room backup will still be in there. May be used during the summer, but we have preference. 
    - Debating desk configurations, going with straight desk as opposed to L-shape
 
+## January 8, 2025
+
+MIT update
+- Things moving towards shipping but not before the meeting
+- Joe making list of what they’re shipping. Will send me the list when he has it.
+- Joe working on drawings right now
+   - Started putting together a drawing package broken down into folders
+   - Joe needs installation drawing instructions - to email Doug P
+- Jim sent Xiaxing an updated magnet geometry and she is doing the calculation.
+- Holger volunteered to do COMSOL calculation for magnets
+- Cleaning
+   - If TRIUMF removes PEEK from chambers, it’s in pieces and pinned together with press-fit pins. Doug suggests not taking it out. Can be cleaned in situ?
+   - Don’t pump on chambers without PEEK installed
+   - Windows have been pumped on at least 3 times now so lots of empirical testing
+
+Hampton
+- Dulitha new postdoc in the group, coming from theory phd in Hampton. Will mostly be on JLab/MUSE but also “welcome to be here with DarkLight”
+- Michael arriving Tuesday evening, will be here til Saturday.
+- Lab still packed up at JLab
+
+Stony Brook University
+- Not much from Jan
+- Ethan, Win, Jan finished most of report. Sent around. 
+- Ethan will bring other clamps for magnets
+
+TRIUMF
+- Trigger stuff
+   - Nothing super major, trying to get all the triggers prepared and having everything ready to go. Hope to have everything assembled by end of next week
+   - Integrating with GEMs? Told KO that Laura and Ethan would be working on GEMs next Mon/Tues and he might be called upon to come and help 
+   - Do we have a scheme for latching & synchronisation? Jan and KO need to give us a plan for that.
+   - Jan: assumed timer on MPD works, and it doesn’t. So need to reevaluate that
+   - Need to discuss next week
+   - Set aside Friday for this
+   - DarkSide is winding down so we may get more of KO’s time
+- News from the e-linac
+   - Brought back the linac after the break, but beam disappeared on Monday. Gun doesn’t seem to be producing any electrons.
+   - Worried at first it was the cathode but it’s a big job to take it all apart. No resources for that for months. But looks like it’s possibly outside the vessel, which would be better? Will know more today. Might be ok.
+
+Agenda
+- MOU: Richard to prep something
+- Import/export: Kate to ask Ann
+
+ARIEL SAR
+- Check status on docushare?
+
 ## December 18, 2024
 
 Win chairing
