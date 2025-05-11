@@ -262,6 +262,50 @@ Laura:
 - GEM frontend up to date? Jan and Ethan will copy the latest version from MUSE when their computers are on.
 - Taking long runs with GEM, stable mostly but eventually crashed.
 
+
+## January 9, 2025
+
+Note I think it's this date but not certain - notes app deleted "date created"
+
+Report for PP-EEC
+Ready to circulate - Ethan will do so
+Kate will copy into docx and send to the committee
+
+Meeting timing?
+To come back to this after the collaboration meeting when people know their schedules better
+Win to take over after collaboration meeting
+Thanks Laura for being sim coordinator for the last year!
+
+Collaboration meeting slides
+Laura to circulate on Slack in next days
+
+Laura update
+- GEM code - ongoing. Non-dispersive direction working pretty well; dispersive direction reconstruction of position still looks biased. Might need more thinking.
+   - Some steps are exactly zero energy deposition which messes with reconstruction
+   - Even ~eV scale should be enough to register something in reality. Does G4 go that low?
+   - Laura to check for threshold in here, and to see whether we are missing any physics processes
+- To work with Win next week on to do list and plan
+- Magnet mapping
+   - Update from Doug: new geometry from Ernie was wrong, ignore? To be corrected later.
+   - Ernie also changed coordinate system (sigh). Doug can explain
+   - Jan:
+      - Good idea to use sensible coordinate system, but need drawing with clear definition of where original coordinate system is, including zero, so we can convert easily
+      - CAD model: is the one we are currently using correct? Or has this changed?
+      - Problem with simulation was just scaling effect right? Doug: no. Jan: OK fair
+   - Go down and look at the magnets to see what there is in reality
+      - What does real iron actually look like? Right side + mirror image? Mix of left and right?
+      - What is in the MC?
+      - What is in the CAD file we are using?
+   - Expect an eventual update from Doug but it will be minor because the coils are in the correct spot
+
+Ethan update
+- Going to send email around for PP-EEC report
+- Otherwise, working on talks for collaboration meeting
+- Ethan and Laura will work on the GEMs on Monday/Tuesday next week
+
+Other
+- Everything still at Bates. To start crating next week and ship after.
+
 ## December 10, 2024
 
 Thermal properties of collimator
