@@ -888,6 +888,29 @@ AOB
       - Manju not interested in going, so don’t necessarily have someone to discuss GEMs
       - Win to do overview then, Ryan to do GEMs talk?
 
+## October 9, 2024
+
+MIT update
+- Magnets left Bates a few days ago, they are in transit
+- Will need mapping once they get here; Doug P has room up in the proton hall extension
+- Stephi signed off on model with gauge valve moved in
+- Steering coil is tight fit but it fits
+- On the survey data, which stand was it? We think the main one; figured out now
+- Jim will be ready to post final models in a few days!
+- Power supplies? Ernie: needs to call about it. But last time he heard they were meant to come on Sept 16th and were waiting on a part. Said 4 weeks more, so should be basically now
+
+GEMs:
+- Work at LERF: continually taking data with the 20 m cable. Taking some runs with the new latency value
+- Organisationally: needed to vacate test stand and leave the lab. Think they can move to an existing location at JLab where other GEMs are being tested, with the tradeoff that they engage in another JLab project. In this case, PRad. 
+   - The way this is being structured is they’d like to accept contributions from satellite groups doing service at JLab
+   - Will not join as full-blown PRad members and be on the competitive experiment, since X17 search is also a declared goal. Has same kind of conflict of interest issue between Muse and proton radius stuff, so that’s also a challenge
+   - So tricky in any case. But use of common technology is hopefully an ok area to do this.
+   - This gives the opportunity for the DAQ upgrade with support.
+- Timelines: recently talked about timelines and Gantt charts and such. Want everything on site as soon as possible, but experts are there. Envisioning that they maintain GEM setup there a little longer, until end of the year, while efforts can be implemented to put up the final detector staging of one arm at TRIUMF but they’ll complete the second one early next year.
+   - OK, but need to keep the momentum going.
+
+TRIUMF update
+- Finally got some RPG input we can use
 
 ## October 2, 2024
 
