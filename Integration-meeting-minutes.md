@@ -618,6 +618,59 @@ Task for Angela
 
 Wait and see what information comes of that first
 
+## June 4, 2024
+
+- Cable for ion gauge - already have one so just duplicate it. Cost: $3000, Doug will take a look for a spare
+   - Alternatively let Jim know what cable we need and he might have it
+- BPM upstream -> connect the buttons up
+- Pump-out station: something that can start an ion pump. Doug says we have a turbo station on a cart.
+- Request to space committee for counting room? Discussion on office space?
+
+Might affect installation: test beam time at DESY at end of October to 11th of November. Ethan going too.
+
+## May 21, 2024
+
+To discuss
+- Installation schedule
+- Approvals
+- Commissioning plan
+
+PEEK situation
+- At the edge of Jim’s comfort zone, but not bad. Even a couple inches might be OK?
+- Optimise for what’s best for the physics and send it to Jim. Takes him less than an hour.
+- Laura to send STL files.
+
+Beam pipe
+- [TODO] We are going to deliver beam pipe to Bates? How much?
+- [TODO] Send Joe collimator specs
+- [TODO] Order beam pipe to Bates
+- [TODO] Order PMQs to Bates
+- TODO for discussion: figure out beam dump end of pipes: reuse something existing, or make pipe all the way to collimator?
+- Check with Doug P/Aveen re distances to dump entrance
+- [TODO] Get a solidworks file that has the dump in it
+
+Request
+- MIT way over budget for DarkLight. Can this be spun off to us?
+   - TRIUMF is going to buy the long cables
+   - $15000 USD for power supplies. Can we pay for those?
+      - Going to be a hard sell.
+
+Installation
+- Need help from TRIUMF
+- Stuff TRIUMF has to do
+   - Vacate area
+   - Cabling [where are we getting the tables]
+   - Concrete hut & tray
+- Magnets
+   - A month of machining at Bates
+   - Ship vacuum chambers and magnets together
+
+- [TODO] Send example commissioning plan to Doug
+
+Will need to swap out what’s on the target ladder: replace thick foil with carbon
+
+10 weeks lead time on IR window
+
 ## April 17, 2024
 
 Doug: want to outline all the bits and pieces that need to be put in place and who is responsible for which parts.
