@@ -186,6 +186,25 @@ MOU
 - Can’t insure against damage to TRIUMF if something bursts into flames
 - Deal with it at the collaboration meeting
 
+## December 12, 2024
+
+Is drawing up to date?
+- Yes
+Can we add steerer?
+- Okay
+Project management
+- We’ll switch to Microsoft Project
+- Doug and Stephi to import spreadsheet into there for a starting point
+Cleaning
+- Could do with PEEK in there if we have to, which it looks like we will have to
+- Could do a low bake depending on melting point of PEEK to get the moisture out without freezing it
+- Jim really shouldn’t bother cleaning everything cause it’s all going to be recleaned here anyway
+Consoling Dimo about the vacuum
+- TODO Kate: email Jim and Dimo to suggest they have a call
+Magnetic field mapping
+- Doug and Shaquille taking another look
+- TBD!
+
 ## November 21, 2024
 
    - Joe making a list of bits and pieces. Going to send us spare copper conflat rings, windows, etc
@@ -200,6 +219,57 @@ MOU
       - TODO Kate: follow up with Bill Richert re engineering sign off
    - Mike will email Doug P asking if he has the beam pipe. 
 
+## November 14, 2024
+
+GEM measurement
+- 18.2 mm?
+- Exit flange: Took down to 12.5 mm and decided to counter-bore screw heads so they wouldn’t puncture the foil
+- Found some diagrams in Michael’s tarball that make it look like it should be 17.4, so bigger than 15 but smaller than Laura’s measurement
+- What happens if we move the spectrometer? Can we get the focal plane where we need it? Doug will try moving it around a bit and see what the impact is
+- Otherwise we’re just going to have to do the best we can with what we’ve built
+- Not worried about squishing the bulge from the GEMs - we’re already planning on that. 
+
+Doug worried about TRIUMF saying they want to clean everything
+- Getting the PEEK out is tricky
+- Does TRIUMF have a whole supply of the right size rings etc? Other flanges? If we need spares
+- Doug H should email Doug P and ask
+
+Beam pipe PMQ spool piece
+- Doug needs to track down some longer beam pipe
+- We have everything else now - Kate can get PMQs to Mike
+
+Controls and cables?
+- A mess
+- Konstantin says talk to Rick about cabling for low voltage power supplies
+- Whole bunch of cables in the electrical area that look like we could use them, maybe. So ask Rick
+- Need to talk to Doug about cable tray. If we go down Hole C we have a straight path. If we go down Hole A we need to move 2 m perpendicular to the wall and then we can go straight to the spectrometers.
+- Go masking tape out the spectrometer locations on the floor?
+- Don’t gain a lot by putting in a diagonal cable tray so we can go to the wall and that’ll be OK. At the spectrometer, height of top of trigger scintillator boards is 56” over the floor
+- KO and Mike will set up one trigger panel downstairs in the next weeks and power from upstairs and see how it works. Should get short periods 
+- DO NOT FORGET: cables for the vacuum gauges??
+   - Ion pump, two gauges (convectron and hot filament)
+   - What do we need? Doug bought one 50m cable for one of the gauges. The other one he didn’t buy, was hot filament one with plug in to unit that already exists. Thought the statement was TRIUMF had these sorts of things.
+- Hall probe cables are done, Laura bought them
+- If the shipment for the power supplies hasn’t gone out yet, add the Hall probes to it
+
+## October 31, 2024
+
+Power supplies and cables
+
+Flanges making their way over
+
+Sorting out measurement for Doug for field mapping
+
+Joe:
+- Got downstream bellows spool piece drawing done
+- Going to get it welded at the same time as the chamber
+- Back to supports for GEMs and triggers
+- Jim finished connection to dump; Joe will update solidworks models on Dropbox and we can get them ECO’d
+
+Ernie
+- Sending us the power supplies
+- Running at ~240 A
+- Hall probe mounts? Not gotten to them yet.
 
 ## October 24, 2024
 
