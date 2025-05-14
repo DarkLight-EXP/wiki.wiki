@@ -2,6 +2,24 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## May 14, 2025
+
+1. TRIUMF working on assembling chamber
+    1. Turns out the guide rods for the target ladder are too long
+    2. Laura is having the shop cut it down to size, removing about an inch
+    3. Once that is done the chamber should be leaked checked
+    4. Permanent quads are nearly ready to install, double checking alignment
+    5. Also fixed the holes for the fiducial markers
+    6. Jim suggested some edits for the document that TRIUMF wants MIT to sign regarding the equipment being sent
+    7. Joe is double checking the fiducial on the dipoles, but they should work
+    8. Richard wondering about procedures for work permits
+2. GEMs
+    1. Ethan has established six frame readout and is working on double word packing for data reduction and readout speed improvements
+    2. Ryan is packing GEMs and should ship them today or tomorrow
+3. Stony Brook
+    1. Need to fix some code issues with a recent pull request from Sid
+
+
 ## May 7, 2025
 
 1. Bates
