@@ -1,3 +1,17 @@
+## May 13, 2025
+
+1. TRIUMF
+    1. Beam pipe is fully assembled
+    2. Removing old target ladder and replacing the 10 um Ta to 1 um C
+        1. Needs to be aligned, will start shortly
+    3. Going to move the spectrometer arm down to the e-hall
+    4. Package received at stores, along with lots of 80-20
+2. GEMs
+    1. Supposed to be shipped on Thursday
+    2. Also need to sit on nitrogen for several days
+    3. Manju arrives today
+
+
 ## May 6, 2025
 
 1. Laura’s update, not attending given to Ethan as text
