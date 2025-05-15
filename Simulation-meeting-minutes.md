@@ -1,3 +1,31 @@
+## May 15, 2025
+Ethan
+- New runs with new MPD readout cannot be converted with midasconverter. Trying to fix this.
+- Latest DAQ code is in https://github.com/DarkLight-EXP/DL_DAQ
+
+Sid
+- Changed xgboost code from git submodule to subdirectory. Pull request sent. 
+
+Win
+- Issue of submodules with pulling eetsumCooker branch still exists. Will chat with Bishoy.
+`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/resolution.path'. Skipping second one!`
+`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/resolution.url'. Skipping second one!`
+`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/MC/resolution.path'. Skipping second one!`
+`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/MC/resolution.url'. Skipping second one!`
+`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/Generators/MainzGen.path'. Skipping second one!`
+`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/Generators/MainzGen.url'. Skipping second one!`
+
+Ryan
+- Michael shipped supplies for GEMs.
+
+## May 08, 2025
+Win
+- New pull request from Sid is merged. xgboost is added to COOKER. But the training Python code is a git submodule, which can be hassle. Will ask Sid to convert to a normal subdirectory with git history.
+
+Jan
+- Shift sign-up software is almost ready
+- DL cooker is abled to be installed on RedHat9 with ROOT 6.32, Geant 4.11.3 with independent CLHEP, and xgboost from source.  
+
 ## May 01, 2025
 Win
 - most updated version of Xcode, geant4, root should work with cooker
