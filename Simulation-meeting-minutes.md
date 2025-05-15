@@ -7,13 +7,14 @@ Sid
 - Changed xgboost code from git submodule to subdirectory. Pull request sent. 
 
 Win
-- Issue of submodules with pulling eetsumCooker branch still exists. Will chat with Bishoy.
-`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/resolution.path'. Skipping second one!`
-`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/resolution.url'. Skipping second one!`
-`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/MC/resolution.path'. Skipping second one!`
-`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/MC/resolution.url'. Skipping second one!`
-`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/Generators/MainzGen.path'. Skipping second one!`
-`warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/Generators/MainzGen.url'. Skipping second one!`
+- Issue of submodules with pulling eetsumCooker branch still exists. Will chat with Bishoy. 
+ 
+> `warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/resolution.path'. Skipping second one!
+> warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/resolution.url'. Skipping second one!
+> warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/MC/resolution.path'. Skipping second one!
+> warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/plugins/MC/resolution.url'. Skipping second one!
+> warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/Generators/MainzGen.path'. Skipping second one!
+> warning: b42a2d4fe297bdba2bfa8ff14b06f3a5cb14bd93:.gitmodules, multiple configurations found for 'submodule.src/Generators/MainzGen.url'. Skipping second one!`
 
 Ryan
 - Michael shipped supplies for GEMs.
