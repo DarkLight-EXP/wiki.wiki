@@ -1,3 +1,47 @@
+## May 20, 2025
+
+Last week: getting the tables aligned
+- seems to be going ok
+Target chamber being leak tested today
+
+GEMs: disappeared into UPS
+- Show as “investigation opened”
+- Did we test power supplies for dipoles? No, Shaquille used his own
+
+Ernie wants details of cables to be installed: type and length. Laura has it
+
+- Don’t think we can reach the topmost target position. Need to swap carbon & tantalum target when we switch beam lines.
+- Could we make the ladder longer? That’d be quite a bit of machining.
+- Jan: what is the limitation? Doug: maximum throw of the screw doesn’t get it down far enough.
+- Various ideas passed around: put in a spacer to get targets to sit lower? Modify? What about the bellows?
+- Laura: we should leave this until July to fix because we want to leak test it today. Let’s design something better.
+- Do we need the carbon target in July? Yes best to still have access to it.
+- Can’t we figure this out from the drawings? No, the drawings are wrong.
+- Measure beam to flange in the old chamber, compare to drawings of new chamber? Old chamber blanked off but could measure on the outside
+
+Dough H: Transducer on target ladder not working. Need to replace it. Discussion re the transducer. what are we going to do about it?
+- $1300 or 1400 for an exact replacement, or something cheaper that’s approximately the same thing. Ernie: don’t need same resolution for it as for original application
+- Could new electronics be a step counter?
+   - Ernie: it’s more annoying, you have to reset at the end, account for screw, etc. Better to replace LVDT. 
+- MIT decision which one you want to buy, but just go ahead and buy one and get it done.
+
+20 degree magnet aligned. Next up is scattering chamber.
+- Will leak check happen on the roof? Yes in cleanroom. Then we’ll bring it down afterwards.
+- Jim says get whole unit pumping together as soon as possible: going to take forever to pump the PEEK out.
+- Doug H: don’t want to put on the 36 degree yet cause it gets in the way. One thing at a time.
+
+TODOs Kate:
+- Pester HR for Jan’s A-number
+
+TODO Doug H:
+- Fix transducer for motor. Up to you how.
+- Decide an approach to figure out how to modify target ladder for the top target position; make it happen
+
+TODO Laura:
+- Send cable info to Ernie
+- Get power supplies plugged in so we can test them
+- Talk to stores re customs brokerage for GEM power supplies (and GEMs?)
+
 ## May 13, 2025
 
 1. TRIUMF
