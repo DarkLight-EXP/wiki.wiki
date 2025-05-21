@@ -2,6 +2,45 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## May 21, 2025
+
+Chamber leak checking
+- Mike: Brian did some welding to fix two leaks. Went to the welding shop and was able to equipment
+- Doug P: not sure yet, finding out
+- Doug H: appears to be a big leak on one of the flanges from the scattering chamber.  Suspicion is that Ancorp’s weld broke in shipment or during cleaning. Large enough leak to make it hard to leak check anywhere else. Took chamber mostly apart yesterday and moved it to the weld shop. Brian O’Rourke (MIT welder/technician) will try to fix it, working with TRIUMF welder. 
+   - Will then have to disassemble and clean again because welding makes a mess
+   - Gauges will come off but the rest is more or less OK. Bellows annoying but can’t come off.
+   - Ernie and Jim discussed causes: Doug thinks the weld isn’t great anyway. Brian should be able to fix it. Ernie doesn’t think that it will even make a mess. 
+- Because they took off the target ladder to go to the weld shop, Doug was able to get a good look. Possible solution to target location issue: going to get a spacer made
+- Doug H wants slow open to vacuum and venting rather than sudden as it will blow out targets. Doug going to talk to Derek from vacuum. Right now they don’t.
+- Continued discussion on needs and what is currently available
+- Ethan: removed gauges from chamber, Brian is working on it. 
+
+Trigger
+- Moving along, final opinions on cooling systems/fans
+- Both arms constructed and in frames, wrapped and ready to go
+- Some final tests on noise, some of them have more than expected. Hopefully not light guide breakage
+- If KO available today, going to move triggers over and couple with gems
+- KO and Mike looked for fans today and found some 6 cm square with good airflow. Gabby to direct Andy 
+- Moving over to GEM lab this afternoon. Kate to help with vacuum chamber cleaning so Ethan 
+
+GEMs
+- Shipped 4 boxes last Wednesday: box with GEMs, VXS crate, big crate, box of HDMI cables. Two lost by UPS: GEMS and VXS crate. Turned up eventually thanks to old stickers. VXS crate is still unaccounted for. Michael has bag of electronics on him that he will bring on Sunday
+- Manju and Ethan and Laura keeping an eye out for delivery
+- Planning to set up a VXS-based optical readout system at JLab too
+- At TRIUMF: Laura has rewritten all the code. Ethan and Manju see a low efficiency here too but it seems impossibly low so he is wondering if it’s an analysis issue rather than a DAQ issue
+- Michael: term efficiency is very delicate, how is it defined? Ethan: doesn’t have a presentation at present but the short answer is it should be better than this as it is defined and as it is being tested.
+- Documentation/e-log? Ethan: google doc for GEMs at TRIUMF, mostly looking at setup not development. 
+- TODO Mike: follow up with KO on setting up an elog.
+
+Elinac news
+- Nothing at present
+- Collimator: Laura to follow up
+- Beam pipe pieces being made as we speak by Devon
+
+Outreach and photos
+- Take pictures of nice things! Post them to Gabby’s Google drive!
+
 ## May 14, 2025
 
 1. TRIUMF working on assembling chamber
