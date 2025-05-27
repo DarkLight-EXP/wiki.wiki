@@ -1,3 +1,59 @@
+## May 27, 2025
+
+Spectrometer field
+- Max current 225A
+- Makes 0.4 T field
+- Jan working on slow control
+
+TRIUMF status update
+- Target chamber and 2nd dipole went down yesterday, being aligned today
+- Rest of beam pipe is ready to go, minus collimator section
+    - Lucas wants some more practice rounds before doing the real deal
+    - This is the bottleneck now
+- Brian working on the GEM supports
+- Electrical services is working on power cable for Jan.
+- Are covers for the back of the dipole power supplies still in the boxes? Yes
+    - Laura will give them to electrical services
+    - 480 phase. Outlets in the rack already
+- Cables going to the wall. Installing yesterday or the day before
+- HV cables for GEMs probably need to drop sooner but rest of cables should be good to go to the wall
+- Positions of cable trays? Mike and Doug P have discussed something but no one here is quite sure of the arrangement
+- TODO Mike: get Tony the drawings for the holes on the back of the dipole magnet. Mike will do
+
+Jim on seismic safety:
+- Scattering chamber support is in two parts, top and bottom, to allow for adjustment. Two parts aren’t attached to each other. So once it’s in place, connect them. Jim was going to use stainless steel tie rods, thinks that would work. Or a steel packing strap. Stores has stuff we need.
+- Four ties, top horizontal bits to those in the middle
+
+Doug H: did you re-word [document] in way that you wanted it worded?
+- Doug says purpose of the document was to get documentation for TRIUMF. Thinks Josh should sign it.
+- Jim and Doug think liability is implied in some of the sections.
+- Laura: can we re-word it? Doug: [silence]
+- Jim sent a re-worded version to Doug; has been told he cannot sign it, it has to be Doug and Richard
+Doug TODO: read Jim's edited version and sign it. 
+
+Ethan: new transducer, find out where it is
+- Doug recommends switching over to a resistive transducer if they can't find it
+- Question about time frame
+- Newark thought they had some in inventory but they can't seem to find it so we'll see
+- "I'll see what happens"
+- Jim will look around and see what he has
+- Doug has found resistive POTs for $200 or $300, but Jim says if he has something he could send it out overnight
+- Not a 1:1 replacement, would require a new mounting bracket and some changes to connections and power supply. Doug could do this but isn't going to be here. Four wire connection to a 3 wire connection, so have to rewire the inside of the power box. Fairly straightforward, just have to make the ground common between the 24V that's the excitation of the resistor and the potentiometer that has the ground 
+- Solder and re-solder a couple of wires, one for potentiometer and one for remote control
+- Brian could do the new mounting bracket
+- If we can get the POT to Brian before he leaves, then he could probably make the mounting bracket and figure out how to connect it with the existing target frame
+- Might be faster than the replacement if the supplier really can't find it. 
+- If they can find it, that's top priority and our #1 choice. Only thing that needs to be done is Hubert needs to add the connector. But if they can't, then it's good to have backup. Jim will check right away.
+- Laura will hold off on target ladder as long as she can, but it'll be end of this week or early next week, so the amount of time we have is very little
+
+Laura: Targets and stand-offs on the way?
+- Doug: should have arrived last week
+- Laura only got the screw package
+- Ordered from McMaster-Carr. No shipping number of expected arrival date. Jim will look into it if Doug sends it to him
+- Laura will check at Stores.
+- Laura prefers to put only one Carbon since there is only one spare, and if we break it we don't want to break two at once
+
+
 ## May 20, 2025
 
 Last week: getting the tables aligned
