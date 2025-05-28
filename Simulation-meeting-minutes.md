@@ -1,3 +1,17 @@
+## May 22, 2025
+Win
+- GEM digitization hits seems to have issue which cause "multiple tracks" per event.
+- Bishoy is working on figuring out the submodule issue
+- Will send out new pole about time
+
+Ethan
+- All GEMs arrived
+- Readout is fixed, pull from Ethan’s cooker repo for update
+- Looking at cosmic event
+- Need updated firmware for continuing updating DAQ
+- Efficiency is weirdly low currently, ~20% (6 sample mode) ~30% (single sample), maybe config issue with APV
+- Analysis issue? Threshold setting?
+
 ## May 15, 2025
 Ethan
 - New runs with new MPD readout cannot be converted with midasconverter. Trying to fix this.
