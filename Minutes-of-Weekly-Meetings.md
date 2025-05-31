@@ -2,6 +2,40 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## May 30, 2025
+
+Chairing today:
+
+Mike to Michael: worried about the cable tray. How many HDMI cables? 24 total HDMI, 4 cables for 6V power supply.
+- Are power cables insulated? The magnet power supply ones are
+- Laura: going to wire the big ones today so let’s see where they put them and then go from there.
+- Mike: does it prevent us moving the vertical spacer if they put them in today? Laura: doesn’t think so
+- Michael what do you need, 4 SHV? Michael: yes. Mike: we’ll need to extend them, the 19m isn’t enough, but we can do that easily.
+
+MIT
+- Transducer status? No news.
+- Jim has no replacement
+- Doug will order resistive POT and see if Brian can modify the target ladder to take it
+- Hubert can modify the box
+- What else does Brian have to do?
+    - Laura: finishing radiation shielding support this morning, adjusting brace. Backing plate for the magnets. Might also make a support for the beamline
+    - Test fit the detector stand? Can’t til everything else is in place. 
+    - Laura: frame is not coupled to the shielding stand. Mainly supported by bolts into the actual dipole frame. 
+    - Take offline.
+- When do the vacuum boxes go into the magnet? Today? Probably, but table first
+
+Mike to Stephanie: where can we unroll the 75 foot cables? Have to unwind them to put them down the hole. Use cyclotron roof beams
+
+Mike to Jan and Laura: when do we need what
+- PPG32 is top priority. Don’t need a hardware modification, only need to flash the new firmware. 
+    - KO said he’s working on this.
+- DAQ second priority.
+
+Doug: have we installed a spectrometer vacuum chamber yet? Laura: no, will probably happen today.
+- D: will Tony align it? Yes. Tables are aligned so it’s just next step to align relative to that.
+
+VXS crate showed up in Louisville KY
+
 ## May 21, 2025
 
 Chamber leak checking
