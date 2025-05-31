@@ -4,7 +4,7 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ## May 30, 2025
 
-Chairing today:
+Chairing today: Kate
 
 Mike to Michael: worried about the cable tray. How many HDMI cables? 24 total HDMI, 4 cables for 6V power supply.
 - Are power cables insulated? The magnet power supply ones are
