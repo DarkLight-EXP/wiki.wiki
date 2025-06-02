@@ -15,7 +15,7 @@ Link to current SolidWorks model of the experiment: [DropBox](https://www.dropbo
 
 
 ## Meetings
-Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simulation meetings are Mondays at 10 am Pacific/1 pm Eastern.
+Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simulation meetings are Tuesdays at 10 am Pacific/1 pm Eastern.
 
 [Indico pages](https://indico.mit.edu/category/3/)
 
