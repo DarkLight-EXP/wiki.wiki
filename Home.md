@@ -1,5 +1,9 @@
 Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by topic below. Individual wiki pages can also be accessed via the menu at right.
 
+## Shared travel calendar
+
+[Who is at TRIUMF when?](https://docs.google.com/spreadsheets/d/1hIZeocxMzHEC0Cbz9aE6krdeluJCMU2v2LtY6bcmbm0/edit?gid=307302238#gid=307302238)
+
 ## Task organisation
 
 [Shared to-do list](https://docs.google.com/spreadsheets/d/17ZQipk7hrhHMKIkH7NgX8mNZbqcx0eAG6KceL1h046g/edit?gid=0#gid=0)
