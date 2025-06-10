@@ -1,3 +1,21 @@
+## June 05, 2025
+Xavier
+- Will submit pull request for the mass recon
+- Trying to solve merge conflict
+
+Bishoy
+- updated more on the submodule issue, but this seems to be a Win only issue
+
+Ethan
+- code cleanup, pull request submitted
+- Hoping to do gem test install today
+- Part of the beam line will be put back today
+- Dipole will be installed
+
+Win
+- (simulation) Smaller steps in GEM produced no hits, something seems wrong
+- Will check theoretical energy deposit in GEM
+
 ## May 22, 2025
 Win
 - GEM digitization hits seems to have issue which cause "multiple tracks" per event.
