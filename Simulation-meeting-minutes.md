@@ -1,3 +1,23 @@
+## June 10, 2025
+Xavier
+- pull request for vertex recon and mass recon, see uploaded slides for details
+
+Sid
+- GEM track is updated to work with new GEMini output
+- Updated to work with geometry library update
+- Seems to have issue finding correct tracks however
+
+Andy
+- Making progress on Garfield simulation
+- Will show result next week
+
+Win
+- trying to update spectrometer and mass recon calibration. True vertex info is written out to sim root tree, but is there a plugin/recipe to output the true vertex info? 
+- Plan for the next couple of weeks: shift worker plots (suggestions? Xavier?), event display (Sid will start on this)
+
+Bishoy
+- visco should work with the testing branch
+
 ## June 05, 2025
 Xavier
 - Will submit pull request for the mass recon
