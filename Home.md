@@ -8,6 +8,10 @@ Welcome to the wiki for the DarkLight experiment.  Useful links are grouped by t
 
 [Shared to-do list](https://docs.google.com/spreadsheets/d/17ZQipk7hrhHMKIkH7NgX8mNZbqcx0eAG6KceL1h046g/edit?gid=0#gid=0)
 
+Sheet 1 is installation/integration: [direct link](https://docs.google.com/spreadsheets/d/17ZQipk7hrhHMKIkH7NgX8mNZbqcx0eAG6KceL1h046g/edit?usp=sharing#gid=0)
+
+Sheet 2 is commissioning: [direct link](https://docs.google.com/spreadsheets/d/17ZQipk7hrhHMKIkH7NgX8mNZbqcx0eAG6KceL1h046g/edit?usp=sharing#gid=649533453)
+
 ## Collaboration organisation
 [[Membership list|Collaboration-List-(2022)]]
 
