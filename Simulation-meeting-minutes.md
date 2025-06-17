@@ -1,3 +1,41 @@
+## June 17, 2025
+Ethan, Laura
+- things are installing 
+- Beamline is mostly ready
+- Vacuum chamber is pumping down, no leaking
+- HDMI cables are not working, needs to order more, will arrive today
+- Survey information coming soon, simulation will need to be updated
+- Need to find if GEM is on focal plane
+- How GEM position vs focal plane will affect the mass recon? (Will continue this study
+
+Andy
+- Garfield simulation for GEM, distribution per events simulated. see slides for details
+- Will work on digitization next
+- Cluster shape can also give information of track?
+
+Sid
+- Working on 3D eventdisplay for GEM track
+
+Bishoy
+- Pull request merged, new init parser is in master code now
+- we are aware now the simulation will give pointer error at the end, will be fixed soon.
+- Compiling issue that Michael has: need to upgrade os or clang?
+- We should change std c++ to c++20?
+- Get rid of multi-thread?
+
+Jan
+- sign up software for shifts available, will need to set up for shift plan
+
+Kate
+- Working with Andy on the GEM simulation
+
+Discussion of GEM digit
+- Will find probability function of numbers of electrons and gain to turn simulated hits to cluster
+- Will use middle of gas volume for “true hits”
+- Use Sr to get some tracks for study?
+- Will also use the first and last hit in in GEM in simulation
+- Will see how curved the tracks are in simulation
+
 ## June 10, 2025
 Xavier
 - pull request for vertex recon and mass recon, see uploaded slides for details
