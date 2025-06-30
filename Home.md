@@ -38,7 +38,7 @@ Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simula
 [[Summary page|Simulation-links-and-documentation]]
 
 ## Manuals and documentation
-[[GEM commissioning folder|https://drive.google.com/drive/folders/1hEG587j5y2HSDft-Dy20HzNdrFIzpEH3?usp=sharing]]
+[[GEM commissioning folder (JLAB LERF and EEL) |https://drive.google.com/drive/folders/1hEG587j5y2HSDft-Dy20HzNdrFIzpEH3?usp=sharing]]
 
 ## Useful links
 
