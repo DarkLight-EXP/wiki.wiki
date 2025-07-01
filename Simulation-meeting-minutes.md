@@ -1,3 +1,40 @@
+## June 24, 2025
+Win
+- Andy updated gem digtization based on HEED and Garfield simulation. Look up table is used to determine number of secondary electrons and ADC gain. Will present in details next week.
+- Updated mcVertex to include time and path length information. Will submit pull request.
+
+Sid
+- Tracking event display is all good. Pull request is merged.
+- Working on xgb to work with new mcVertex.
+
+Xavier
+- Mass resolution vs GEM position with respect to the focal plane. See slides for details.
+
+
+## June 24, 2025
+Bishoy
+- will get rid of multithread
+
+Sid
+- event display for tracks on gem and trig 
+- 3 taps created for combined view, left view and right view
+- Combined view is working, left and right need some debugging
+
+Xavier
+- looking at the mass recon study
+- Trigger summary plots, pull request merged 
+
+Andy
+- Looking at GEM digitization
+
+Ethan, Jan, Laura,
+- Working on installation
+- 3 gems are installed, working the 4th
+- Fixing survey result 
+- HDMI cable is good
+- Need to redo LV cables.
+- Will do trigger SC cables soon.
+
 ## June 17, 2025
 Ethan, Laura
 - things are installing 
