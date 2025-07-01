@@ -4,4 +4,4 @@ These links only work if you are on the TRIUMF secure network, or TRIUMF VPN.
 
 [Slow Control](https://dl-server-2.triumf.ca/slowctrl/)
 
-[E-linac Operations Logbook](https://web.accel.triumf.ca/elinac_elog/frames.pl)
+[E-linac Operations Logbook](https://web.accel.triumf.ca/elinac_elog/frames.pl) (view only)
