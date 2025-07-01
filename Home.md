@@ -33,6 +33,10 @@ Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simula
 
 [Simulation meeting slides](https://github.com/DarkLight-EXP/wiki/tree/main/presentations/Simulation%20meetings)
 
+## TRIUMF Shift Links
+
+[[Useful Links|Useful-links]]
+
 ## Software and simulation
 
 [[Summary page|Simulation-links-and-documentation]]
