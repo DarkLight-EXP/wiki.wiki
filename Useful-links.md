@@ -1,8 +1,12 @@
 These links only work if you are on the TRIUMF secure network, or TRIUMF VPN.
 
+## DarkLight
+
 [Elog](https://dl-server-2.triumf.ca/elog/)
 
 [Main DAQ and Slow Control Webpage](https://dl-server-2.triumf.ca/slowctrl/show/daq/overview)
+
+## E-Linac
 
 [E-linac Operations Logbook](https://web.accel.triumf.ca/elinac_elog/frames.pl) (view only)
 
