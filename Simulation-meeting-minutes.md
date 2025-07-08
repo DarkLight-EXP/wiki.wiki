@@ -1,3 +1,21 @@
+## July 08, 2025
+Sid, Xavier
+- Looking at timing reconstruction 
+- Will continue mass res study with angle change
+- Random gun momentum range does not seem to match acceptance
+
+Jan
+- Deleted xml files
+- Move g4DL out of plugin 
+- GemControl needs to add ini
+
+Bishoy
+- Cleaning up g4DL
+
+Andy
+- New GEM digitization based on HEED and Garfield simulation is implemented, see slides for more details. Written documentation will be added soon too.
+- Cosmic data to verify hit distribution? NIM cables need to be installed; Trigger FPGA code will be sorted out; then we can take cosmic data.
+
 ## June 24, 2025
 Win
 - Andy updated gem digtization based on HEED and Garfield simulation. Look up table is used to determine number of secondary electrons and ADC gain. Will present in details next week.
