@@ -1,7 +1,7 @@
 The DarkLight collaboration consists of five institutions each from Canada and the U.S., and the membership is listed as follows:
 
 
- R.~Alarcon, R.~Dipert, G.~Randall
+ R.~Alarcon, R.~Dipert, G.~Randall\\
 **Arizona State University, Tempe, AZ**
 
 A.~Christopher, T.~Gautam, M.~Kohl, J.~Nazeer, T.~Patel, M.~Rathnayake, M.~Suresh\\
@@ -24,4 +24,4 @@ M.~Hasinoff\\
 J.~Martin\\
 **University of Winnipeg, Winnipeg, Canada}**
 
-{\bf Co-Spokespeople:} Jan Bernauer, Kate Pachal
+Co-Spokespeople: Jan Bernauer, Kate Pachal
