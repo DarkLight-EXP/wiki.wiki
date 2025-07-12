@@ -3,18 +3,15 @@ The DarkLight collaboration consists of five institutions each from Canada and t
 
  R.~Alarcon, R.~Dipert, G.~Randall
 **Arizona State University, Tempe, AZ**
+
 A.~Christopher, T.~Gautam, M.~Kohl, J.~Nazeer, T.~Patel, M.~Rathnayake, M.~Suresh\\
-\textbf{Hampton University, Hampton, VA}\\[1.5ex]
-%P.~Gueye\\
-%\textbf{Michigan State University, East Lansing, MI}\\[1.5ex]
-%J.~Grames, R.~Kazimi, D.~Machie, M.~Poelker, 
-%J.~Coleman, S.~Frierson, C.~Hernandez-Garcia, M.~McCaughan, C.~Tennant, S.~Zhang\\
-S.~Benson\\
-\textbf{Thomas Jefferson National Accelerator Facility, Newport News, VA}\\[1.5ex]
- J.~Bessuille,  P.~Fisher, D.~Hasell, E.~Ihloff, 
- R.~Johnston, J.~Kelsey, I. Korover, \\ S.~Lee, X. Li,
+**Hampton University, Hampton, VA**
+
+J.~Bessuille, E.~Cline, P.~Fisher, D.~Hasell, E.~Ihloff, 
+R.~Johnston, J.~Kelsey, I. Korover, \\ S.~Lee, X. Li,
 M. Moore, P.~Moran, R.~Milner, C.~Vidal, Y.~Wang\\
-\textbf{Laboratory for Nuclear Science, MIT, Cambridge, MA}\\[1.5ex]
+** Laboratory for Nuclear Science, MIT, Cambridge, MA **
+
 R.~Kanungo\\
 \textbf{Saint Mary's University, Halifax, Canada}\\[1.5ex]
 J.~C.~Bernauer\footnote{Also with Riken BNL Research Center, Upton, NY}, E.~Cline, R.~Corliss, K.~Dehmelt, A.~Deshpande\\
