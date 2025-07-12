@@ -12,20 +12,16 @@ R.~Johnston, J.~Kelsey, I. Korover, \\ S.~Lee, X. Li,
 M. Moore, P.~Moran, R.~Milner, C.~Vidal, Y.~Wang\\
 ** Laboratory for Nuclear Science, MIT, Cambridge, MA **
 
-R.~Kanungo\\
-\textbf{Saint Mary's University, Halifax, Canada}\\[1.5ex]
-J.~C.~Bernauer\footnote{Also with Riken BNL Research Center, Upton, NY}, E.~Cline, R.~Corliss, K.~Dehmelt, A.~Deshpande\\
-\textbf{CFNS, Stony Brook University, Stony Brook, NY}\\[1.5ex]
-R.~Baartman, J.~Dilling, O.~Kester, R.~Laxdal, K. Pachal, T.~Planche, S.~Yen\\
-\textbf{TRIUMF, Vancouver, Canada}\\[1.5ex]
+J.~C.~Bernauer, R.~Corliss, A.~Deshpande\\
+**CFNS, Stony Brook University, Stony Brook, NY**
+
+R.~Baartman, G. Gelinas, R.~Kanungo, O.~Kester, R.~Laxdal, A. Mahon, L. Miller, K. Pachal, T.~Planche, S. Radel, S.~Yen\\
+**TRIUMF, Vancouver, Canada**
+
 M.~Hasinoff\\
-\textbf{University of British Columbia, Vancouver, Canada}\\[1.5ex]
-W.~Deconinck, M.~Gericke\\
-\textbf{University of Manitoba, Winnipeg, Canada}\\[1.5ex]
+**University of British Columbia, Vancouver, Canada**
+
 J.~Martin\\
-\textbf{University of Winnipeg, Winnipeg, Canada}\\[1.5ex]
-%I.~Friščić \\
-%\textbf{University of Zagreb, Croatia}\\[1.5ex]
-}
-\bigskip
-{\bf Co-Spokespeople:} Jan Bernauer, Ross~Corliss, and Richard Milner
+**University of Winnipeg, Winnipeg, Canada}**
+
+{\bf Co-Spokespeople:} Jan Bernauer, Kate Pachal
