@@ -7,3 +7,12 @@ Talk from July 2025 Collaboration Meeting [50 MeV.pdf](https://github.com/user-a
 * electron-polarized He3 scattering
 * Oxygen electro-disintigration
 
+"or the supernovae neutrinos, multiple detectors are set up worldwide and are all connected
+via an early warning system [60]. For the solar neutrinos, DUNE [1] plans to measure them with
+increased precision using the νe +40 Ar → e− +40 K∗ process.
+Inelastic interactions of neutrinos with nuclei are still poorly understood: theory is sparse and exper-
+iments have large error bars. Because inelastic neutrino interactions have big uncertainties, in the
+future it will be crucial to measure inelastic electron scattering cross sections at energies below the 50
+MeV mark and use those data to calibrate theoretical models for the neutrino scattering process. "
+
+-[https://arxiv.org/pdf/2203.06853](https://arxiv.org/pdf/2203.06853)
