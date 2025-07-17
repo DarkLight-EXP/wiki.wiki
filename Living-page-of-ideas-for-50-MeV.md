@@ -7,6 +7,9 @@ Talk from July 2025 Collaboration Meeting [50 MeV.pdf](https://github.com/user-a
 * electron-polarized He3 scattering
 * Oxygen electro-disintigration
 
+
+Contribution to neutrino experiments....
+
 "or the supernovae neutrinos, multiple detectors are set up worldwide and are all connected
 via an early warning system [60]. For the solar neutrinos, DUNE [1] plans to measure them with
 increased precision using the νe +40 Ar → e− +40 K∗ process.
