@@ -1,3 +1,22 @@
+## July 15, 2025
+Sid
+- Working on XGB model for time of flight
+
+Andy
+- Working on GEM clustering and tracking
+
+Xavier
+- Working on GEM angle impact on mass resolution
+
+Kate, Jan
+- If we have cosmic data now, can we do reconstruction?
+- Andy is working on cluster reconstruction and tracking
+- Trigger daq needs work
+- Multi-sampling mode analysis? ADC values now is only roughly constructed, better reconstruction will come soon
+
+Win
+- Will work on Radgen with Jan next week to look at 10 MeV eC scattering 
+
 ## July 08, 2025
 Sid, Xavier
 - Looking at timing reconstruction 
