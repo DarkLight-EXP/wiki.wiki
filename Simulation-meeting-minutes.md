@@ -1,3 +1,20 @@
+## July 22, 2025
+Win, Bishoy
+- Updated GEMini digitization to match data format with real data
+- COOKER should be all fixed now with the newest pull request
+- GEMini run starts up twice (Bishoy will check this
+- Need to set root file name in .mac when running simulation ( default option is not working?
+- Chatted with Jan about RadGen, will look at that next
+
+Andy
+- Updated GEM tracking and clustering algorithm, see slides for details
+- 30 ns/mm average drift speed
+- 5-10 ns timing resolution 
+
+Duluth, Ryan, Manju
+- Issue with current branch, cannot compile
+- gemcontrol?
+
 ## July 15, 2025
 Sid
 - Working on XGB model for time of flight
