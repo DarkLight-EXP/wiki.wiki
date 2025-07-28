@@ -10,6 +10,7 @@ Andy
 - Updated GEM tracking and clustering algorithm, see slides for details
 - 30 ns/mm average drift speed
 - 5-10 ns timing resolution 
+- Try if timing can help with clustering
 
 Duluth, Ryan, Manju
 - Issue with current branch, cannot compile
