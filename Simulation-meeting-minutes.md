@@ -1,3 +1,19 @@
+## July 29, 2025
+Xavier
+- Mass resolution vs gem plane angle ( see slides for details
+- Fit polynomial at default position, then change plane angle
+- Will try re-fit after changing angles
+
+Andy
+- GEM clustering update ( see slides for details
+- Fixed bug in gain table
+- Dynamic threshold for identifying cluster
+- Optimized convolution layer width
+- All updates are in current pull request
+
+Sid
+- will create pull request for the xgb model for time of flight
+
 ## July 22, 2025
 Win, Bishoy
 - Updated GEMini digitization to match data format with real data
