@@ -1,3 +1,24 @@
+## August 05, 2025
+Win
+- Cooker should be all working?
+- 10 MeV eC scattering. Able to run simulation with generated events now
+- Quickly tested moving GEM position off the focal plane: elastic peak position changed, and got wider
+- Will present in more details
+
+Sid
+- mass recon after recent GEM analysis update
+
+Bishoy
+- Currently cannot change root file name in single thread
+- Reinstalled geant4 without multithreading
+
+Dulitha
+- Any recent GEM data to look at? Old data segfault when running gem control because of data format change
+- Ethan: the ones taken at the testing lab should be ok? 
+
+Ethan
+- If you need an account for the DL computers, please send email and it will be setup for you.
+
 ## July 29, 2025
 Xavier
 - Mass resolution vs gem plane angle ( see slides for details
