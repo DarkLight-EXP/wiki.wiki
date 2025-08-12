@@ -1,3 +1,22 @@
+## August 12, 2025
+Win
+- eC scattering simulation with radgen, see slides
+- Some ideas for calibrated detector position and spectrometer based on simulation
+- Ethan: background and noise might be high in beam, we will need to check data to finalized our plan
+- Survey information exists, should add to simulation
+
+Sid
+- mass recon resolution study update, see slides
+- GEM x resolution affect p, while y affect ip angle more.
+- Resolution of x is crucial for mass resolution
+
+Ethan
+- added two generators: 
+  - MollerBhabha: need to boost events
+  - eC BH: code asks for scattering angle. Need to check how to the events are generated. Flat angel distribution with weight? 
+- Win: need trigger file. During the meeting we tried to take a run. DL fridge froze for a while, but eventually we were able to take data (run1432.root). EPIC variables might not be working right.
+- Data is in /data/darklight/
+
 ## August 05, 2025
 Win
 - Cooker should be all working?
