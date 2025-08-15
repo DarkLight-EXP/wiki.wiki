@@ -21,6 +21,7 @@ Link to current SolidWorks model of the experiment: [DropBox](https://www.dropbo
 
 [[Milestones and reviews|DarkLight-@-ARIEL-Milestones]]
 
+[Installation photos](https://photos.app.goo.gl/QCLXUx142bPfrZUu5)
 
 ## Meetings
 Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simulation meetings are Tuesdays at 10 am Pacific/1 pm Eastern.
