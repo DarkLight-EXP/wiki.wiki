@@ -45,6 +45,8 @@ Weekly collaboration meetings are Wednesday at 9 am Pacific/noon Eastern. Simula
 ## Manuals and documentation
 [[GEM commissioning folder (JLAB LERF and EEL) |https://drive.google.com/drive/folders/1hEG587j5y2HSDft-Dy20HzNdrFIzpEH3?usp=sharing]]
 
+[[GEM Construction Documentation (tgz download) | https://drive.google.com/file/d/1iNvLIVzqv4UKgOAC6iE4g4ODxrQc_MhV/view?usp=sharing]]
+
 ## Useful links
 
 [[Dark Matter Limit Plotter|https://supercdms.slac.stanford.edu/science-results/dark-matter-limit-plotter]]
