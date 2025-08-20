@@ -6,6 +6,7 @@ Win
 Andy
 - timing can be used to improve tracking if timing resolution < 30 ns
 - Works better for track angle > 30 deg
+- See slides for details
 
 Dulitha
 - Started to work on GEM control 
