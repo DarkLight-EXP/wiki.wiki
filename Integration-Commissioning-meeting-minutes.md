@@ -1,3 +1,262 @@
+## August 19, 2025
+
+GEM stuff
+- “GEM formerly known as Jasmine” is cured, sitting at 3800 on 80% Ar
+- No monitoring tool available to be certain of discharges, but it is holding voltage
+- Would trip off if exceeds trip threshold, so we’d know
+- At TRIUMF: some discharges on LG1 that calmed down. Right sector about halfway now
+- LG0 was having 1% higher current this morning, and not smooth. Turned off to let it cool off, then turned it back on
+- Really weird looking current plots
+- 1% off at any voltage. So maybe the power supply?
+- TODO: go swap the HV cables at the power supply
+- Maybe later: get new better cables?
+
+Connections
+- Did Laura order set of 10 adaptors?
+
+EPICS variables:
+- Just have everything. Why ever not?
+
+Readout attempts:
+- Should be able to, but we had some readout issues?
+- Jan: cannot run cosmics with the trigger right now
+- TODO: set up for A trigger
+- Cannot run time synchronised without further updates to FPGA?
+- But if we have low cosmic ray rates could be OK
+- If GEMs look fixed after cable swap we could do this and go ahead with cosmic data taking
+
+
+TODO for gems:
+Goal: figure out why current too high for LG0
+- Write down what voltages we are at right now
+    - Top: 3800
+    - Bottom (LG0): 3000
+- Ramp down GEM HV on both LG0, LG1 to zero (confirmation it actually turned off? it seems to depend what order I push the buttons in)
+- Turn off power supply - just manually at rack? Anything else need to be done first?
+- Unplug and swap cables
+- Turn on power supply
+- Ramp GEM HV back to current values. Go through slow intermediate steps?
+
+
+## August 12, 2025
+
+Trigger/GEM communication
+- DAQHisto working again
+
+High rates in trigger yesterday: Stephi was cycling through targets and talking to Controls about it
+- Was sending beam down there? Must be ..
+- Update: no, no beam. Beam went only in the low energy area
+- Yanyun was messing with EACA, Stephi not sure doing exactly what
+
+Kate to follow up with Stephi today:
+- Camera?
+    - Talk to Victor? Stephi to contact him
+- Target ladder controls?
+    - Stephi wants different labels
+    - Limit switches not working/not integrated with rest of system
+- Getting variables to Jan
+- To do today
+
+Spectrometer settings/turn-on
+- 192 amps is 30 MeV
+- 64 A is for 10 Mev
+- Cannot control ramp rate on power supplies as delivered - set a current and they jump there immediately
+- Jan has programmed slow control to ramp nicely at 2 A/s. Ernie would prefer 1 A/s but also suggests we ramp to full current (225A) and then ramp down to desired current. Do that every time we change the setting.
+    - TODO check with Jan if he implemented this
+
+Commissioning spectrometers
+- Cabling as only way to switch polarity?
+- Electrical safety guys added switch so we can swap positron polarity without uncabling
+- Made a stink that only the electrical group can touch these cables
+- TODO Kate: go check if it’s there
+- Konstantin has had trouble with switches for this kind of thing before, they burn out if there’s any oxidation or whatever
+
+Kate to confirm what’s the situation
+- If no switch but same cabling, polarity should match -> this is the case
+- If switch, turn on to check -> nope
+Ethan looking at e-log entry and finding that fixed Hall probes don’t have a sign
+Our power supply does not have polarity/sign?
+Ask Ethan/Jan to take a look. 
+Really want to confirm
+Should measure with a magnet or hall probe
+
+## August 5, 2025
+
+GEM tests with visiting experts
+
+Cathode is what’s sparking
+Tested resistances across individual planes and they were fine
+Tested cathode layer and that was the cause of the sparking
+- Michael: cathode against ground with negative voltage? Yes. 
+- Did you test to next neighbour? Laura: didn’t test that. Cathode to ground was tripping.
+- Jan: other foils disconnected or grounded during that time? Laura: disconnected.
+- Michael: did you hear anything or see anything? Laura: can’t see anything, it’s internal. Sounded same as ever.
+- At what voltage did it happen? Around 2500, same as before.
+
+Physical GEM installation etc
+- Long poly tubes could be outgassing?
+- Michael to do some more investigations in the lab
+
+Criteria for turning GEMs back on
+- Dust: flush, done. Safe to turn on as long as don’t go over 3500
+- Fan vibration: keep off for now
+- Grounding: done
+- Humidity and leaks: 
+- Turning them on: are we ready?
+    - Michael says try one. Don’t do more until we see how that goes.
+
+Mitigation and testing
+- Turn on to 3000 or 3500 
+
+Procedure: 2000 right away, then 2500, then 3000, then 3100 etc up to 4k. Leave for an hour or two at each. 
+- Could do just one side at a time. 
+    - Left side top a couple days, then both left a couple days, then top right a couple days, etc
+
+TODOs (physical)
+- [TRIUMF] Put GEMs in the mail
+- [Hampton] Investigate sparking GEMs on return
+- [TRIUMF] Turn on LG1 using gradual steps of voltage, leaving it for a while on each to see what happens. Not dependent on the above.
+- [Hampton] Email Rui
+- [TRIUMF] contemplate replacing soft poly
+
+DAQ discussions
+- Can read out right side at 1.8 kHz from 5 kHz pulser. So at 100% dead time it’s around 2 kHz but if we push harder we get more readout errors.
+- 2 components to readout errors: 1) MPD not so happy about long trigger signal. Need to reset the latch to end it, maybe this is a problem. So close that the MPD is confused. Should implement that trigger signal is a fixed length, so there’s some off time before trigger is re-enabled again.
+
+
+## July 29, 2025
+
+GEMs - physical stuff
+
+Step 1: flush line
+
+Step 2: take GEM out, replace
+- Test under HV before we put it down
+
+Step 3: send GEMs back. Hampton to learn Rui method, and if it works, teach it to us
+- Check GEM window conductivity
+
+Step 4: reassemble.
+- Leave the triggers higher
+- Keep GEMs together? - yes
+
+Shipping: was FedEx international on the way here, do something similar on the way back?
+Doug H: need to close the gas inlets and on the outlet apply a filter. Want to avoid pressure changes that suck material into the GEMs or pressure changes or whatnot
+- Michael super did not do that on the way here, with either set of GEMs
+
+GEMs - DAQ
+
+Jan fixed half of the readout problems with the firmware, so data loss is fixed. Uncovered a different error that he thinks he can fix. 
+But we have a different problem: while the MPD receives events, it doesn’t write it out (?) Doesn’t receive it back from APV. Only happens in long cables. Looks like the APV doesn’t receive the signal.
+- Raise output voltage? No.
+- Put a repeater in the line? No
+- Custom cables? Slow
+- Adapter to other cable type? Maybe but inconvenient
+Can we just throw away the bad events in the DAQ for now?
+- Jan: definitely not long term solution. Maybe OK for commissioning
+Hypothesis the issue might be the 90 degree connectors or short cables
+- Tested: Doesn’t look like short 90 degree cables are causing huge problem.
+
+Take a scope down, put on the trigger, and look at it?
+- Which pins? 
+
+
+## July 22, 2025
+
+Stephi: need EPICS info
+Problem with readout: bug in the firmware
+MPD reads out APVs, then there’s an “event builder” that looks at frame data, finds APV data, puts into memory.
+Goes first into its local RAM, then info short FIFO and read out. Happening in MPD itself - crate computer reads out from FIFO.
+If FIFO is full it loses some data. But it’s really small and fills with one event.
+Meant that big memory in between saves this so you can read out at least a full FIFO every time, but right now we are losing info in the middle of the read. 
+Event header and trailer, but not seeing the trailer. Just going to header of next event.
+What about MUSE? Events are smaller.
+Newer version at JLab packs events more efficiently but Jan’s attempt to try it didn’t work well. To try again we need to be able to flash the firmware. Can do either via VME or using some other thing, but nervous to do without a (“JTech blaster”?) to recover it. Device to download the firmware. Checking with KO if he has one
+Jan flying out tomorrow.
+Other news: have firmware source code and it compiles, so there’s that. Maybe make the FIFO larger?
+
+GEMs
+Jan worried it’s not dust because the top two were the ones that started first.
+Should certainly blow them out the other way
+Start with the one in the lab
+Will take a couple of PSI. Flow meter or gas system that Doug sent with first 2 GEMs has high pressure regulator and that feeds into safety valve and then low pressure regulator that outputs 1 or 2 PSI. GEM can take 1 to 2 to 3 PSI no problem. 
+Take off bubbler for flushing so we can get more air through it.
+Get a 10 micron filter to put on the end of the line in future
+If there was dust on the line, why only 2 GEMs showing trouble?
+Why not the HV reverse bias?
+In principle, if you reverse bias so you charge the readout layer, it pushes any filaments to have the opposite polarity. One of reasons for sparking is there’s a little copper filament that didn’t get cleaned off and it can burn off, but if not it’ll just sort of get into position and stay there. Rui’s high voltage shock system sometimes works and sometimes burns things out.
+What Doug and Ethan did: disconnect high voltage distribution and then you can apply voltage directly between 2 gem layers, or gem to readout board, or whatever. And do it in both directions. Rui didn’t like this, thought it should only be done in proper direction. 
+Rui is real expert and says he doesn’t like this
+
+Taking them apart: problem is tensioning when putting them back together. Need someone who knows to show us. That’s only Michael. 
+Can we prioritize getting Michael to train us when he’s here? 
+Does Michael have a cleanroom now? If not, makes more sense to get him up here to fix them rather than sending them back. He has device Rui uses to apply shock.
+
+Alternate (non-dust) hypotheses:
+- Fans? Left one started sparking soon after we installed the fans. The only thing different between lower and upper GEMs is presence of fans. More vibration on upper than lower, and some air on the tail end of the window. If the window pumps up and down, and if we have large oscillations on there, it provokes sparks.
+    - But then why would it continue when we take it off? Could be sparks are so bad that something broke and now it’s continuing to spark on the table.
+    - Could build something with a bottom on it. Can’t hurt.
+    - Diagnostic: turn off fans and see if problem goes away.
+- Two grounded foils oscillating near each other? 
+    - If you press on outer foil it increases pressure on GEM foil, which makes the GEM foils near each other. Dynamic change on volume above GEMs could do this. But it’s the readout plane that’s oscillating so that’s probably not going to do anything.
+- Humidity? More humid than usual last week. But no problems observed in GEM lab. Would only make sense if sparking was external. And HV probably not high enough. But HV very close together … 
+- Grounding? HV was applied before grounding was done. HV ground is upstairs (?) 
+    - Jan: cable of high voltage is not grounded. Power supply upstairs is not strongly grounding. 
+    - Only way this could account for sparking is if sparking was from one GEM to another. Wouldn’t account for sparking continuing when moving one to table, but two GEMs might not be sparking for the same reasons.
+- Gas dirty?
+    - Leak in the line letting some air in? We didn’t pressure test it. 
+    - Test 1: absolutely have to take over to GEM lab and see if it still sparks if it’s on the GEM lab gas system, humidity, etc. Let’s see if it’s something in the hall that makes it spark. 
+    - Could be a bad connection in one of the Ts? 
+- First step: move back to GEM lab. Go with gas system, known tubing and location, blow some dry nitrogen on the voltage divider (?), test if sparking continues.
+    - Go ahead and do the gas reverse, with Doug’s pressure limit of a few PSI
+
+Jan: just need more eyes on the GEMs.
+Move other misbehaving one.
+As long as APV cards are plugged in, powered, connected to ground, then we can check if it’s sparking.
+Need: LV, (not HV?), might be enough to just plug in?
+
+Flush in situ, test now that grounding is connected? Or move?
+
+## June 17, 2025
+
+Lead cutting?
+- Shears proved challenging - did not cut metal
+- Check Rick’s videos?
+- Got a good chunk of the way there by hand. GEM front shielding done and halfway done the target chamber shielding
+- Punch-out set for the bolt holes
+
+Ethan status
+- Ethan and students removed HDMI cables and cleaned up near the rack so we have all the HDMI cables in a corner of the counting room
+- Decabled the spare HDMI that was in the cable
+- Ran the magnet interlock control, they just need to hook it up
+- Other GEM frame: we are missing like 2 boxes of bolts. Tons of nuts, just missing the bolt boxes
+- Run new HDMI cables today
+
+Yes send back Michael’s power supply
+
+Transducer’s been installed. Not fully cabled up yet. They are there but not connected - need to give measurements to controls so they can get the target ladder locations right
+
+Cables connecting: just need to talk to electrical group
+
+One steerer to do today, Hubert needs to hook up power
+
+Vacuum: still pumping down. Was at 10^-5 on the weekend and wanted to see if they could do better, but haven’t got the ion pumps going yet. This is just with the remote pump. 
+
+Mechanical services: Paul’s missing fittings?
+Can they run without that? Probably
+
+Jan’s MIDAS not running by default
+Dl-server-2
+Username daq
+Password DL17 or DL2025, can’t remember
+
+TDC cable problems:
+- Not seeing calibration pulses
+- Some signal attenuation but we should still see them
+- Mike: calibration pulse comes in on the i2c cable. Peter and KO were both puzzled about this
+- Damage to distribution board? Some active component burned out.
+
+
 ## June 10, 2025
 
 Vacuum stuff probably wait til tomorrow
