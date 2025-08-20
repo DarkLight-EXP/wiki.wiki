@@ -99,6 +99,37 @@ Software update
 Hampton update:
    - Manju: got sparking GEMs back and they look OK. On nitrogen. Meeting with JLab GEM experts soon, will do early diagnostics tests tomorrow and start on shocking them late this week. 
 
+## August 6, 2025
+
+Status at TRIUMF
+
+E-linac side
+   - Hose situation: might be here today, can potentially do replacement this week
+   - Leak in gun looking into today, not too bad
+   - Conditioning finished over the weekend
+   - Next data collection for student, after that is beam for commissioning the optics. Beam to dump within the week?
+   - Gate valves open, how is vacuum working? Still low -6 but coming gradually down
+   - Sign off on vacuum: could turn heat tape back on but not sure if we need to. Not do that unless Nagma explicitly asks us to. 
+
+Experiment side
+   - GEMs ready to ship, hopefully go out today
+   - LG1 is on at 3200, watching and carefully ramping up
+   - Trigger: working on the new fan holder. Just need to take out the existing ones and swap over. Finding screws and getting that set up
+
+Hampton group
+   - Plans for what to do with the GEMs when you get them?
+   - Resistance measurements with picoammeter 
+   - Have someone with experience with process of shock treatment, will coordinate with him to do that
+   - Shock treatment requires opening the GEMs so need to track down a cleanroom. UVA should have one
+
+SBU
+   - Win: lots of progress on software, works well for simulations
+   - Andy has got GEM analysis going, Sid is looking at mass resolution post GEM reconstruction updates. Looks similar, maybe 10 kEV increase in width
+   - Running electron-carbon scattering, has some preliminary plots ready. Let’s see how to use this to calibrate focal plane of GEMs.
+   - Looking at data: still need some work on trigger side. Can we look at GEMs right now? Should be able to.
+   - Have one GEM on, taking cosmics, have the source there. Should be able to take a quick run as soon as we’re at nominal voltage, though we can’t compare to trigger at present
+
+
 ## May 30, 2025
 
 Chairing today: Kate
