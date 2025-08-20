@@ -129,6 +129,26 @@ SBU
    - Looking at data: still need some work on trigger side. Can we look at GEMs right now? Should be able to.
    - Have one GEM on, taking cosmics, have the source there. Should be able to take a quick run as soon as we’re at nominal voltage, though we can’t compare to trigger at present
 
+## July 18, 2025
+
+Basic update on status
+   - Controls done, camera box done.
+   - vacuum: collimator bake out helped somewhat. Laura will follow up with vacuum.
+   - What else is left to be done in hall? Just the lead; not that critical
+      - Jan: would put at least some kind of protection on top of the detectors so if something falls on there it doesn’t hit the GEMs. TODO
+   - Haven’t yet grounded the GEMs. Need to do that. Grounded within the GEM but whole system not to something else, eg table in the beamline 
+      - Take biggest wire we can find. Take a multimeter and measure the differential first - ideally there is no resistance between it and need no real V difference
+      - Green and yellow striped grounding wires, ring connectors, spare holes on GEM, screw into tables
+   - Software/DAQ work for this week is main goal
+   - Beam status: still trying to fix the gun. New hoses ordered; could be a problem with the water itself
+   - GEM status: right top GEM tripped overnight
+   - GEM discussion
+      - Need to send back malfunctioning one to Hampton (TODO)
+      - Can also return the other cables (UNC) now. Un-bundle, coil up, twist tie, put back in boxes. Michael requests we wash them; not sure that will happen. TODO
+   - Trigger:
+      - KO  updated PPG32 code to match manual so now we can actually understand/edit it
+   - Update from Stan on magnet calibration
+
 
 ## May 30, 2025
 
