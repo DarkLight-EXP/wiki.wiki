@@ -1,3 +1,16 @@
+## August 19, 2025
+Win
+- working on trigger code
+- Cooker weight is broken
+
+Andy
+- timing can be used to improve tracking if timing resolution < 30 ns
+- Works better for track angle > 30 deg
+
+Dulitha
+- Started to work on GEM control 
+- Trying to fix GEMs that are sent back
+
 ## August 12, 2025
 Win
 - eC scattering simulation with radgen, see slides
