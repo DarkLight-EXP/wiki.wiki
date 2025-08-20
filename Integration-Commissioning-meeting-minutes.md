@@ -1,3 +1,74 @@
+## June 10, 2025
+
+Vacuum stuff probably wait til tomorrow
+Craning: do the hard block today and second one tomorrow
+
+Outstanding stuff:
+- Water & air: ideally tomorrow to finish
+- Controls:
+    - Hubert will do modifications once target ladder is in
+    - POT arrived yesterday so we have that. Do that at some point today
+    - Other cables in, need to hook up
+    - EPICS updated; Laura and Kate getting access
+- Do we also need access to HLA? Sure. Stephi to set us up
+- Doug: what surveying is Tony doing? 
+    - Wants position of collimator, magnets, and exit flanges
+    - Laura: did that order of things in aligning first arm. 
+    - Tony will give us the as-builts when everything is done. Doug wants as soon as possible; needs to know where the exit flange is so we can tell if it’s parallel to focal plane, high or low, or what
+    - Doug basically just wants to know if it’s above or below the focal plane.
+- Laura checked collimators are correctly aligned
+- Doug to Jim and Joe: what do collimator survey buttons line up with? These are what Tony will be able to actually survey
+    - Joe checking
+    - Buttons almost aligned with front face, but a 1/4” offset with the buttons (buttons are closer to target)
+    - Doug assuming Tony measuring centres of buttons? Laura: one button and flange faces.
+- We need to clamp one of the parts of this support structure to hold it in place??
+- Doug to Jan: you’ve been programming EPICS for magnet. Is there an algorithm?
+    - Jan: ramps rather slow. Interlock will switch off fast.
+    - Doug: let’s say want to ramp to 200A. Thinks should ramp to 220, leave it, go to 190, etc
+    - Jan: planning to write something with a feedback loop based on Hall probe measurements
+    - Have to control by Hall probe anyway since the readback on the current is pretty low precision (certainly compared to ability to set it)
+- Should we add extra lead in front of Hall probes to protect them from radiation? Add a shot bag on top of the chamber in the right spot?
+- Need to run the Hall probe cables before we can test them downstairs
+- Add a lead hat to the target chamber?
+- Has Joe shipped APV supports?
+    - Gave box to Ann on Monday afternoon, should go out today
+
+Best way to cut 1/4” lead?
+- Doug H: shears?
+- Jim would use a wood blade with water cooling
+- For the holes, a press with a pipe as cookie cutter? Jim: dunno, could try it. Would dull your cutter. Jan: make a one-time cutter from aluminum pipe? Trashing it is fine
+- Doug: don’t you have 1/8th? Much easier than 1/4 to shear
+
+TODO Kate: 
+- Go down and check if we have any bigger pieces that are 1”.
+- Ideally we get three diameters and let’s go see what they have
+
+## June 3, 2025
+
+Laura to Jim and Joe: why does fiducial on arm bellows seem to be different from drawing? Did they put the collimator in?
+- Jim did not put collimator in bellows. 
+- Joe says sounds like collimator isn’t aligned properly. Checking model.
+- Conclusion: need to take out the collimator and rotate it. Laura will talk to the TRIUMF guys
+
+Once all beam pipe components connected, will reinstall target ladder and start to pump down.
+
+Target ladder:
+- New transducer to arrive Thursday
+- Can transducer be added with the ladder in situ or does it have to be done somewhere on a table?
+- Requires that a mounting bracket be made. Ethan can make it, says Doug. Needs screw sizes and locations of hole
+- Can certainly mount the transducer in situ. But will it connect properly? 
+
+Needs to know location of top two screws, screw size, and distance to hole in the middle
+￼
+
+Ernie says we can tell what thread the old one has by just looking at it online and we should be able to figure this out. Then we can just make a new part to adapt.
+Tony may have made measurements relative to this adaptor part? Laura: measured relative to three-pronged piece. It won’t change so we are all good
+
+This gives us reasonable confidence we can do this after installing target ladder.
+
+Kate to come over to counting room after this and to bring snacks
+
+
 ## May 27, 2025
 
 Spectrometer field
