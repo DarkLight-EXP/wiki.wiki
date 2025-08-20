@@ -2,6 +2,103 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## August 20, 2025
+
+Trial for the trigger
+   - One GEM on the left at 3800. Other was drawing too much current and is at 2000
+   - GEM to trigger synchronization not yet possible due to Chronobox firmware current state
+      - Readout logic does this: continuously sends events whether there’s a trigger or not. 
+      - Instead need it to just send event when there is a trigger, even if it’s just right arm or left arm
+      - Without that logic, we lose synchronization and can’t figure it out.
+   - Without this, no point in trying to take a trigger + GEM run. Can do either/or but can’t synchronize them
+   - Could run with the pulser, set low enough that the next event will be far away? But for randoms, can’t do it. In practical terms that’s not a possibility.
+
+Trigger data:
+   - Initially had weird structures, looks better now
+   - Should have code for offline analysis done by end of week
+
+Kill dlana processes on DarkLight servers
+   - Mike will take a look and kill them
+
+Any other software/simulation updates?
+   - Andy presented timing analysis for GEMs; looks promising. Can use GEM timing to help with tracks at larger angles
+   - Will get code and documentation to add his latest ideas into analysis
+
+TRIUMF
+   - Possible gas leak?
+   - One of flexible hose couplers not tightened
+   - Cut end of hose and reinsert
+   - Could be a leak at the gas shack
+      - When coupling to gas bottle, take 1 1/14” wrench and tighten, Laura hadn’t tightened enough
+      - Hit the wrench with a hammer to see if I can get it tighter
+      - Make it tighter
+   - Regulated pressure out of the bottle on the low side should still be at 2 bar/30 PSI or whatever the value was. Otherwise flow meters might be down.
+
+Background in the hall
+   - At JLab, able to arrange shielding to cut down machine background. How? 
+   - Michael: whole thing was a solenoid so the yoke itself provided shielding
+      - Lot of rate from RF only. Very similar to what we’re seeing
+   - Height of radiation? Direction of radiation?
+   - Start with lead on frames and go from there
+TODO: I will request maintenance day next week to try to sort this out
+   - Kate to talk to Hui Wen
+   - Need confirmed person and work request/permit
+
+Hampton group and GEM fixing
+   - Problem with LG0: might be dealing with one or two dead sectors. 10 on a foil, each protected with 10 MOhm. If you short one sector, you’d have in parallel 500k and 10 MOhm, making about a 5% change in the current.
+   - If it is shorted, [what?]
+   - Can we still operate? Maybe. Rui might say no, and leave possibility to do shock treatment with GEM open. If really shorted sector, needs extra delicate treatment that requires opening the GEM. Good chance (50% or over) to salvage a dead sector with a shock treatment.
+   - Can we determine which sector with the LG0 in place, without analysis? Measure resistances on the detector? No. Need analysis.
+   - For now:
+      - Turn off LG0.
+      - If we get hall access, should be able to test the cable as well just to confirm. At that point, do 2kV.
+      - What do we mean when we say analysis? ADC versus strip number would already give indication.
+      - GEMINI analysis should work out of the box
+
+   - Could commission with 1 GEM in each arm?
+   - Ethan will turn up RGs more
+
+## August 13, 2025
+
+Commissioning status update
+
+Experiment
+   - Clock issue sorted out for APV communication
+   - Continuing to slowly turn GEMs back on, nothing worrying yet
+   - Triggers: still need to install fans on other side, but otherwise no real concerns?
+      - Mike: rates overnight oscillating at 20 minute intervals
+      - Observed rates really high when turning on the cryomodule (we thought?)
+      - Right now rates are 4 kHz on one side and 3 kHz on the other
+   - GEMs:
+      - LG1: 3800 top
+      - LG0: 3600 bottom
+      - RG1: 2000 top
+      - RG0: 500
+   - Before expecting good GEM/trigger agreement, need to remove protective cover and lower triggers. Think we should run a little bit with both top GEMs at hv first so we can see if doing this makes a difference
+   - Next access: ?
+      - Spectrometers: manual confirmation next time hall is open. Put magnet near Hall probe and see what happens
+      - Add the new holder for 2nd set of fans (requested to have it printed by Monday)
+      - Remove GEM protective cover and lower triggers - when?
+
+E-linac
+   - Controls for target ladder: why aren’t they just using the voltage readback? 
+      - TODO Kate: follow up on this
+      - TODO Kate: remind Stephi about missing EPICS channels
+   - Optimistic timeline: attempt beam to dump on Friday
+
+Software update
+   - Looking at impact of GEM being off focal plane
+   - Doug: we’d be about 6 mm off if we are touching the exit flange, according to Tony’s measurements
+      - Both arms
+   - Use 2 cm displacement between top and bottom to get track info event by event and use that to help figure out where things are
+   - Can Doug send survey info to Win for the simulation?
+      - Yes but they’ll be complicated to use
+   - Can we lower the GEM as close to the flange as possible? Not really, angle is fixed
+   - Win working on trigger readout: continuing work of Laura and Ethan
+
+Hampton update:
+   - Manju: got sparking GEMs back and they look OK. On nitrogen. Meeting with JLab GEM experts soon, will do early diagnostics tests tomorrow and start on shocking them late this week. 
+
 ## May 30, 2025
 
 Chairing today: Kate
