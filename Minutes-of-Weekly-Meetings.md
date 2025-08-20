@@ -211,6 +211,52 @@ Jim chat
    - All welds required to be full penetration, welder has to optically survey weld, and all 
    - AWS specification, he’ll look it up and write a paragraph
 
+## June 4, 2025
+
+Installation status
+   - Vacuum: started craning roof back on, second one will go in tomorrow
+   - Laura and Jan and Hubert talking about the transducer for target ladder.
+   - Ladder going in this morning
+   - Trying to do left spectrometer arm in and aligned today
+   - Yesterday: shaping the poly. Worked well enough but heated unevenly
+   - Machine first then bend is the plan
+   - Need a saw? Probably not
+   - Leak check today? Maybe
+
+Where are we at with the detectors? Install GEMs tomorrow or Friday?
+   - Whenever vacuum group is done, we go
+   - GEM HPV support plates need to be done
+   - Michael intends to keep one arm upstairs and keep doing tests. Wants to keep doing tests with a source
+   - Jan to Michael: can you please test HPVs you put on the rack. Can still connect and test and see if things run with the new drivers.
+   - To confirm plan:
+      - First one will take a long time tomorrow, second one will take less time
+   - Jan says: no benefit to waiting
+      - Can’t fix anything later
+   - Put everything downstairs and deal with it later.
+   - Jan: have enough not-quite-right hardware to test GEMs in lab and make sure the two we’re putting downstairs work, APVs work, etc
+
+Triggers - will talk to Konstantin later today
+   - Check on cables
+   - Integration status: still a problem to interpret MIDAS files in Cooker
+   - Currently taking source data and cosmic data. Have trigger data (?)
+   - Can’t currently correlate trigger data with scintillator data
+   - Incompatibility between MIDAS setups - means this is a good time for Sidney to do his tests
+
+E-linac:
+   - Ready to go. Cryomodules cold. Need 1 day’s notice
+   - Can do beam commissioning anyway
+
+Awareness of Gate review on Tuesday
+   - General info
+
+Fun business: the blue sign
+   - Asked people to send words
+
+Jim chat
+   - Definition of a good weld? Basically just trust welders
+   - All welds required to be full penetration, welder has to optically survey weld, and all 
+   - AWS specification, he’ll look it up and write a paragraph
+
 ## May 30, 2025
 
 Chairing today: Kate
