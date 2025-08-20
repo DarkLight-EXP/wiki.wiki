@@ -165,6 +165,39 @@ Mike got anchors on magnet clamps, all set to go to physics.
 GEM/trigger interface still in progress
 Clocking not working on one of the MPDs - looks like a bad connection
 
+## June 18, 2025
+
+General status update
+   - HDMI cables arrived; testing now
+      - Plug in at GEMs lab and run DAQhisto
+   - Then big cable running party
+   - Try to install other GEMs later in the day if we have time
+   - Vacuum wants an extra day to sort out lingering issues. So Thursday open too.
+      - Just pumping slow.
+      - Get the NEG pump on the chamber going today
+      - Basically just want an extra day 
+   - Paul got his fittings, down there right now
+   - Target ladder controls integration: finishing today
+   - Remaining thing is cable connection, today or tomorrow
+   - Mike question: does chase A have a bend in it?
+
+Trigger update
+   - Gabby talked with KO yesterday afternoon. He’s working on aligning start time of pulses
+   - But the better he aligns them, the more we see the strange behaviour on the tops of the pulses
+   - TDC cable issues? Track him down today
+   - Still planning to install everything during maintenance day next week
+   - Maintenance day early next week, maybe Tuesday
+
+Access
+   - Keeping hall open is OK
+
+Collaboration meeting
+   - Sit down next Tuesday and discuss
+
+Cable situation
+   - Sounds like we should take LV out and start again
+
+
 ## June 11, 2025
 
 Installation status
