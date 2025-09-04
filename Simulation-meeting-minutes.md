@@ -1,3 +1,26 @@
+## September 4, 2025
+Xavier
+- Working on polynomial fit study: trying to find which terms in the equation contribute more, and if some of the terms should be removed.
+- Possibly presentation next week.
+- Trying to understand detector acceptance for electron ( acceptance for P might be wider than we thought )
+
+Bishoy
+- will check the weight in COOKER
+
+Ryan
+- GemControl: made raw plots for test lab
+- Waiting for new data
+
+Laura
+- new student! Welcome, Sophie!
+
+Win
+- Trigger analysis update
+- Code is only on my GitHub because it does not work for simulation
+- Basic functionality of unpacking data are there now
+- Need to test with data
+- See slides for details
+
 ## August 19, 2025
 Win
 - working on trigger code
