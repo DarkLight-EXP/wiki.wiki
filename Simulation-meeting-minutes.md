@@ -1,3 +1,32 @@
+## September 18. 2025
+
+1. GEM groups
+    1. Ryan is working on gemControl digitization and update the data structure handling
+    2. Working on analyzing some of the trigger + GEM data from May/June
+        1. Some strange mapping issues, may be caused by new .ini file procedure
+2. Bishoy
+    1. We are not reading in weights in currently when analyzing simulation
+    2. Hasn’t had a chance to fix it yet, but will work on it
+3. Jan
+    1. Debugging GEM readout, seems like second MPD on both crates does not receive a trigger
+    2. Konstantin believes that firmware is correct
+    3. Might need a splitter for working trigger signal. Konstantin suggests active splitter, but may not have one. Should check if passive splitter is ok.
+4. Laura
+    1. Working on GEM DAQ
+    2. Helping Sophie get things set up for GEM timing analysis in simulation
+5. Sid
+    1. Looking at reconstructed GEM hits
+    2. Sees about 1 % of events have a very poorly reconstructed angle
+    3. Might have a flipped coordinate system between G4 and gemini
+        1. Looked at one event that appeared flipped around 0, but should look at all events to see if this is an offset or a coordinate system flip
+6. Xavier
+    1. Looking at polynomial vertex reconstruction
+        1. Evaluation R^2 and MSE for polynomial fitting
+        2. Also using Lasso for cost function to evaluate polynomial coefficient strength on fit
+        3. Some of the fits may be stuck in a local minimum as the R^2 gets worse with higher order polynomial
+        4. 
+
+
 ## September 4, 2025
 Xavier
 - Working on polynomial fit study: trying to find which terms in the equation contribute more, and if some of the terms should be removed.
