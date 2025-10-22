@@ -1,3 +1,17 @@
+## October 09, 2025
+Xavier
+- Will submit pull request for new polynomial fits
+
+Sid
+- Training deep learning for mass recon study (ADC -> P, IP, OOP)
+
+Ryan
+- Ini parser has some assumption on tag ordering
+- Found a work around, but potentially this is something we should fix
+
+Weight for generator
+- In simulation documentation
+
 ## September 18. 2025
 
 1. GEM groups
