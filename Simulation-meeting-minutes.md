@@ -1,3 +1,74 @@
+## November 13, 2025
+
+Ryan
+- gemControl update, see slides for details
+- Data decoding is done, sample dependent analysis will be done
+- All codes are merged to cooker master
+- Should we disable edge APVs for disk space and faster readout? We should decide after commissioning
+
+Dulitha
+- GEM latency scan, see slides for details
+- Occasional diagonal noise structure in ADC (after. subtraction) per event (shown in event display, not slides), noise from cables?
+- Y ADC after cm mode and pedestal subtractions shows more structure, cm mode and pedestal need to be tuned more
+- Overall ADCs look fine
+- Ratio of number of clusters and trigger seems to show trigger is noisy or gem is inefficient?
+- Latency is twice longer than expected? 
+- When cavity is on, one axis of gem show high number of cluster at low latency, need to check
+- Need to check more HV
+- Try source at different cover of GEMs, and we should remove plastic cover (should do this with many people together to carefully lift trigger)
+- We should document runs in elog
+
+Ethan
+- boost error when compiling for specific version of boost. Removing “system” from requirement solves the issue. Pull request will be submitted.
+
+## November 06, 2025
+Win
+- new code update on the trigger digit bug fix. Ethan added messenger class for target. The previous mass recon study has no target ..
+- Gemtrack and trigger hit correlations seem to have some issues, Sid is looking into this
+
+Sophie
+- Adding timing and sample simulation for GEM
+- Using MUSE data for pulse shape
+- Will add code to COOKER
+- See slides for details
+
+Ethan
+- Working on Moller scattering simulation
+- Suggestions for GEM track plugin:
+- GemTrack plugin plots are missing units for some of the plots
+- Need to make gem track plots name more obvious
+- Need to add summary canvas in gem track
+- Need to change spect arm name to left and right
+
+Laura
+- Exclusion plot code is in COOKER ( python code in generator dir )
+- Will submit pull request for mass recon resolution change  
+
+Xavier
+- Checking if it is necessary to use Gaus Q for finding clusters for GEM
+
+Sid
+- Debugging and updating GEMTrack plugin
+
+Dulitha
+- GemControl can read different types of data
+- Manju is adding basic diagnose plots 
+- Need instruction on how to take run remotely
+
+Jan
+- new firmware seems to work but been getting extra data from GEM sometimes (from both GEMs in the crate)
+- CH82 is the one getting extra data, strange
+
+Michael
+- Latency scan plan
+- If cosmic, add every above pedestal and see how that react to latency, all check cluster vs latency, then look at average gain vs latency and optimize 
+- Source test would be better
+- Mike : current event rate - 20 Hz per paddle due to condition of beamline
+- Result next week?
+- Jan: analysis should be done on dlserver1
+- Meet again next week 
+
+
 ## October 09, 2025
 Xavier
 - Will submit pull request for new polynomial fits
