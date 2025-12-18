@@ -1,3 +1,45 @@
+## December 11, 2025
+
+Xavier
+- working on vertex reconstruction
+- Fit is not working so well after we add beam size
+- Laura: we should add survey info
+
+Sid
+- if we only vary x, we can should be able to fit from gem_y
+- Jan: try to ignore p, ip, oop, and only get x, at the moment we only want to see if the beam hits the target
+
+Win
+- focal plane of right arm when magnet is set to 180A is at about 2mm below the GEM
+- Jan&Michael: it would be interesting to see how the peak shift vs. Y, Ethan: GEM efficiency is not uniform right now
+- Background is from dark current (see Ethan’s email on the 10th)
+
+Jan
+- Communicating with Oliver for more beam time
+- If we switch spool piece according the current schedule, we will likely not be able to do 15 MeV measurement
+- We need to understand the background before Wednesday
+
+## November 20, 2025
+
+Win
+- Preliminary look at the data taken last night
+- Peaks in trig fine time? (MH: Should be normal)
+- Will compare result with KO’s code
+
+Mike
+- not sure if magnet polarities are right
+
+Jan
+- right gems have issues with mpds
+
+Sid
+- updated tracking code and tracking vis code
+- Presentation next week
+
+Xavier
+- clustering efficiency in Gemini
+- Want to look at multiple tracks vs efficiency
+
 ## November 13, 2025
 
 Ryan
