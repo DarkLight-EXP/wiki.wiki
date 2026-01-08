@@ -1,3 +1,22 @@
+## January 08, 2026
+Win
+- Implementing survey result to simulation based on Doug and Jan’s calculation in the email they sent on Oct. 19th.
+- North and South should probably be +/- x in lab frame instead of +/- z
+- Details in slides
+
+Sid
+- Tried doing classification for beam_x reconstruction, result gives a about 2mm resolution with 90% ish confident level
+- Laura: maybe try just predicting on target or off target 
+- Details in slides
+
+Manju
+- GEM HV scan, detailed plots in slides
+- Charge plateau but #clusters does not plateau as HV increases
+- Clustering method is copied from MUSE and is using a high threshold
+- Maximum HV allowed? < 4000 V?
+- Mike: look at tracks? Dulitha - will have this soon, looking at efficiency
+
+
 ## December 11, 2025
 
 Xavier
