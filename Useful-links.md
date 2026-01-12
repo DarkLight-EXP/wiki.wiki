@@ -6,7 +6,7 @@ These links only work if you are on the TRIUMF secure network, or TRIUMF VPN.
 
 [Main DAQ and Slow Control Webpage](https://dl-server-2.triumf.ca/slowctrl/show/daq/overview)
 
-[MIDAS]{https://daq00.triumf.ca/mhttpd-dl/?cmd=Status} username: midas, pw: midas
+[MIDAS](https://daq00.triumf.ca/mhttpd-dl/?cmd=Status) username: midas, pw: midas
 
 ## E-Linac
 
