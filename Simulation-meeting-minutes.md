@@ -1,3 +1,22 @@
+## January 15, 2026
+Dulitha
+- checked gem strip positions, details in slides
+- To do: check/update gem analysis and digitization
+
+Sid
+- new model for beam x, 1.2 beam x resolution 
+- Residual is better at the acceptance edge, because there are less combination of x and ip
+- Currently the outliner data points are not in training and testing, should maybe include them
+- Remove chamber to get prediction for widen range?
+- Leave physics effect off and test with set with physics effect
+
+Win
+- simulation geometry update, messenger class added for enable/disable parts
+- radgen update
+- eC elastic peak is looking similar to data now with wide beam
+- Starting to look at eAl scattering more to see if we can understand bg distribution
+- see slides for details
+
 ## January 08, 2026
 Win
 - Implementing survey result to simulation based on Doug and Jan’s calculation in the email they sent on Oct. 19th.
