@@ -1,3 +1,14 @@
+## January 26, 2026
+Win
+- Refined eC simulation with beam width from Laura
+- Combine eC and eAl simulation
+- Comparing to data, beam spot looks like it should be about 1.5x to 2x larger than given 
+- See slides for details
+
+Dulitha
+- cluster vs time for when the GEM stopped working
+- See slides for details
+
 ## January 15, 2026
 Dulitha
 - checked gem strip positions, details in slides
