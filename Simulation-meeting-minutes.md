@@ -1,3 +1,20 @@
+## February 24, 2026
+Win
+- New pull request has updates on det eff calculation and structure placement bug fix
+- Simulation for TOF between reaction vertex at target and trigger, QED events, 30 MeV, Ta target
+- See slides for details
+- Will look at what trigger timing look like with resolution effect next
+
+Sid
+- ML model for predicting beam x, see slides for details
+- resolution is terrible if we try to predict the exactly value of beam x
+- suggestion: go back to the classification model? 
+- backing structure of target ladder seems to be missing in simulation
+- why does the beam distribution have a structure when MSC is on?
+
+Dulitha
+- GEM group is working on repairing GEMs. Shipped GEMs were received at HU. Struggling with some DAQ issues.
+
 ## January 26, 2026
 Win
 - Refined eC simulation with beam width from Laura
