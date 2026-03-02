@@ -47,7 +47,7 @@ Doug
 
 Mike
 - Data backup?
-- > 100 TB amount of data
+- less than 100 TB amount of data
 - Jan will get something at SBU?
 
 ## February 24, 2026
