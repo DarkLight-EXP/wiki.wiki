@@ -1,3 +1,55 @@
+## Software meeting 03/02/2026
+
+Xavier
+- effect of MSC on vertex and mass reconstruction, see slides for details
+- Smearing for p, ip and oop are included in slides
+- Also looked at smearing in dx and dy on GEMs
+- Tried to do vertex reconstruction with just one GEM. P and ip are ok, oop are not well reconstructed
+- Need to select narrow real mass range to better specify the fit resolution
+
+Sid
+- Update on beam x prediction
+- Trying classification model, see slides for details
+- Tried using true p, ip for prediction beam x, and tried using predicted p and ip
+- Used radius to label whether or not it is a ladder hit
+- Will try to use x coordinate only instead
+
+Win
+- Simulation geometry update
+- No holes on the neutron shield? Roughly added holes
+- Ladder in drawing is shifted upward. Shifted to y = 0 in simulation
+- TOF with trigger resolution and signal attenuation
+- Fine time calculation in COOKER should be fixed now
+- See slides for update
+
+Dulitha 
+- moving some gem diabolist code to new plugin for gem trigger analysis
+
+Erin
+- looking at detector efficiency 
+- see a lot more trigger hits than gem tracks
+
+Dean
+- Looking at GEM code
+
+Ethan
+- Will loop all runs with updated trigger code
+- Collaboration meeting date is picked. Email will be sent out for hotel booking
+
+Konstantin
+- Updating standard alone trigger analysis for comparing trigger rate and beam structure
+- Neighboring bars tend to fire when one bar fire
+
+Doug
+- new visiting scientist is interested in darklight analysis (now to July)
+- Need help with COOKER if we want to get them involved
+- Look at gem response uniformity? Efficiency? Threshold scan?
+
+Mike
+- Data backup?
+- > 100 TB amount of data
+- Jan will get something at SBU?
+
 ## February 24, 2026
 Win
 - New pull request has updates on det eff calculation and structure placement bug fix
