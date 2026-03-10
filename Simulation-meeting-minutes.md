@@ -1,3 +1,21 @@
+Software meeting 03/09/2026
+
+Sid
+- beam x reconstruction using ML, see slides for details
+- Gem hit distribution overlaps largely for events from x = -1, 0, and 1 cm. It is not likely we can reconstruct beam x
+
+Mahmoud Alstaty 
+- Just joined and is interested in working on GEM analysis
+
+Ethan
+- Should we have separated meeting for analysis?
+- Will work on Moller analysis
+
+Doug
+- Can try to check ADC for x and y (charge correlation) to pair x and y hits
+- Mike: can look at cosmic low rate event first
+- GEM hit timing? Laura: will share the study that Sofie did
+
 ## Software meeting 03/02/2026
 
 Xavier
