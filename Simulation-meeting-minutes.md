@@ -1,5 +1,5 @@
-## Software meeting 03/09/2026
 
+## Software meeting 03/09/2026
 Sid
 - beam x reconstruction using ML, see slides for details
 - Gem hit distribution overlaps largely for events from x = -1, 0, and 1 cm. It is not likely we can reconstruct beam x
