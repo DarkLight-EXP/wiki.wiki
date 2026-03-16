@@ -1,3 +1,20 @@
+## March 16, 2026
+Dean
+- Comparing GEM hits projected onto trigger with the actual recorded trigger hits
+- They don’t line up in the non-dispersive direction
+- LR timing may be miscalibrated
+- Cosmics? Run possibly had GEM issue but will look at this for next week
+- Konstantin: break down into bars for a cross check
+- Michael: correlate two variables as another cross check
+
+Erin
+- Efficiency in just A and B trigger
+- 37% to 44% efficiency when looking at just A side trigger
+- Expect much more efficiency, should be an A trigger 
+
+Hampton
+- Working on hardware
+
 
 ## Software meeting 03/09/2026
 Sid
