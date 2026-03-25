@@ -2,6 +2,69 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 21, 2026
+
+Rundown on plan for the next two weeks
+- Now going up to 15 MeV. Beam up and running, working on tune
+- Probably be taking 24/7 shifts from now til Feb 2. Need people to cover night shifts remotely
+- Will be instructions, will put out more formal call shortly
+    - Please check your account is active and you can connect to the VPN
+    - Confirmed running to Feb 2
+
+GEM questions
+- Open up GEMs and repair them?
+    - Dulitha: moved 2 GEMs to cleanroom and flushing with nitrogen. Plan to go today and decide what to do.
+    - Michael: still some safety documentation involved, can’t start working til that’s established
+- Documentation
+    - Share google doc? Overleaf? Can do. 
+    - TODO Kate: follow up on proposal for paper
+
+Back of the envelope estimates to translate flux into current
+Don’t know if MHz is much or little, or 
+Charge per cluster amplified translates rates into current
+Where is that?
+Saw excess current drawn from power supply. If you produce a lot of amplification then this will be 
+OK so two parts of this:
+    - How much current draw is too much?
+        - Vary current in a suitable way and map out GEM response
+        - Monitor total gain of a chamber
+    - How much rate corresponds to that current draw
+        - Have a nice way to estimate
+- Richard suggests we just try running at higher currents
+
+- How can we best use beam time in next two weeks to turn up this?
+- Know what reference current should be - is when we turn it on and don’t have any beam
+    - Saw some plots from Dulitha of current drawn with beam current supplied
+- Occupancy up to 50% is safe in JLab so damage to the GEM is not very likely anywhere
+- E-linac measure of current is not very precise
+- Dulitha saw trigger rate proportional to linac current up to a point and then no longer
+    - Mike: problem is that as we raise the beam rate we start getting multiple hits, so or is not just the sum of the individual 8 counters but rather total is not equal to the sum. If we were monitoring the rate on just one then it would still be proportional.
+- Michael: could scan duty factor and look at current draw
+    - OK and then what? How high can we go? 
+- Elastic trigger rate matched to GEM current? Easy
+    - “Should be generated and looked at”. If GEM current is in proportion to that, then things look good
+- Let us know if you need any additional data, tell us what that would be and we can do it but you need to tell us
+- Should we assume we cannot break the GEMs while getting anything less than 50% saturation?
+Please have answer by end of next week.
+- OK that’s a reasonable time frame
+Jan: is the limit really the voltage divider? “It could be.”
+- “Pretty confident we can’t damage anything with protection resistor in place”
+- Please confirm to us as soon as you know.
+- Then we can play around with this without too much damage risk
+Make Dulitha’s studies with Manju’s analysis
+- Average charge per cluster and maximum charge per cluster in event
+- Task; take GEM current with beam current varied run by run
+Dulitha and Manju need to tell us what data they want
+Michael: can we make same plots with the data from dec 11? Maybe?
+- Peak current has flat 10 microamp uncertainty. Duty factor is then separately tuneable.
+- “Maybe we can never reach this with a passive divider” ??
+
+ TODO us: 
+- wait on Michael’s answer about safety once he’s talked to an expert
+- Wait on receiving instructions from Hampton group about what to measure
+- What was the anticipated rate in the GEM at this specified value?
+
+
 ## January 14, 2026
 
 Brief commissioning summary: Laura and Ethan
