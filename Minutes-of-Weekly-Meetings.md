@@ -2,6 +2,105 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## March 25, 2026
+
+Software and sim:
+- Continued software development on triggers and GEMs
+- Dean to give update on Monday
+- ML/vertexing work going on from SB group. To point out: from Sid’s studies, it seems we are not able to reconstruct beam x coordinates from beam-target interaction. 
+    - Y coordinate we did not expect any sensitivity anyway, but x coordinate seems not the case.
+    - Too much multiple scattering at these energies, and it ruins the resolution so that there’s nothing we can do about it.
+    - Some of MS is from exit window, some from GEMs, etc. On long term of experiment, good to know that.
+    - Confirmed still case at 30 MeV.
+- Mike: do we need a different target ladder?
+    - Ethan: not going to help. Ways forward: 1) install veto or collimator upstream so we don’t get this background; 2) would be a new target with empty space so we can get a good background measurement; 3) new tracking detectors
+
+Michael
+- Asking if triggers are good
+- I think so
+- Kate: does not think that the triggers are the problems
+- Ethan: possible trigger upgrades for 30 MeV are on the list for the collaboration meeting. Could talk about this.
+- Opened “Malinga” and accessed different sectors bypassing protection resistor. Think they burned dust particles. Now retesting.
+    - Observed that with regular ramping of voltage supplies, it’s too slow. Needs shock.
+- Moved on to “Ishara”
+- Mike: what’s the plan, get a stack working for cosmics by May?
+    - Michael: in progress. If we get to three we can get some nice efficiency 
+- Jan: have you looked at raw data from experiment? Some channels suddenly super down and up between consecutive events. Not sure why. 
+    - Michael: has not looked at this
+    - Jan: can’t see much of any efficiency, hits don’t really look like hits
+    - Jan to show in sim meeting on Monday
+
+Target ladder and collimator
+- Laura: should probably try to do the updated target ladder for 30 MeV run.
+- Dean: collimator vs scraper? Scraper is moveable.
+- K: collimator is a big project and needs proper calculation
+- Was still slipping even after the cleaning
+- Need to figure out vertical motion
+- Spacers and vented screws can go in, Laura has survey
+    - Would allow full motion of the ladder down and out
+
+Data studies
+- Ethan and Laura looked at hit rates for where along bar vs GEM hit location and found it looked good. 
+- Saw GEM hit vs bar hit for live analysis and it was one of the standard plots. Showed correlation correctly.
+- Good runs list https://docs.google.com/spreadsheets/d/1_Mzkb2YhcKYKOY4Bq5RO_Domjk595yaxTevqMNDggeU/edit?usp=sharing
+
+
+## March 18, 2026
+
+Meeting cancelled
+
+## March 4, 2026
+
+MIT update
+- Mahmoud interested in looking at commissioning data. Problem with that is having someone who can help with that. Ethan, Laura, Jan?
+- Here til June or July, possibly could continue remotely after that, hard to say
+
+Software and simulation summary from Win
+- Been having good long discussions at these meetings, and she is encouraging people to update slides and taking notes and putting them in Github.
+- Yesterday the two SBU students showed vertexing studies
+- Showing impact of multiple scattering at the moment
+- Win looking at trigger analysis in simulations, looking at time of flight to trigger. Has talked to Konstantin to compare and try to move analysis into cooker. Trying now to run it on the data. Many questions in the data: Erin and mike are looking at the trigger efficiencies, and one of the questions is why we are seeing way more trigger hits than GEM clusters
+- Now we have better simulations, going to get better studies on the physics side too
+
+GEM team update
+- Dulitha: about GEM that was never commissioned at all. Have first cosmics off the GEM post repair, it does hold voltage over several days after isolating the screws
+- Haven’t opened the two returned yet
+- About the clustering threshold: looks at it vs HV, trying to pick a threshold that suppresses very high multiplicity
+- Also looking at it with detuned latency where you don’t have any signals
+- Looking to tune it to suppress any multiplicity greater than 1 in cosmics
+- What about the other one? “Bishoy”, the one before the last. Applied the kapton on that, was stable at 4100 on nitrogen, but on argon it keeps tripping. Noticed that on the Panasonic connector where the x and y planes combine, there are two strips that have 24 or 25 kOhm resistance, and every other place has high resistance. So it’s the two strips causing the high voltage to trip. Tried disconnecting that specific APV but it still keeps tripping.
+
+
+## February 25, 2026
+
+Collaboration meeting
+
+Update from Hampton on GEMs
+- Doing OK
+- Received the GEMs shipped back, moved to JLab and unpacked. Hooking up to Nitrogen
+- Dulitha reports: two GEMs they were repairing before: one is fine, taking cosmic data with it. The other had some spark at 3900 and now it is sparking continuously.
+    - Which one is the one that’s sparking? The one that did before, or is it new? It’s the one called “Bishoy”. Type of sparking changed: previously it was between bottom of 3rd GEM foil and readout, and now it is between cathode and ground.
+    - Will re-investigate
+    - DAQ issues now fixed up
+- Would be nice to make fancier mixed gas with higher purity argon
+    - Making this a to do item for Michael?
+    - Mike volunteered to try to find a mixing panel here
+    - Ask Michael for purity requirement - NOT “as pure as possible” - or look up ourselves
+
+Analysis follow up
+- Win back; students working with her
+
+Experiment usage:
+- Slowctrl turned off. If we want to do cosmic runs we can turn it back on.
+
+Collaboration meeting dates
+- May 18? Sun-Mon or Mon-Tues?
+- Who is coming in person from TRIUMF?
+    - Maybe me?
+    - Mike but has to fly out Tuesday afternoon?
+- Tentative proposal 17th-18th
+
+
 ## February 11, 2026
 
 Hampton update:
