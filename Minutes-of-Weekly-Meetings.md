@@ -2,6 +2,55 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 7, 2026
+
+Quick commissioning update (Ethan)
+- Primarily focused on understanding background and seeing if we can tune beam. Working on turning down cathode on gun. 5 V is absolute bare minimum, trying 5.1 today
+- Some concerns about the overall stability of the beam. Going to keep working with e-linac team today.
+- Stephi has a concussion and is out for a bit. But Ampigon shipped the spare part for the cryomodule power supply. ETA is Jan 14
+- Question from Richard: moves with the magnet setting, so it is real? Ethan: yep. Looks like beam halo going through the ladder and losing ~1 MeV.
+- Jan: can we look at veto inverted setting? Ethan showed.
+    - Rate of dark current is very small (100 Hz vs 600). And shape isn’t an exact match. So points towards beam halo being the major background contribution.
+    - Ethan now showing log plot
+    - Michael requested normalised to run current: in progress, but has massive error bars
+    - Jan: why is the bump at 8.5 not there in gate inverted? Is there some inelastic state in aluminum that is there? 
+    - Talking about energy of dark current: Ethan points out that it will be entering RF at the wrong times and won’t end up at the same energies, but Jan points out that electrons of the wrong energies won’t be bent around the corner correctly so what makes it to the center of the target should be the right energy. But there’s still a bigger spread in both position and energy
+    - If it doesn’t have the right energy then what?
+        - Spread in position comes from both broader initial position and bigger spread in energies
+        - K proposes that lowest energy corner in inverted gate data is same process as next bump just lower energy initial electrons? 
+    - Jan asks about why gate and no gate have high energy tails but inverted and gated both don’t in another case. Was gate more precise on the golden weekend? Ethan: don’t think so, have scanned it
+    - Richard: any merit to trying to simulate this? Ethan: sim group has been doing that, let’s let them comment
+        - Win: great thing to try but hard to simulate it without knowing conditions
+        - Have tried larger beam distribution and target ladder but nothing looks like this. Haven’t tried big energy spread (?)
+        - Win is doing both position and energy at once. Stats get bad 
+Question to Stan about magnet question to Harald
+- Didn’t hear back
+
+GEM status
+- Got in touch with someone here and waiting to see about a cleanroom at JLab. In theory take to UVA otherwise. Otherwise, have tools and personnel and just looking for a room.
+- Current schedule? Still up in the air.
+- Send Manju up in second week of Feb? Maybe
+- We have one working spare
+- What’s ongoing, what needs to be done, how do you feel about data we are getting now
+    - HV scan ongoing, Manju currently running analysis and will show in software meeting
+    - Dead channels: include plots to look at it, but HV is priority at the moment
+    - Laura: also seems to be a bad APV on the left bottom GEM that we’ll have to swap out
+
+Trigger status
+- X-ray background: need 30 MeV to see what the impact was
+- Konstantin implemented voltage regulation, still need to see the impact
+
+Software and sim status 
+- Vertexing?
+- So far resolution in x (horizontal coordinate at vertex point) is very low and y is impossible. X seems to be not working
+- Sid trying to understand if this is a problem of fitting or a problem of detectors or what. Testing turning off multiple scattering etc. Will discuss tomorrow
+- Win also working on inputting the survey info into the sim, will show that tomorrow too
+- Win sent around a survey for new meeting time, pls fill in
+- Ethan should have time today to update data structures
+
+Mike, Kate, Richard to talk to Oliver next week and fill in Jan
+TODO Kate: set up a meeting
+
 ## September 3, 2025
 
    - Triggers operational and things look fine?
