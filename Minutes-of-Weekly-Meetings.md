@@ -2,6 +2,113 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## February 11, 2026
+
+Hampton update:
+- Kapton tape on screws
+- Holding up to 4200 on N
+- Getting some firmware conflict between MPDs but it sounds promising
+- Not using the same version that we have at TRIUMF? No, using one from 2018. Got some other MPDs from SBS that have different firmware (?)
+    - Data format not the same
+- Plan for next? Measure efficiencies? Not the plan as yet.
+    - Michael: one of the new GEMs has never been run, had arcing problems all along.
+    - If all works out, will eventually get to assessing efficiency.
+    - Second one was the one with the short between readout board and bottom GEM foil. Saw some evidence for arcing from the screw on the bottom (?)
+    - Not yet taken any steps to increase the tension of foils
+        - Looked normal-ish inside. Were they identical? Might have been a little softer, but looked fine and similar to before
+    - Can you test upside down as well? 
+        - If right side
+	- TODO us: send design for APV supports to Doug
+- Former LG0 (Ishara) has shorts. Needs shock treatment.
+- Former RG1 (Malinga) - not yet sure
+    - If we can provide an easy fix ourselves, welcome to do it
+    - If not, ship along with LG0
+- What’s the plan for the installed GEMs? 
+    - Michael on the fence about proposing that we take them out and preemptively insulate the screws
+- How to store GEMs?
+    - On slow flow of nitrogen. Get series of bottles and keep it lined up.
+
+- 
+
+Proposal for GEMs
+- Michael wants 4 in the hall
+- Manju not trained in other two GEMs
+- Ryan and Michael know it and can maybe come up in the course of the summer
+- Hard to open it up
+
+Let everyone know result of resistance measurements tomorrow
+If shorts, send both back
+If not, keep it along with current RG1 and someone will come train us
+
+Funding:
+- Michael will know in April - June ish, Jan will know in July
+
+Updates for 30 MeV:
+- For 30 MeV run: need to swap beam pipe pieces anyway. Add collimator upstream? 
+    - 2 cm diameter hole upstream of target. Slip inside beam pipe. Clean up tails
+- Lead on the back of frames
+- Fix alignment: Doug would like to adjust left hand side scattering chamber to be not twisted (move dipole to line up). Dipole correctly at 36 so there’s a kink in the bellows
+    - Scattering chamber seems to have wrong exit flange location on 36 arm that caused this
+    - Would have to move the dipole by adjusting struts on the stand so that it points at the exit flange. Can we do that at the same time?
+
+
+## February 4, 2026
+
+Chairing today: me
+
+- Doug says we need scan with more information
+- Already writing simulation paper
+- Should write up work on AI reconstruction of GEMs (?)
+- Analysis data!
+   - Ethan like to write up and work on the Moller analysis
+
+Detector paper: Doug
+- Maybe do separate paper on triggers (work of KO and Gabby and himself)
+- Doug would mention the GEMs and triggers but not in detail.
+- GEM paper: some discussion but not a detailed discussion
+
+Re e-linac commissioning 
+
+- Trigger and DAQ paper: KO feels that one of the things that’s not in the literature is use of the FPGA with beam data. He’d like to add that.
+- That plus performance we can do?
+- Something on technology we’ve used for assembly? Not very useful. 
+
+Data analysis
+- Do we see any inelastic lines?
+- Just start looking and see what we see
+- Win is working on reconstructing some physics, and has some physics plots
+- Sid is trying to do something more sophisticated to get rid of background events
+- Win has been doing simulations and comparing data with sim. Looking good for elastic scattering peak
+- Need more analysis into cleaning the background but it seems not bad
+- One question in comparison to simulation is why peak isn’t at the same position
+- Also width of elastic peak - kind of understood because of beam size
+- Beam energy not a big thing for elastic peak but beam spot size is
+
+## January 28, 2026
+
+Chairing today: Jan
+
+Update
+- No beam time
+- RG1 dead
+- RG0 is limping along
+- Moller and elastic measurements at various energies, still missing 25
+- Trying to find coincidences at 30, and it seems to not work. Not sure yet, trying to understand, but possibly just overwhelmed with background on right hand side
+    - Rate in positron spectrometer doesn’t change when you change momentum setting, so probably just background that is 
+    - Rates when on positron setting are just as bad as electron scattering, so 
+    - If overwhelmed by background, would see less correlation between gem and trigger?
+- Go to lower energies so the noise gets smaller?
+    - Ethan: noise will not ever be smaller for purposes of this run. Given the time it takes to go to lower energies, do we give up on 30?
+        - Could go to 25 today, see noise is not significantly different, go back and struggle at 30?
+    - Laura: let’s go to 25, see how coincidence looks, do Moller and elastic there so we at least complete measurements. 
+    - Limited elastic line search at 30 to prioritise positron data. Moller on right arm. Left arm Moller scattering is basically the same regardless of beam energy, so not prioritising that.
+    - So yes: move on. No reason to think better statistics was going to tidy things up
+    - Mike: before you leave 30 MeV, take Mike’s background measurements. Laura: yep
+
+Hampton
+- Got work permit done, getting approved this afternoon, then setting to work
+- Tell us next week what you have found
+
 ## January 21, 2026
 
 Rundown on plan for the next two weeks
