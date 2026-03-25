@@ -1,3 +1,205 @@
+Meetings indefinitely paused when running ended.
+
+## January 28, 2026
+
+Got up to 30 yesterday
+Beam tuning with Hui Wen. Doesn’t look great
+- More noise from EACA
+- 11:1 signal to background for elastic line. Not awful but not as good as 20
+- Tried to do some coincidence runs last night. Does not appear to be anything there.
+- Work to do on the trigger
+- Took Moller and inelastic last night; inelastic is in a really inconvenient spot
+- Fairly stable beam at least
+- Depending on what energy we go to today, try to go to 25. Coincidence cross section should be similar
+    - Less noise from the cavity so it would be better that way
+    - Tune unclear if it’s better or not
+How’s our friend RG0 holding up
+- Not getting worse, just doing the same thing. Wandering
+- Definitely nicest GEM other than that
+Trigger issues
+- KO’s been sorting the hits that come in but he’s never been trying to just consider the ones that are in time. 
+- Calculates end-to-end time but still counting all of the hits. Spectra are then contaminated by background.
+- Win enforcing real coincidence in her rates calculation? Disagreement between slowctrl and rootana. 
+    - Nothing to do with the trigger, only to do with the offline and what he processes in history
+- Ethan: not clear that the trigger is set up correctly at the moment. Coincidence-long window should enable us to see a coincidence peak but we can’t
+    - Mike: but we did see good coincidences with the x-rays noise so it is working fine.
+    - Mike thinks we aren’t off by even 100 ns, so that shouldn’t be the problem
+    - Ethan: but we still don’t see a peak. Just huge amounts of noise?
+    - Mike: this is why we want to do the background measurements that he described
+    - Laura: will do these today as soon as Hui Wen gets in
+- Rates in slowctrl are independent of Win’s analysis. Just taken from some counter KO has in Midas, Ethan thinks
+Doug: once everything’s done need to re-survey
+- Thinks he never measured the collimators properly
+- Does Tony have time? Almost certainly not
+- Right arm has been manipulated. GEMs nearly in same spot. Triggers moved all over the place
+- No rush to take the GEMs out. Have two busted GEMs in the lab. 
+- Worth asking for a survey and just let time pass
+
+## January 21, 2026
+
+How long does it actually take to do the tune? Not this long, it was due to the cathode power supply exploding
+
+OK so run plan going forward.
+
+Night shifts: remotely is OK, so Hampton and SBU can help
+Mike could do Friday night but prefers evenings if possible
+
+Is there anything on the experiment side we need to do to make this next week and a half work?
+- Want to implement auto-restart for the runs in case we don’t have someone on night shift
+- Test KO’s implemented prescale values for the trigger
+    - What’s KO actually doing in his analysis?
+Prescaler and Moller data
+- Why?
+- When we take the Moller data we don’t know luminosity, so we need to measure that
+- Take elastics on the other arm to get that measurement
+- Question is do we want to trigger on the elastics on that arm?
+- Currently trigger on elastic scattering OR Moller scattering
+    - Lose some Moller scattering though
+    - But you don’t have complicated math to do to work out the normalisation
+- Having triggering on both sides doesn’t give you bad data, just maybe inefficient data
+- Think agreement is we probably don’t need to trigger on elastic arm but Ethan wants to go through it
+- To actually know if what we have done is right or not we need to extract a cross section, and we won’t know if that’s right or not by the end of this beam time
+- Probably correct that we don’t need to trigger on the other arm
+    - Question is what fraction is elastic 
+- What you get by triggering on the elastic arm is something that directly ties beam rate to event rate with just a known prescale, and removes dependence on the Moller cross section. Which is a plus
+    - Safety of knowing you recorded everything directly
+- Would need to ramp up the prescale high enough that the Moller is still pretty efficient
+
+Discuss on Slack later?
+
+Have been taking data at 600 Hz, wants to ask for 900 Hz.
+Limit is now about 1300 Hz and new GEM frontend could potentially increase to 2400 Hz but would need decoding
+Instability in DAQ observed at higher rates than 900
+
+Can we get rid of the crates? Yes
+
+50 MeV: need to move the spectrometers farther away radially
+- Won’t fit with the GEMs - yes. Moving farther away could fit that
+- Both at 21 degrees with GEMs as is would fit if we move farther away
+- Moves the focal plane up (?) so GEMs could then sit on the focal plane
+- Don’t forget we need to grind down the edge of the dipole
+
+## January 14, 2026
+
+Current data status
+- Monday back and forth with Hui Wen. Result is once again that cathode temperature is the most helpful thing. Now at 5V from the original 5.6 and original 5.3. 
+- Getting 20:1 now. Can’t go lower. Which means this is about as good as it’s going to get. Tackle the rest with analysis
+- Took data over the weekend with that setup. This is probably our final 10 MeV data. Will check at 10 MeV again with the beam back up
+- Yanyun installed the new part for EACA so we can head up to 15 next.
+    - Should see better performance at higher energies, this is the worst tune
+- Understood what the mechanism is for lower cathode voltage? Yes, it’s the grid being less hot so less dark current.
+    - Whatever this is, it increases when the beam is on. Keep this in mind if/when cathode replacement happens
+    - Additional emission during beam 
+    - What happens with the grid? Do they clean or replace that?
+- Looking for inelastic lines:
+    - Couldn’t see anything with the weekend data, even in left arm.
+    - Need to keep trying at higher energies
+- Amount of commissioning time so far
+    - Over 300 hours, but not at reasonable beam quality
+    - Nobody saying we need to stop at this point
+- Detector performance
+    - Triggers doing OK
+    - GEMs: data we have is as good as we’re going to get
+    - Need to check in on vertexing
+
+## January 7, 2026
+
+Richard will be here next week
+Report from Laura and Ethan
+- Ran right til Christmas Eve, got beam back on Tuesday (yesterday)
+- Backgrounds conclusion: can’t manage to replicate conditions from mid-December
+- Beam steering helps a tiny bit but not much
+- Put in a smaller collimator, didn’t help
+- Instability over the course of yesterday
+- Turned down the cathode again overnight, might help
+    - Turned down in the first place to try to minimise dark current
+- Thomas and Stephi think replacement of filament is a big job that has to wait for long shutdown; Oliver thinks short job that could be done now
+- Note that we’re still waiting for ability to go over 10 MeV
+Background hypothesis
+- Some of it may be dark current, some of it is probably beam halo/beam spread
+- Something is producing an energy spread, can we find it and tune it?
+- Fact that the smaller collimator didn’t help suggests might be something downstream from collimator causing this halo
+    - Doug: could get scraping off the edge of the collimator
+- Cathode could address the dark current but won’t help with halo
+- Filament replacement would probably help but might take a while (see above)
+GEM state
+
+Spool piece replacement
+- Laura: we definitely need to get clean data before we move forward
+- Discussed maybe being able to do some of the physics running with the carbon target
+- Jan: carbon is particularly bad, but we should be able to at least get coincidences and principle spectra
+
+Next steps:
+- Jan: what I’d really like is to see a high statistics run where we try to see inelastic lines for carbon. Put elastic at the top and look for it
+    - Ethan: the background is too big and right in the spot that we’re looking at
+    - Jan: doesn’t have to be one run. High statistics it should be visible. Let’s look for them.
+    - If it’s only an order of magnitude we would see it in a run like this
+    - Ethan: 3 MeV line should have shown up in Moller scattering runs but didn’t. Thought that Moller wouldn’t overlap with it
+- Decision go down to put 4 MeV just inside acceptance, take a high stats run, see what it looks like
+- Jan: can we get a full spectrum by fitting the backgrounds together? Would be informative
+    - Ethan: reminder they did something like this at 25 and 10 and it looked good and supported the linearity of the magnet. Looked good.
+
+Lessons for 50
+- Collimator upstream
+- Lead on the backs of the frame slash around the beam pipe
+
+
+## September 3, 2025
+
+Konstantin and Jan discussion on DAQ
+- Jan: Need the busy because if you don’t have the busy the trigger will give you packets but the MPD will not, and then you will get desynced
+- KO: don’t understand because you have a busy, you only get one pulse per event
+- Jan: but the TDC will send more packets with events even if the MPD is busy
+- KO: and how is that a problem?
+- Jan: when I try to synchronize them, it’s just the number. If I get one from TDC and one from MPD I marry them. The time is only a check or warning, not the basis for the logic. 
+- KO: can’t we build events offline? You don’t have a good online event builder since you can’t connect events if there are too many from the TDC
+- Jan: can do it offline, but the probability of making mistakes and figuring it out offline is worse
+- KO: we should be doing cosmics with GEMs
+- Jan: we can do GEM or chronobox but not sync them
+- KO: why not ignore them? If you get event without GEMs write without GEMs, etc
+- Jan: how do I know there was no event at the GEMs?
+- KO: just check?
+- Jan: but there’s a delay in MPD readout
+- KO: wait for it?
+- Jan: can’t read out the last event, that’s how the MPDs are set up
+- KO: rate is 100 per second right now, it should be fine
+- Jan: MPD readout will die if MPD doesn’t send data … if MPD doesn’t see the trigger and doesn’t send the data, but the PPG saw it, we have a problem
+- KO: but that’s your job. 
+- KO: going to connect the busy today. So should be able to take data today
+
+- KO: how do we start a run, and how do we then get data. 
+- Laura and Kate: will add to shifter documentation
+- KO: where does data go?
+- Jan: gives a path, but we need to get it written down
+- KO: how to run on data and what histograms to look at? 
+- Jan: Win can document in an email and what to then look at
+
+- KO: not sure he will get to 100 ns trigger pulse, but wants to be able to run the system and watch it fall apart, so he can see improvements as he adds functionality
+- Jan: hopefully 100 ns pulse isn’t an issue at low rates
+- All: shouldn’t be shorter than 50?
+
+- Jan: could take desynched data for now if need be
+- Timescale for documentation: today or tomorrow morning
+
+- LG0: when and how to turn up?
+- Michael: turn up slowly to 3800. Could do 3400, 3600, 3800 for a day each
+
+Scheduling this meeting: only alternative is Thursdays at 3:30 or 4 EST. Doesn’t work for Ethan and Michael as it conflicts with seminars
+
+## August 26, 2025
+
+Check flow meters 
+
+Trigger fixes
+- Do not touch any electronics
+- Konstantin wants to look at everything in situ
+- Can’t see the calibration pulse
+- Tests yesterday afternoon? Nothing that can be done.
+
+5V and 12V out of a PC type power supply. Large number of amps.
+
+Jan not sure this is the problem
+
 ## August 19, 2025
 
 GEM stuff
