@@ -2,6 +2,56 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## January 14, 2026
+
+Brief commissioning summary: Laura and Ethan
+- Stable data taking over the weekend, quiet and easy, able to do it from home.
+- Got 10M events each for elastic line and focal plane stuff, Moller scattering on each arm, prolonged runs to look for inelastic peak on left arm
+- No luck seeing anything for inelastic states though. Just too low cross section at these energies? 
+- Think we have everything we need at 10 MeV
+- Only stable thing to control background is turning cathode down to 5.0V. That’s about as good as we can do.
+- Got the board for EACA so we are now going to be able to go up as far as 30 MeV.
+- Decide with e-linac team today to decide whether to go to 15 today or stay at 10.
+- Mike question: background changes depending on whether or not other spectrometer is on?
+    - Laura: yes, running with other off where we can. For Moller we can’t, we need the elastic line to normalise current. For elastic line observation, we keep other spectrometer turned off.
+    - Effect isn’t huge, so not a massive concern
+- Detector SiPMs on or off over the weekend?
+    - Laura: on. Rates pretty low.
+
+Publication plan
+- Technical papers on detector subsystems
+- Technical paper with e-linac team on commissioning of e-linac [Hui Wen]?
+    - Mike found cone papers from Stephi and Bob on e-linac but hasn’t seen other things
+- Technical paper on simulation - already in good shape? Draft location? Take a look tomorrow
+- Science paper: Moller scattering 
+- Science paper: positron production yield.
+    - Yield of positrons as a function of magnet current and beam energy, with one arm set to positron.
+    - *Should we take positron data*?
+- 30 MeV search
+- 50 MeV search
+
+Next data taking plan
+- Take 10 MeV data today? Richard: yes, we need to understand and measure positron rate as function of energy for our experiment anyway.
+- We did install a switch in the right arm, yes? Yes we did. So that’s switchable.
+- Spend this afternoon measuring as much positron data as we can on the right arm. Go to 15 MeV later.
+
+Simulation status and ongoing work
+- Had meeting last week. Win has put survey results into sim and pull request is in. Simulations now matching real geometry of spectrometer positions.
+- GEM position is not yet adjusted, but impact is very small so won’t have much significance
+- Sid did ML study of beam x reconstruction. Some hope.
+- Win looking at simulation of elastic peak and background. Finally got something that matched data more by increasing beam size by 10x. 
+    - Laura: size? Starting beam size is 0.3 mm in x and 0.6 mm in y. That was nominal tune at 30 MeV. Probably 10 MeV is not far off from 10x it? So this isn’t crazy.
+- Win: if peak is being really smeared by beamspot size, maybe sim can help find inelastic lines
+    - Win to look at other generator. Does it generate inelastic states?
+
+GEM status and ongoing work
+- Cleanroom and plan? Have 2 cleanrooms available. Going to talk to them this afternoon to make a plan. Should move GEMs later this week and get guy to help early next week before Manju goes to accelerator school next weekend.
+- Manju looking at behaviour of biggest clusters with various HV. Dulitha something to say?
+    - Dulitha looking at GEM efficiencies. Looking at 2 GEM + trigger, looking when there’s hits at 1 GEM and trigger. Too much business in GEM to do efficiency this way at high current, so adding some tracking to try to narrow down matching.
+    - Me: cosmics? Them: too low rate. Need in between
+    - Mike: did have low rate data from this past weekend, a lot cleaner. Try looking at that. 
+    - Convert existing files from the tests on the bench?
+
 ## January 7, 2026
 
 Quick commissioning update (Ethan)
