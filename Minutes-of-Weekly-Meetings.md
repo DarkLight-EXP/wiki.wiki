@@ -2,6 +2,66 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## September 3, 2025
+
+   - Triggers operational and things look fine?
+      - Mike: couple where we want to tune the thresholds but generally speaking they are going OK
+   - GEMs: right hand side is looking good
+   - Do we have an OR? Konstantin set one up. Or, and, single A or single B
+   - Firmware updates to come, and goal for this week is to take cosmic data and look at it.
+   - Status update on the e-linac: wait and see
+   - Commissioning: have essentially done what we can do until we have beam, other than the shielding
+   - Laura: intends to do the lead during the week that the hall is open. A couple pieces at a time so that we are sure it will go well.
+
+Quick summary of DAQ stuff:
+   - If the busy works, we should be able to take data as soon as that happens.
+   - Can take chronobox alone or GEMs alone right now, but not both
+   - Once busy in in place we would be able to take cosmic data but would still struggle with higher rates. MPD readout becomes unstable at some point.
+   - Michael: new data structure with tight packing? Jan: yes.
+   - Can we have some documentation of that? It’s in the code, just read the code
+   - Konstantin and Mike talked about reducing the rate for setting up the coincidence trigger: could add a random pulser in coincidence with the trigger to basically prescale stuff until the computer can handle it
+
+Win away today, no software update
+
+Ethan: reminding people on Win’s behalf that we have changed the software meeting to 11 am EST/8 am PST on Thursdays
+
+Updates from Hampton on the GEMs there: nothing since last week. Good progress on findings the previous week. 
+   - Plan for opening up GEMs and fixing sparking situation inside
+   - One that was fixed with shock had coating on the outside and so can be properly grounded etc. It seems cured.
+   - Other one had the reverse coating and wasn’t fixed, needs surgery.
+   - But up to three others in the experiment could develop the same issues. Grounding parts of exterior covers have a location where cathode line enters the drift foil where they are close to screws and can cause arcing. Could in principle happen on all the GEMs, even if more likely with the coating of the foil reversed. But seems to happen more when coating is on the inside. We are seeing this in GEMs with the coating on the inside.
+
+For understanding LG0, data with hit maps will be helpful. No danger to operating them as is.
+
+Stan on optics commissioning: 
+   - Gave presentation
+   - Doug: plan is to do 10, 15, 20, 25, and 30 MeV for carbon
+   - In principle the spectrometers have +/- 20% momentum acceptance so can vary the magnetic setting and check
+   - Stan going to do this 8-parameter analysis? 
+   - Jan not sure about current state of software for this
+   - Ethan: we have pretty comprehensive analysis of MC so we can do analysis as we get the data out.
+   - Michael: question about angle notation. Conclude we should use whatever is in the simulation. 
+
+## August 27, 2025
+
+Status summary
+   - Hall access needed and will take at least a week
+   - Triggers dead to an unknown degree
+   - GEMs need work
+
+GEMs:
+   - If there is a short, no problem to keep operating
+   - Operate LG0 and LG1 regardless of current draw once we have the HV ready to go
+   - GEM sparking: saw sparking only on the GEMs with the coating on the interior side. Same situation in the shelf at JLab that also had sparking issues. The ones with coating on the outside well grounded to the frame did not show any sparking issue. 
+      - Rui pointed out there is a design flaw in that the screws bolting the inner stack together are close to the HV line. Could arc against coating of gas pressure window where the screw heads are. 
+      - Solution would be open GEM and Kapton tape the screw heads
+   - GEMs with coating wrong way around in the stack are potential candidates to have sparking happen again
+   - Meanwhile work on the GEMs at Hampton to fix the design problem. Maybe fix there, maybe fix at CERN. Michael thinks the fix sounds easy enough to do it himself.
+   - 100 GOhms should be resistance across layers, and it looks good for the GEMs at Hampton
+   - Doug asks: how many GEMs are backwards versus right way out?
+      - Unknown. Need to measure them
+
+
 ## August 20, 2025
 
 Trial for the trigger
