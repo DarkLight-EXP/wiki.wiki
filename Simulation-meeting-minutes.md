@@ -1,3 +1,20 @@
+## March 30, 2026
+Ethan
+- Update on Moller, see slides for details
+- Ran simulation for right spectrometer
+- Angle cuts given to generator has to be in CoM frame. 10 MeV beam energy, rest of the settings are left in default
+- GEM hitmap is different orientation than data
+- “Elbow” in hitmap?
+- Running default setup, ie no magnet chamber etc. in the simulation
+
+Dean
+- remove in time selection in gem track
+- More trigger hits than gem hits
+- Detector eff update after removing in time selection. Trigger eff is near 100% while gems are below 50%
+- Future update should check which trigger it is pointing to
+- Cosmic, top gem cluster & trigger hit pos is correlated. Intime is correlated, out of time are not correlated
+- In time should +/- 20 ns
+
 ## March 16, 2026
 Dean
 - Comparing GEM hits projected onto trigger with the actual recorded trigger hits
