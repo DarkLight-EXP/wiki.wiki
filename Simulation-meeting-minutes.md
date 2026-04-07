@@ -1,3 +1,21 @@
+## April 07, 2026
+Ethan
+- GEM single event analysis, see slides
+- Edge channels are not connected, they should be disabled
+- Noise pattern does not look like they are issues of a whole apv
+- APV mapping issue?
+- Sample offset?
+- Rectangular noise seems to always happen in right top gem, non dispersive direction
+- APV was not configured correctly?
+- Ziczac shape noise is common
+- Sample shapes also look Ziczac. Does not seem physical.
+- Clock signal issue?
+- Do we see these if the beam is off?
+- If 1 apv is bad, it seems then they are all bad
+- Non-dispersive seems to be more noisy
+- We should use cutDB for cuts. Cuts can be set in .ini but also from command line
+- We should use database for runs?
+
 ## March 30, 2026
 Ethan
 - Update on Moller, see slides for details
