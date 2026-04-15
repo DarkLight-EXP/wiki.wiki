@@ -2,6 +2,43 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ***
 
+## April 15, 2026
+
+4/15/26
+1. MIT
+    1. Ethan should give Doug a mailing address for 8 TB SSD
+    2. Mahmoud continuing to work on GEM analysis and single event views
+        1. Should look at cosmic runs with accelerator in various states of “off”
+2. Mike
+    1. Exam week
+3. Laura
+    1. Working on electrical safety work with Kate
+    2. Getting a summer student to work on GEM clustering, following previous student work
+    3. Can turn on LV to do some detector readout tests, need to talk to Stephi and Thomas, currently locked out by operators.
+    4. Running beam to dump as part of operator training, maybe can use this to play with lead shielding
+4. Manju
+    1. GEM repair overview presentation
+    2. Large baseplate nut can cause shorting issues
+        1. Some run very close to the cathode HV line, added kapton tape to prevent sparking
+        2. Issue with all GEMs, kapton tape will need to be applied to all of them
+    3. Have device to bypass protection resistor and can shock different GEM foils and different sectors on GEM foil
+    4. Applying <500 V does not burn off short, it migrates to a different sector or foil?
+    5. GEM 5 has short between 2 channels of RO and drift
+        1. Unclear how this can happen
+        2. See burn mark on Panasonic connector
+    6. Other GEMs have shorts on the foils
+    7. Ethan: How do we prevent this in the future?
+        1. Michael: This appears to be a feature of GEMs coming out of CERN, unclear why and unclear how they fail
+        2. Maybe comes from etching?
+    8. Most of the time the short comes from edge of frame, near HV divider, could be similar to Moller GEM spacer issue
+5. Win
+    1. Brief simulation update overview, focusing on comparing sim and data for elastic scattering
+    2. Keep sim meeting at current time, move to 2 PM after collaboration meeting
+6. Kate
+    1. New student will reach out to Ethan and Win to get started
+    2. Definitely want to look at LV only readout for GEMs
+
+
 ## March 25, 2026
 
 Software and sim:
