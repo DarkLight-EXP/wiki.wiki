@@ -1,3 +1,38 @@
+## April 13, 2026
+Xavier
+* Student meeting is now scheduled to Friday Noon
+
+Ethan
+* Slow control update
+* There was a bug for earlier runs. Slowctrl info was saved to epic database but not attached to root tree as an object
+* Created new plugin to fix this issue, but now must attach slowctrl file as input for detector level plugins (see slides for example command)
+* Update is merged to master
+* Slowctrl files are store in /data/slowcontrol
+* Tutorial for grabbing slow control values is provided in slides
+* GEM cosmic run update
+* Very few cluster on the left, maybe apvs were not configured right
+* Example of noise and dead region shown, see slides
+* “Empty” strips in right top hitmaps are noisy in raw waveform (for consecutive apv chs), should be masked as dead (simulation need to match this)
+* Noisy region found for dispersive coordinate ~ 20 mm
+
+Win
+* Initial look at 25MeV dipole magnet fields scan, see slides
+* Focus beam image was provided but look too narrow compared to simulation
+* Peak positions are off compared to simulation
+* Need to check field to momentum conversion
+* Ethan: we should check magnetic field stability, Win: seems stable but will make more plots
+* Ethan: earlier slowctrol might have some desync issue ( in terms of time )
+
+Erin
+* GEM efficiency calculation, see slides
+* Dean: Just quickly looked at two beam runs and each gem has multiplicity > 1 in roughly ~10% of events. And < 1 % of events in two cosmic runs
+
+Dulitha
+* single event view of gem adc, see slides
+* Gemini and gemcontrol see overall similar features, but seems a bit less noisy and has different peak to bg ratio
+* Pedestal data also has periodic peaks
+* Number of entries in the histograms are different?
+
 ## April 07, 2026
 Ethan
 - GEM single event analysis, see slides
