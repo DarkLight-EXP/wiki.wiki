@@ -4,7 +4,6 @@ This page contains the minutes from all DarkLight meetings, with most recent mee
 
 ## April 15, 2026
 
-4/15/26
 1. MIT
     1. Ethan should give Doug a mailing address for 8 TB SSD
     2. Mahmoud continuing to work on GEM analysis and single event views
