@@ -1,3 +1,25 @@
+## May 4, 2026
+1. Collaboration Meeting Schedule
+    1. Everyone present confirms that the schedule works for them
+    2. Ethan sent emails to all speakers to confirm
+2. Cannot turn on trigger scintillators
+    1. Seems to be on the TRIUMF/Konstantin side of things, maybe not a cable
+    2. Maybe radiation damage?
+3. Kate
+    1. New Co-Op student
+    2. Will be added to mailing list
+    3. Will work on GEM clustering
+4. Mahmoud
+    1. Updated his residuals to be GEM local coordinates
+    2. Still see offsets
+5. Sid
+    1. Run a simulation in the random mode, keep everything constant
+        1. See strange peaks rather than a continuous distribution
+        2. Maybe issue in field? Interpolation?
+        3. Which hit in Geant4? First hit in gas volume?
+        4. Might be a randomly generated hit
+
+
 ## April 13, 2026
 Xavier
 * Student meeting is now scheduled to Friday Noon
