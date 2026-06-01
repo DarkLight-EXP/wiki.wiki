@@ -27,3 +27,6 @@ MeV mark and use those data to calibrate theoretical models for the neutrino sca
 [https://indico.fnal.gov/event/51519/](https://indico.fnal.gov/event/51519/)
 
 e Ar-> e' Ar form factor measurements [https://indico.fnal.gov/event/51519/contributions/226566/attachments/149225/192013/Hayes-Snomass-2021.pdf](https://indico.fnal.gov/event/51519/contributions/226566/attachments/149225/192013/Hayes-Snomass-2021.pdf)
+
+Review article on neutrino scattering, section 4.2.1 deals with electron scattering contributions, 
+[https://arxiv.org/pdf/2605.28671](https://arxiv.org/pdf/2605.28671)
