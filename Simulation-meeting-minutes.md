@@ -1,3 +1,71 @@
+## June 15, 2026
+
+Evan
+* Copied channel masking from gemControl to GEMini, some noisy channels are gone, but also some channels appear to be more noisy. Probably because if a channel is noisy we kill it but take the average of nearby channels, and if the nearby are noisy then the channel is still noisy
+* Redid pedestal calibration, more peaks show up in y direction, but less in x
+* We should maybe do pedestal subtraction differently because of the noisy background
+* Check long cosmic runs?
+
+Ethan
+* Pull request now need at least two approver, and codes will be more carefully reviewed
+
+## June 08, 2026
+
+Win
+* Going through Andy’s GEM simulation code and see if there are issues in digitization
+* Adding text to simulation paper and TDR
+
+Sid
+* looked at p, ip, oop after target smearing
+* Compared model predicted p, ip and oop with target smeared values
+* Model predicted better mass than reconstructed mass from target smeared p, ip, oop for some reason
+
+Evan
+* created event display in MatLab, trying to compare ADC for different samples and identify noise
+
+## June 01, 2026
+
+Logan
+* Looking at TDC multiplicity and missing edges of signals
+
+Doug
+* everyone add text to paper draft!
+
+Mike
+* analysed some runs for background and with an without targets. See slides for details
+
+Survey
+* Ethan will copy over the survey code from MUSE to DL
+
+## May 27, 2026
+
+The meeting today was a discussion on progress made at Workfest. See slides on GitHub. TaskList for the summer is also on GitHub. 
+
+Dean
+* TDC clock and GEM time - clock look stable 
+
+## May 11, 2026
+
+Dean
+* updating GEM position in simulation
+* Will meet with Win to make sure coordinate system match up
+
+Dulitha
+* Working on channel masking and hitmap
+
+Evan
+* new coop student at triumf, will work on gem analysis and simulation
+
+Ethan
+* trying to work on a database for what runs we have
+* Win: can we add gem condition. Manju: timeline available on wiki
+
+Doug
+* paper draft soon. Will need contributions from others.
+
+Konstantin
+* working on efficiency measurement but no update yet
+
 ## May 4, 2026
 1. Collaboration Meeting Schedule
     1. Everyone present confirms that the schedule works for them
@@ -19,6 +87,20 @@
         3. Which hit in Geant4? First hit in gas volume?
         4. Might be a randomly generated hit
 
+## April 28, 2026
+
+Xavier
+* mass sensitivity to detector values, see slides for details
+
+Mahmoud
+* GEM efficiency study
+* There is issue with gem and trigger alignment, need to align detectors first before looking at eff
+* Plots are in global coordinates. Local GEM coordinates would be much easier to understand
+* See shift in dispersive direction similar to what Dean found
+
+Manju
+* working on gem channel masking, looking at frequency of strip firing at different adc threshold
+* What do we do to connective dead stripe
 
 ## April 13, 2026
 Xavier
